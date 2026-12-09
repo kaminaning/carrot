@@ -428,7 +428,7 @@ body {
 .c3-m2-hud {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 3px;
   width: 100%;
   box-sizing: border-box;
 }
@@ -443,9 +443,12 @@ body {
 
 .c3-m2-synergy-panel {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
+  max-width: 100%;
 }
 
 .c3-synergy-chip {
@@ -615,6 +618,11 @@ body {
   min-width: 0;
 }
 
+.c3-m2-shop-card .c3-tower-sprite-box {
+  width: 34px !important;
+  height: 34px !important;
+}
+
 .c3-m2-shop-card {
   flex: 1;
   min-width: 96px;
@@ -622,9 +630,9 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  gap: 3px;
+  gap: 2px;
   height: auto;
-  padding: 6px 6px 5px;
+  padding: 4px 5px 4px;
   border-radius: 12px;
   background: linear-gradient(180deg, #fff7df 0%, #f4d28c 100%);
   border: 2.5px solid #8a4c18;
@@ -675,8 +683,8 @@ body {
 .c3-m2-bench-bar {
   display: flex;
   align-items: center;
-  gap: 5px;
-  padding: 5px 7px;
+  gap: 4px;
+  padding: 4px 6px;
   background: rgba(45, 19, 5, 0.72);
   border: 2px solid #9f5d24;
   border-radius: 12px;
@@ -1515,18 +1523,27 @@ body {
 
   .c3-m2-shop-card {
     height: auto;
-    min-height: 48px;
+    min-height: 34px;
     min-width: 0;
-    padding: 2px 3px;
-    gap: 2px;
-    border-radius: 8px;
+    padding: 2px 2px;
+    gap: 1px;
+    border-radius: 7px;
     border-width: 1.5px;
     overflow: hidden;
   }
 
   .c3-m2-shop-card .c3-tower-sprite-box {
-    width: 28px !important;
-    height: 28px !important;
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .c3-m2-card-tags {
+    font-size: 10px;
+    display: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
   }
 
   .c3-m2-card-title {
@@ -1550,22 +1567,33 @@ body {
   .c3-m2-bench-bar {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 3px;
-    padding: 3px;
+    gap: 2px;
+    padding: 2px;
   }
 
   .c3-m2-bench-slot {
     width: 100%;
-    height: 32px;
+    height: 22px;
     padding: 1px;
-    border-radius: 6px;
+    border-radius: 5px;
     border-width: 1.5px;
     font-size: 10px;
   }
 
   .c3-m2-bench-slot .c3-tower-sprite-box {
-    width: 22px !important;
-    height: 22px !important;
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .c3-bench-action-bar {
+    padding: 1px 5px;
+    font-size: 10px;
+  }
+
+  .c3-bench-action-bar .c3-btn {
+    padding: 1px 6px;
+    min-height: 20px;
+    font-size: 10px;
   }
 
   .c3-m2-star-badge {
