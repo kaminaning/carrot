@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026-11-30.1",
+  "elapsedMs": 489,
+  "summary": {
+    "overallPass": true,
+    "atlasCount": 46,
+    "atlasCaseDiffCount": 46,
+    "missingRefCount": 1,
+    "degradedCount": 1,
+    "totalPngBoundsViolations": 0,
+    "mapCount": 3,
+    "totalTmxMismatches": 0,
+    "v9TableCountMismatches": 0,
+    "waveCountMismatches": 2,
+    "waveCountWarnings": 2,
+    "unexpectedWaveCountMismatches": 0,
+    "texturesCopied": true
+  },
+  "maps": [
+    {
+      "mapId": "1001",
+      "stageId": "1_1",
+      "tmxRel": "Maps/PassMode/Theme1/1001.tmx",
+      "sha256": "b9dea0d46534236954f344134c249d5ae7d6a9e050bd2f6f58408babc31f0680",
+      "objectTotal": 35,
+      "pathCount": 9,
+      "lpobCount": 11,
+      "obstacleCount": 3,
+      "missingLpFrames": [],
+      "catalogMismatches": []
+    },
+    {
+      "mapId": "1002",
+      "stageId": "1_2",
+      "tmxRel": "Maps/PassMode/Theme1/1002.tmx",
+      "sha256": "6f6248feac782ca6cbe7a7b69f89de9f1b9d81d9af4eb0b7dbade309b6a4cb69",
+      "objectTotal": 61,
+      "pathCount": 21,
+      "lpobCount": 24,
+      "obstacleCount": 4,
+      "missingLpFrames": [],
+      "catalogMismatches": []
+    },
+    {
+      "mapId": "1003",
+      "stageId": "1_3",
+      "tmxRel": "Maps/PassMode/Theme1/1003.tmx",
+      "sha256": "d26464bc54337d1249b0dc0bc330874606637c11395fdfe2e6aef52a6a299545",
+      "objectTotal": 58,
+      "pathCount": 17,
+      "lpobCount": 21,
+      "obstacleCount": 6,
+      "missingLpFrames": [],
+      "catalogMismatches": []
+    }
+  ],
+  "configs": {
+    "counts": {
+      "main_stage": 660,
+      "main_stage_map": 749,
+      "main_stage_wave": 655,
+      "stage_monster": 65,
+      "turret_proto": 98,
+      "tower_config": 30,
+      "skill_proto": 746,
+      "props_proto": 11,
+      "stage_obstacle": 52
+    },
+    "v9CountMismatches": [],
+    "waveCountMismatches": [
+      {
+        "waveTableId": "110201",
+        "declaredWaveCount": 13,
+        "actualGroupCount": 18
+      },
+      {
+        "waveTableId": "110207",
+        "declaredWaveCount": 15,
+        "actualGroupCount": 18
+      }
+    ],
+    "waveCountWarnings": [
+      {
+        "waveTableId": "110201",
+        "declaredWaveCount": 13,
+        "actualGroupCount": 18
+      },
+      {
+        "waveTableId": "110207",
+        "declaredWaveCount": 15,
+        "actualGroupCount": 18
+      }
+    ],
+    "unexpectedWaveCountMismatches": [],
+    "stages": [
+      {
+        "stageId": "1_1",
+        "mapId": "1001",
+        "waveTableId": 10101,
+        "waveCount": 4,
+        "initMoney": 1000,
+        "propMoney": 210
+      },
+      {
+        "stageId": "1_2",
+        "mapId": "1002",
+        "waveTableId": 10102,
+        "waveCount": 5,
+        "initMoney": 1800,
+        "propMoney": 560
+      },
+      {
+        "stageId": "1_3",
+        "mapId": "1003",
+        "waveTableId": 10103,
+        "waveCount": 5,
+        "initMoney": 1250,
+        "propMoney": 1220
+      }
+    ]
+  }
+}

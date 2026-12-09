@@ -1,0 +1,6 @@
+{
+"301":{"name":"圆形","type":1,"describe":"创建家园即可获得","animation":0},
+"302":{"name":"六边形","type":1,"describe":"创建家园即可获得","animation":0},
+"303":{"name":"菱形","type":1,"describe":"创建家园即可获得","animation":0},
+"304":{"name":"盾牌形","type":1,"describe":"创建家园即可获得","animation":0}
+}

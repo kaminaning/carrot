@@ -1,0 +1,6 @@
+{
+"1":{"openid":601,"mapid":[31101,31102,31103,31104,31105,31106,31107,31108,31109,31110],"propratio":10000,"monsterratio":3700,"winexp":0,"dropnum":[1,3],"ndropid":1,"bdropnum":[2,4],"bdropid":1,"picture_id":1,"niudanconsume":[[1,1,25],[2,1,30],[3,1,40],[4,1,50],[5,1,70],[6,1,100]],"niudandrop":[3,7],"niudandropid":1},
+"2":{"openid":602,"mapid":[32101,32103,32104,32105,32106,32107,32108,32109,32110],"propratio":10000,"monsterratio":4000,"winexp":0,"dropnum":[1,3],"ndropid":2,"bdropnum":[2,4],"bdropid":2,"picture_id":1,"niudanconsume":[[1,1,25],[2,1,30],[3,1,40],[4,1,50],[5,1,70],[6,1,100]],"niudandrop":[3,7],"niudandropid":2},
+"3":{"openid":603,"mapid":[33101,33102,33103,33104,33105,33106,33107,33108,33109,33110],"propratio":10000,"monsterratio":4200,"winexp":0,"dropnum":[1,3],"ndropid":3,"bdropnum":[2,4],"bdropid":3,"picture_id":1,"niudanconsume":[[1,1,25],[2,1,30],[3,1,40],[4,1,50],[5,1,70],[6,1,100]],"niudandrop":[3,7],"niudandropid":3},
+"4":{"openid":604,"mapid":[34101,34102,34103,34104,34105,34106,34107,34108],"propratio":10000,"monsterratio":4300,"winexp":0,"dropnum":[1,3],"ndropid":4,"bdropnum":[2,4],"bdropid":4,"picture_id":1,"niudanconsume":[[1,1,25],[2,1,30],[3,1,40],[4,1,50],[5,1,70],[6,1,100]],"niudandrop":[3,7],"niudandropid":4}
+}

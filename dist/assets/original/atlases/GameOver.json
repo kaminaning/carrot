@@ -1,0 +1,2994 @@
+{
+  "frames": {
+    "adv_win_bg.png": {
+      "frame": {
+        "x": 990,
+        "y": 1084,
+        "w": 338,
+        "h": 98
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 5,
+        "w": 338,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 340,
+        "h": 120
+      }
+    },
+    "book_win_counterbg.png": {
+      "frame": {
+        "x": 314,
+        "y": 1084,
+        "w": 44,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 0,
+        "w": 44,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 30
+      }
+    },
+    "book_win_counterbg_1.png": {
+      "frame": {
+        "x": 970,
+        "y": 1796,
+        "w": 78,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 0,
+        "w": 78,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 30
+      }
+    },
+    "book_win_counterbg_2.png": {
+      "frame": {
+        "x": 1459,
+        "y": 294,
+        "w": 56,
+        "h": 30
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 30
+      }
+    },
+    "book_win_gridbg.png": {
+      "frame": {
+        "x": 1514,
+        "y": 1762,
+        "w": 68,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 4,
+        "w": 68,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 76,
+        "h": 76
+      }
+    },
+    "coin_win_bg.png": {
+      "frame": {
+        "x": 314,
+        "y": 1562,
+        "w": 274,
+        "h": 84
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 5,
+        "w": 274,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 120
+      }
+    },
+    "coin_win_list_carrot.png": {
+      "frame": {
+        "x": 1448,
+        "y": 590,
+        "w": 200,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 50,
+        "w": 200,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 250,
+        "h": 120
+      }
+    },
+    "coin_win_list_collect.png": {
+      "frame": {
+        "x": 1448,
+        "y": 662,
+        "w": 200,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 50,
+        "w": 200,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 250,
+        "h": 120
+      }
+    },
+    "lose_outgame_bgl.png": {
+      "frame": {
+        "x": 2,
+        "y": 340,
+        "w": 776,
+        "h": 310
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 180,
+        "y": 50,
+        "w": 776,
+        "h": 310
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_board.png": {
+      "frame": {
+        "x": 945,
+        "y": 796,
+        "w": 286,
+        "h": 196
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 423,
+        "y": 355,
+        "w": 286,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_board_s.png": {
+      "frame": {
+        "x": 746,
+        "y": 1775,
+        "w": 96,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 393,
+        "y": 261,
+        "w": 96,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_board_s_shadow.png": {
+      "frame": {
+        "x": 1804,
+        "y": 1098,
+        "w": 112,
+        "h": 26
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 384,
+        "y": 295,
+        "w": 112,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_e.png": {
+      "frame": {
+        "x": 623,
+        "y": 1060,
+        "w": 269,
+        "h": 212
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 269,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 269,
+        "h": 212
+      }
+    },
+    "lose_outgame_e_shadow.png": {
+      "frame": {
+        "x": 456,
+        "y": 1084,
+        "w": 439,
+        "h": 59
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 439,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 439,
+        "h": 59
+      }
+    },
+    "lose_outgame_l.png": {
+      "frame": {
+        "x": 1119,
+        "y": 532,
+        "w": 238,
+        "h": 203
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 238,
+        "h": 203
+      },
+      "sourceSize": {
+        "w": 238,
+        "h": 203
+      }
+    },
+    "lose_outgame_l_shadow.png": {
+      "frame": {
+        "x": 1090,
+        "y": 1084,
+        "w": 346,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 346,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 346,
+        "h": 58
+      }
+    },
+    "lose_outgame_pipeline_1.png": {
+      "frame": {
+        "x": 1772,
+        "y": 2,
+        "w": 384,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 375,
+        "y": 338,
+        "w": 384,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_pipeline_2.png": {
+      "frame": {
+        "x": 517,
+        "y": 1084,
+        "w": 386,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 376,
+        "y": 434,
+        "w": 386,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_pipeline_3.png": {
+      "frame": {
+        "x": 579,
+        "y": 1084,
+        "w": 386,
+        "h": 42
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 376,
+        "y": 395,
+        "w": 386,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_plank.png": {
+      "frame": {
+        "x": 314,
+        "y": 340,
+        "w": 742,
+        "h": 284
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 194,
+        "y": 257,
+        "w": 742,
+        "h": 284
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "lose_outgame_plank_shadow.png": {
+      "frame": {
+        "x": 2,
+        "y": 1118,
+        "w": 702,
+        "h": 134
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 231,
+        "y": 256,
+        "w": 702,
+        "h": 134
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "prop_win_gridbg.png": {
+      "frame": {
+        "x": 1606,
+        "y": 1468,
+        "w": 72,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 10,
+        "w": 72,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 78,
+        "h": 100
+      }
+    },
+    "prop_win_sepline.png": {
+      "frame": {
+        "x": 623,
+        "y": 1447,
+        "w": 338,
+        "h": 6
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 2,
+        "w": 338,
+        "h": 6
+      },
+      "sourceSize": {
+        "w": 340,
+        "h": 10
+      }
+    },
+    "relife_outgame_abo_24.png": {
+      "frame": {
+        "x": 661,
+        "y": 796,
+        "w": 262,
+        "h": 282
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 440,
+        "y": 40,
+        "w": 262,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_outgame_marquee.png": {
+      "frame": {
+        "x": 1459,
+        "y": 352,
+        "w": 286,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 422,
+        "y": 315,
+        "w": 286,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "story_btn_retry_unlimited.png": {
+      "frame": {
+        "x": 1770,
+        "y": 1232,
+        "w": 122,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 88,
+        "y": 22,
+        "w": 122,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 100
+      }
+    },
+    "winner_mode_boss_box_1.png": {
+      "frame": {
+        "x": 1338,
+        "y": 1120,
+        "w": 136,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 778,
+        "y": 138,
+        "w": 136,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_boss_box_2.png": {
+      "frame": {
+        "x": 1672,
+        "y": 1736,
+        "w": 58,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 812,
+        "y": 122,
+        "w": 58,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_boss_shadow.png": {
+      "frame": {
+        "x": 400,
+        "y": 1528,
+        "w": 138,
+        "h": 50
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 790,
+        "y": 196,
+        "w": 138,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_1.png": {
+      "frame": {
+        "x": 1584,
+        "y": 1762,
+        "w": 78,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 812,
+        "y": 159,
+        "w": 78,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_1_shadow.png": {
+      "frame": {
+        "x": 1606,
+        "y": 1640,
+        "w": 66,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 806,
+        "y": 199,
+        "w": 66,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_2.png": {
+      "frame": {
+        "x": 400,
+        "y": 1792,
+        "w": 70,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 805,
+        "y": 200,
+        "w": 70,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_badyback.png": {
+      "frame": {
+        "x": 1476,
+        "y": 1118,
+        "w": 100,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 789,
+        "y": 121,
+        "w": 100,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_badyup.png": {
+      "frame": {
+        "x": 1296,
+        "y": 1324,
+        "w": 108,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 790,
+        "y": 121,
+        "w": 108,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_chest_shadow.png": {
+      "frame": {
+        "x": 1764,
+        "y": 1116,
+        "w": 114,
+        "h": 38
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 793,
+        "y": 213,
+        "w": 114,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_bulebook.png": {
+      "frame": {
+        "x": 652,
+        "y": 1779,
+        "w": 58,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 797,
+        "y": 143,
+        "w": 58,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_bulebook1.png": {
+      "frame": {
+        "x": 1790,
+        "y": 1024,
+        "w": 40,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 795,
+        "y": 157,
+        "w": 40,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_down.png": {
+      "frame": {
+        "x": 1579,
+        "y": 960,
+        "w": 126,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 791,
+        "y": 173,
+        "w": 126,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_greenbook.png": {
+      "frame": {
+        "x": 1509,
+        "y": 1476,
+        "w": 58,
+        "h": 80
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 819,
+        "y": 148,
+        "w": 58,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_greenbook1.png": {
+      "frame": {
+        "x": 1650,
+        "y": 714,
+        "w": 42,
+        "h": 18
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 818,
+        "y": 198,
+        "w": 42,
+        "h": 18
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_redbook.png": {
+      "frame": {
+        "x": 1606,
+        "y": 1560,
+        "w": 66,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 846,
+        "y": 159,
+        "w": 66,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_redbook1.png": {
+      "frame": {
+        "x": 926,
+        "y": 1773,
+        "w": 62,
+        "h": 42
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 850,
+        "y": 178,
+        "w": 62,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_shadow.png": {
+      "frame": {
+        "x": 1451,
+        "y": 848,
+        "w": 156,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 776,
+        "y": 211,
+        "w": 156,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_up.png": {
+      "frame": {
+        "x": 1476,
+        "y": 1242,
+        "w": 116,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 815,
+        "y": 97,
+        "w": 116,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_mode_fortress_updown.png": {
+      "frame": {
+        "x": 1528,
+        "y": 1346,
+        "w": 128,
+        "h": 66
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 790,
+        "y": 185,
+        "w": 128,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bias_light.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 762,
+        "h": 336
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 157,
+        "y": 0,
+        "w": 762,
+        "h": 336
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_blink_change1.png": {
+      "frame": {
+        "x": 661,
+        "y": 340,
+        "w": 448,
+        "h": 106
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 319,
+        "y": 92,
+        "w": 448,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_blink_change2.png": {
+      "frame": {
+        "x": 138,
+        "y": 1118,
+        "w": 446,
+        "h": 122
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 318,
+        "y": 81,
+        "w": 446,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bright1.png": {
+      "frame": {
+        "x": 1770,
+        "y": 1782,
+        "w": 44,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 467,
+        "y": 73,
+        "w": 44,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bright2.png": {
+      "frame": {
+        "x": 472,
+        "y": 1792,
+        "w": 40,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 646,
+        "y": 110,
+        "w": 40,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bright3.png": {
+      "frame": {
+        "x": 514,
+        "y": 1790,
+        "w": 40,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 740,
+        "y": 84,
+        "w": 40,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bulb1.png": {
+      "frame": {
+        "x": 1622,
+        "y": 1716,
+        "w": 48,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 259,
+        "y": 95,
+        "w": 48,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bulb2.png": {
+      "frame": {
+        "x": 1720,
+        "y": 1782,
+        "w": 48,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 263,
+        "y": 133,
+        "w": 48,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_bulb3.png": {
+      "frame": {
+        "x": 1064,
+        "y": 1790,
+        "w": 48,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 268,
+        "y": 167,
+        "w": 48,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_body.png": {
+      "frame": {
+        "x": 1746,
+        "y": 632,
+        "w": 90,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 802,
+        "y": 103,
+        "w": 90,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_bottom.png": {
+      "frame": {
+        "x": 1778,
+        "y": 1356,
+        "w": 100,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 193,
+        "w": 100,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_bottom_clear.png": {
+      "frame": {
+        "x": 517,
+        "y": 1472,
+        "w": 122,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 786,
+        "y": 165,
+        "w": 122,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_leaf_l.png": {
+      "frame": {
+        "x": 1114,
+        "y": 1790,
+        "w": 34,
+        "h": 38
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 83,
+        "w": 34,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_leaf_m.png": {
+      "frame": {
+        "x": 1566,
+        "y": 1716,
+        "w": 54,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 820,
+        "y": 70,
+        "w": 54,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_leaf_r.png": {
+      "frame": {
+        "x": 360,
+        "y": 1528,
+        "w": 32,
+        "h": 34
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 863,
+        "y": 84,
+        "w": 32,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_shadow.png": {
+      "frame": {
+        "x": 1432,
+        "y": 1222,
+        "w": 122,
+        "h": 42
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 791,
+        "y": 209,
+        "w": 122,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_body.png": {
+      "frame": {
+        "x": 885,
+        "y": 1455,
+        "w": 90,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 802,
+        "y": 103,
+        "w": 90,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_bottom.png": {
+      "frame": {
+        "x": 1516,
+        "y": 1660,
+        "w": 100,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 193,
+        "w": 100,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_bottom_clear.png": {
+      "frame": {
+        "x": 1324,
+        "y": 686,
+        "w": 122,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 786,
+        "y": 163,
+        "w": 122,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_leaf_l.png": {
+      "frame": {
+        "x": 1798,
+        "y": 1458,
+        "w": 34,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 83,
+        "w": 34,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_leaf_m.png": {
+      "frame": {
+        "x": 1664,
+        "y": 1768,
+        "w": 54,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 820,
+        "y": 70,
+        "w": 54,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_silver_leaf_r.png": {
+      "frame": {
+        "x": 1300,
+        "y": 1186,
+        "w": 32,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 863,
+        "y": 84,
+        "w": 32,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wing.png": {
+      "frame": {
+        "x": 844,
+        "y": 1773,
+        "w": 64,
+        "h": 80
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 845,
+        "y": 108,
+        "w": 64,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_body.png": {
+      "frame": {
+        "x": 1594,
+        "y": 1242,
+        "w": 90,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 802,
+        "y": 103,
+        "w": 90,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_bottom.png": {
+      "frame": {
+        "x": 1566,
+        "y": 1666,
+        "w": 100,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 193,
+        "w": 100,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_bottom_clear.png": {
+      "frame": {
+        "x": 400,
+        "y": 1668,
+        "w": 122,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 786,
+        "y": 163,
+        "w": 122,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_leaf_l.png": {
+      "frame": {
+        "x": 1798,
+        "y": 1498,
+        "w": 34,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 799,
+        "y": 83,
+        "w": 34,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_leaf_m.png": {
+      "frame": {
+        "x": 1732,
+        "y": 1736,
+        "w": 54,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 820,
+        "y": 70,
+        "w": 54,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_cup_wood_leaf_r.png": {
+      "frame": {
+        "x": 1798,
+        "y": 1538,
+        "w": 32,
+        "h": 34
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 863,
+        "y": 84,
+        "w": 32,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_far_lamp1.png": {
+      "frame": {
+        "x": 769,
+        "y": 294,
+        "w": 394,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 424,
+        "y": 0,
+        "w": 394,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_far_lamp2.png": {
+      "frame": {
+        "x": 1165,
+        "y": 294,
+        "w": 292,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 208,
+        "y": 0,
+        "w": 292,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_far_lamp3.png": {
+      "frame": {
+        "x": 1143,
+        "y": 772,
+        "w": 190,
+        "h": 220
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 611,
+        "y": 0,
+        "w": 190,
+        "h": 220
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_far_lamp4.png": {
+      "frame": {
+        "x": 1150,
+        "y": 994,
+        "w": 190,
+        "h": 186
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 519,
+        "y": 0,
+        "w": 190,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_marquee_down.png": {
+      "frame": {
+        "x": 894,
+        "y": 1084,
+        "w": 348,
+        "h": 94
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 393,
+        "y": 298,
+        "w": 348,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_marquee_up.png": {
+      "frame": {
+        "x": 1508,
+        "y": 2,
+        "w": 348,
+        "h": 262
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 393,
+        "y": 309,
+        "w": 348,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_marquee_up_2.png": {
+      "frame": {
+        "x": 769,
+        "y": 532,
+        "w": 348,
+        "h": 262
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 393,
+        "y": 309,
+        "w": 348,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_n.png": {
+      "frame": {
+        "x": 138,
+        "y": 1566,
+        "w": 249,
+        "h": 174
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 249,
+        "h": 174
+      },
+      "sourceSize": {
+        "w": 249,
+        "h": 174
+      }
+    },
+    "winner_outgame_pipeline_down.png": {
+      "frame": {
+        "x": 262,
+        "y": 1118,
+        "w": 442,
+        "h": 96
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 349,
+        "y": 379,
+        "w": 442,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_pipeline_up.png": {
+      "frame": {
+        "x": 360,
+        "y": 1084,
+        "w": 442,
+        "h": 94
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 349,
+        "y": 294,
+        "w": 442,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_plank.png": {
+      "frame": {
+        "x": 766,
+        "y": 2,
+        "w": 740,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 196,
+        "y": 195,
+        "w": 740,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "winner_outgame_w.png": {
+      "frame": {
+        "x": 623,
+        "y": 1274,
+        "w": 269,
+        "h": 171
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 269,
+        "h": 171
+      },
+      "sourceSize": {
+        "w": 269,
+        "h": 171
+      }
+    },
+    "winner_outgame_win_shadow.png": {
+      "frame": {
+        "x": 600,
+        "y": 340,
+        "w": 696,
+        "h": 59
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 696,
+        "h": 59
+      },
+      "sourceSize": {
+        "w": 696,
+        "h": 59
+      }
+    },
+    "winner_zoom_1.png": {
+      "frame": {
+        "x": 452,
+        "y": 1550,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 61,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10001.png": {
+      "frame": {
+        "x": 844,
+        "y": 1681,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10002.png": {
+      "frame": {
+        "x": 1578,
+        "y": 1006,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10003.png": {
+      "frame": {
+        "x": 1670,
+        "y": 1024,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10004.png": {
+      "frame": {
+        "x": 1747,
+        "y": 388,
+        "w": 90,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 35,
+        "w": 90,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10005.png": {
+      "frame": {
+        "x": 1672,
+        "y": 1116,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10006.png": {
+      "frame": {
+        "x": 1686,
+        "y": 1358,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10007.png": {
+      "frame": {
+        "x": 1149,
+        "y": 1448,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10008.png": {
+      "frame": {
+        "x": 1269,
+        "y": 1448,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10009.png": {
+      "frame": {
+        "x": 1389,
+        "y": 1448,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10010.png": {
+      "frame": {
+        "x": 1154,
+        "y": 1540,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10011.png": {
+      "frame": {
+        "x": 480,
+        "y": 1668,
+        "w": 80,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 35,
+        "w": 80,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10012.png": {
+      "frame": {
+        "x": 562,
+        "y": 1666,
+        "w": 88,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 34,
+        "w": 88,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10013.png": {
+      "frame": {
+        "x": 1650,
+        "y": 590,
+        "w": 94,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 55,
+        "y": 32,
+        "w": 94,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10014.png": {
+      "frame": {
+        "x": 1715,
+        "y": 838,
+        "w": 96,
+        "h": 122
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 31,
+        "w": 96,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10103.png": {
+      "frame": {
+        "x": 1686,
+        "y": 1236,
+        "w": 82,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 35,
+        "w": 82,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10105.png": {
+      "frame": {
+        "x": 1246,
+        "y": 1540,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10106.png": {
+      "frame": {
+        "x": 1747,
+        "y": 510,
+        "w": 90,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 35,
+        "w": 90,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10107.png": {
+      "frame": {
+        "x": 977,
+        "y": 1434,
+        "w": 82,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 35,
+        "w": 82,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10108.png": {
+      "frame": {
+        "x": 1430,
+        "y": 1540,
+        "w": 88,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 88,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10109.png": {
+      "frame": {
+        "x": 1596,
+        "y": 1346,
+        "w": 88,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 34,
+        "w": 88,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10110.png": {
+      "frame": {
+        "x": 1335,
+        "y": 906,
+        "w": 86,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 34,
+        "w": 86,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10111.png": {
+      "frame": {
+        "x": 1715,
+        "y": 936,
+        "w": 86,
+        "h": 122
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 32,
+        "w": 86,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10112.png": {
+      "frame": {
+        "x": 978,
+        "y": 1556,
+        "w": 84,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 34,
+        "w": 84,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10113.png": {
+      "frame": {
+        "x": 978,
+        "y": 1556,
+        "w": 84,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 34,
+        "w": 84,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10114.png": {
+      "frame": {
+        "x": 1457,
+        "y": 902,
+        "w": 90,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 34,
+        "w": 90,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10115.png": {
+      "frame": {
+        "x": 652,
+        "y": 1657,
+        "w": 92,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 33,
+        "w": 92,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10116.png": {
+      "frame": {
+        "x": 641,
+        "y": 1455,
+        "w": 94,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 33,
+        "w": 94,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10117.png": {
+      "frame": {
+        "x": 763,
+        "y": 1455,
+        "w": 98,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 33,
+        "w": 98,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10124.png": {
+      "frame": {
+        "x": 880,
+        "y": 1559,
+        "w": 96,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 33,
+        "w": 96,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10201.png": {
+      "frame": {
+        "x": 760,
+        "y": 1555,
+        "w": 102,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 36,
+        "w": 102,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_10211.png": {
+      "frame": {
+        "x": 1154,
+        "y": 1660,
+        "w": 82,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 34,
+        "w": 82,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_2.png": {
+      "frame": {
+        "x": 978,
+        "y": 1678,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 62,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20001.png": {
+      "frame": {
+        "x": 1276,
+        "y": 1660,
+        "w": 82,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 36,
+        "w": 82,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20002.png": {
+      "frame": {
+        "x": 1338,
+        "y": 1540,
+        "w": 90,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 58,
+        "y": 36,
+        "w": 90,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20003.png": {
+      "frame": {
+        "x": 538,
+        "y": 1550,
+        "w": 100,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 40,
+        "w": 100,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20004.png": {
+      "frame": {
+        "x": 1609,
+        "y": 842,
+        "w": 104,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 38,
+        "w": 104,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20005.png": {
+      "frame": {
+        "x": 746,
+        "y": 1659,
+        "w": 96,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 56,
+        "y": 40,
+        "w": 96,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20006.png": {
+      "frame": {
+        "x": 1578,
+        "y": 1126,
+        "w": 92,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 41,
+        "w": 92,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20007.png": {
+      "frame": {
+        "x": 640,
+        "y": 1551,
+        "w": 104,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 52,
+        "y": 36,
+        "w": 104,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20008.png": {
+      "frame": {
+        "x": 1715,
+        "y": 736,
+        "w": 100,
+        "h": 122
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 52,
+        "y": 33,
+        "w": 100,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20009.png": {
+      "frame": {
+        "x": 1338,
+        "y": 994,
+        "w": 122,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 30,
+        "w": 122,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20010.png": {
+      "frame": {
+        "x": 1150,
+        "y": 1186,
+        "w": 148,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 24,
+        "w": 148,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20012.png": {
+      "frame": {
+        "x": 1150,
+        "y": 1318,
+        "w": 144,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 26,
+        "w": 144,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20013.png": {
+      "frame": {
+        "x": 1462,
+        "y": 994,
+        "w": 114,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 32,
+        "w": 114,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20014.png": {
+      "frame": {
+        "x": 1335,
+        "y": 766,
+        "w": 114,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 16,
+        "w": 114,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_20016.png": {
+      "frame": {
+        "x": 1589,
+        "y": 734,
+        "w": 106,
+        "h": 124
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 30,
+        "w": 106,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31002.png": {
+      "frame": {
+        "x": 1064,
+        "y": 1674,
+        "w": 88,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 41,
+        "w": 88,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31004.png": {
+      "frame": {
+        "x": 1520,
+        "y": 1536,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31005.png": {
+      "frame": {
+        "x": 1061,
+        "y": 1432,
+        "w": 86,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 36,
+        "w": 86,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31007.png": {
+      "frame": {
+        "x": 1396,
+        "y": 1660,
+        "w": 84,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 37,
+        "w": 84,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31008.png": {
+      "frame": {
+        "x": 1680,
+        "y": 1478,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31009.png": {
+      "frame": {
+        "x": 1674,
+        "y": 1564,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_31010.png": {
+      "frame": {
+        "x": 1674,
+        "y": 1650,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 57,
+        "y": 38,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_32007.png": {
+      "frame": {
+        "x": 1064,
+        "y": 1552,
+        "w": 88,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 35,
+        "w": 88,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_32008.png": {
+      "frame": {
+        "x": 1154,
+        "y": 1744,
+        "w": 88,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 36,
+        "w": 88,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_32009.png": {
+      "frame": {
+        "x": 1274,
+        "y": 1744,
+        "w": 88,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 36,
+        "w": 88,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_32010.png": {
+      "frame": {
+        "x": 1394,
+        "y": 1746,
+        "w": 88,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 36,
+        "w": 88,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_4.png": {
+      "frame": {
+        "x": 1451,
+        "y": 734,
+        "w": 136,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 42,
+        "w": 136,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_5.png": {
+      "frame": {
+        "x": 1406,
+        "y": 1346,
+        "w": 100,
+        "h": 120
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 51,
+        "y": 34,
+        "w": 100,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_6.png": {
+      "frame": {
+        "x": 1300,
+        "y": 1222,
+        "w": 100,
+        "h": 130
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 25,
+        "w": 100,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    },
+    "winner_zoom_60001.png": {
+      "frame": {
+        "x": 1324,
+        "y": 530,
+        "w": 154,
+        "h": 122
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 45,
+        "y": 33,
+        "w": 154,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 240
+      }
+    }
+  },
+  "meta": {
+    "image": "GameOver.png",
+    "size": {
+      "w": 1839,
+      "h": 1839
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+"1":{"level_range":[1,5],"buff_weight":[[1,100],[2,20]]},
+"2":{"level_range":[6,10],"buff_weight":[[1,100],[2,120]]},
+"3":{"level_range":[11,15],"buff_weight":[[2,100],[3,100]]},
+"4":{"level_range":[16,19],"buff_weight":[[3,100],[2,50]]}
+}

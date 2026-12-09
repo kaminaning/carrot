@@ -1,0 +1,18 @@
+{
+     "ios": ["http://exlnk.cn/wbVF8", "http://exlnk.cn/eKy94", "","http://exlnk.cn/GS7iY"],
+    "Official": ["http://exlnk.cn/YJM5D", "http://exlnk.cn/9MHxa", "", "http://exlnk.cn/jCiKe"],
+    "Haoyou": ["http://exlnk.cn/56WCu", "http://exlnk.cn/jIW1V","", "http://exlnk.cn/npoDH"],
+    "Taptap": ["http://exlnk.cn/wDu4i", "http://exlnk.cn/adQm9", "", "http://exlnk.cn/OpaeT"],
+    "XiaoMi": ["http://exlnk.cn/M7F47", "http://exlnk.cn/fp3Dj", "", "http://exlnk.cn/Qx6Nh"],
+    "Vivo": ["http://exlnk.cn/9qPQZ", "http://exlnk.cn/cpvVr"],
+    "Oppo": ["http://exlnk.cn/rFD6p", "http://exlnk.cn/DipgR"],
+    "Huawei": ["http://exlnk.cn/jJNCA", "http://exlnk.cn/jHeVE", "", "http://exlnk.cn/n8n4o"],
+    "Yingyongbao": ["http://exlnk.cn/iOVLl", "http://exlnk.cn/AakFK", "", "http://exlnk.cn/3PWPk"],
+    "4399": ["http://exlnk.cn/k16lQ", "http://exlnk.cn/Tp5DK"],
+    "Qihoo": ["http://exlnk.cn/TTH0H", "http://exlnk.cn/9TuEo"],
+    "Jiuyou": ["http://exlnk.cn/b3JTo", "http://exlnk.cn/vtCFZ", "", "http://exlnk.cn/kSJrj"],
+    "Wandoujia": ["http://exlnk.cn/b3JTo", "http://exlnk.cn/vtCFZ", "", "http://exlnk.cn/kSJrj"],
+    "Baidu": ["http://exlnk.cn/14vRg", "http://exlnk.cn/DN3Lp"],
+    "Meizu": ["http://exlnk.cn/YJMw5", "http://exlnk.cn/aY0zh"],
+    "Miguyun": ["http://exlnk.cn/YJM5D", "http://exlnk.cn/9MHxa", "", "http://exlnk.cn/jCiKe"]
+}

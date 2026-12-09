@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "main_stage": 660,
+    "main_stage_map": 749,
+    "main_stage_wave": 655,
+    "stage_monster": 65,
+    "turret_proto": 98,
+    "tower_config": 30,
+    "skill_proto": 746,
+    "props_proto": 11,
+    "stage_obstacle": 52
+  },
+  "v9CountMismatches": [],
+  "waveCountMismatches": [
+    {
+      "waveTableId": "110201",
+      "declaredWaveCount": 13,
+      "actualGroupCount": 18
+    },
+    {
+      "waveTableId": "110207",
+      "declaredWaveCount": 15,
+      "actualGroupCount": 18
+    }
+  ],
+  "waveCountWarnings": [
+    {
+      "waveTableId": "110201",
+      "declaredWaveCount": 13,
+      "actualGroupCount": 18
+    },
+    {
+      "waveTableId": "110207",
+      "declaredWaveCount": 15,
+      "actualGroupCount": 18
+    }
+  ],
+  "unexpectedWaveCountMismatches": [],
+  "stages": [
+    {
+      "stageId": "1_1",
+      "mapId": "1001",
+      "waveTableId": 10101,
+      "waveCount": 4,
+      "initMoney": 1000,
+      "propMoney": 210
+    },
+    {
+      "stageId": "1_2",
+      "mapId": "1002",
+      "waveTableId": 10102,
+      "waveCount": 5,
+      "initMoney": 1800,
+      "propMoney": 560
+    },
+    {
+      "stageId": "1_3",
+      "mapId": "1003",
+      "waveTableId": 10103,
+      "waveCount": 5,
+      "initMoney": 1250,
+      "propMoney": 1220
+    }
+  ]
+}

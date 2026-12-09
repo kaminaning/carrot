@@ -1,0 +1,4 @@
+{
+"1":{"openid":401,"mapid":[71101,71102,71103,71104,71105,71106,71107,71108,71109,71110],"towernum":[4,8],"propratio":22000,"monsterratio":5000,"winexp":0,"boxhp":4000,"sboxmoney":40,"bboxmoney":200,"carnum":[1,1],"carratio":8,"carmoney":200,"carhp":20000},
+"2":{"openid":402,"mapid":[72101,72102,72103,72104,72105,72106,72107,72108,72109,72110],"towernum":[4,10],"propratio":26000,"monsterratio":6000,"winexp":0,"boxhp":18000,"sboxmoney":120,"bboxmoney":600,"carnum":[2,2],"carratio":8,"carmoney":200,"carhp":20000}
+}

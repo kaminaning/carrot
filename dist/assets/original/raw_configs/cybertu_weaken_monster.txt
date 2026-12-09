@@ -1,0 +1,12 @@
+{
+"1":{"type":10,"describe":"终极BOSS","value":6000},
+"2":{"type":18,"describe":"金币车","value":6000},
+"3":{"type":19,"describe":"糖果飞碟","value":6000},
+"4":{"type":20,"describe":"绕圈BOSS","value":6000},
+"5":{"type":22,"describe":"奖励气球","value":6000},
+"6":{"type":23,"describe":"年兽小怪","value":6000},
+"7":{"type":24,"describe":"年兽飞行小怪","value":6000},
+"8":{"type":25,"describe":"年兽飞行小怪","value":6000},
+"9":{"type":26,"describe":"年兽BOSS","value":6000},
+"10":{"type":27,"describe":"福袋盲盒飞行怪","value":6000}
+}

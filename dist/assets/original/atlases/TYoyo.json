@@ -1,0 +1,814 @@
+{
+  "frames": {
+    "PYoyo-11.png": {
+      "frame": {
+        "x": 244,
+        "y": 92,
+        "w": 8,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 0,
+        "w": 8,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 178
+      }
+    },
+    "PYoyo-21.png": {
+      "frame": {
+        "x": 240,
+        "y": 276,
+        "w": 12,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 12,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 178
+      }
+    },
+    "PYoyo-31.png": {
+      "frame": {
+        "x": 230,
+        "y": 456,
+        "w": 16,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 16,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 20,
+        "h": 178
+      }
+    },
+    "PYoyo01.png": {
+      "frame": {
+        "x": 134,
+        "y": 1080,
+        "w": 46,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 50,
+        "w": 46,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo02.png": {
+      "frame": {
+        "x": 192,
+        "y": 908,
+        "w": 66,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 28,
+        "w": 66,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo03.png": {
+      "frame": {
+        "x": 134,
+        "y": 894,
+        "w": 76,
+        "h": 56
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 30,
+        "w": 76,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo04.png": {
+      "frame": {
+        "x": 146,
+        "y": 686,
+        "w": 78,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 25,
+        "w": 78,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo05.png": {
+      "frame": {
+        "x": 134,
+        "y": 820,
+        "w": 72,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 24,
+        "w": 72,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo11.png": {
+      "frame": {
+        "x": 150,
+        "y": 2,
+        "w": 96,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 5,
+        "w": 96,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo12.png": {
+      "frame": {
+        "x": 150,
+        "y": 366,
+        "w": 88,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 7,
+        "w": 88,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo13.png": {
+      "frame": {
+        "x": 150,
+        "y": 92,
+        "w": 92,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 6,
+        "w": 92,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo14.png": {
+      "frame": {
+        "x": 150,
+        "y": 184,
+        "w": 90,
+        "h": 92
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4,
+        "w": 90,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo15.png": {
+      "frame": {
+        "x": 150,
+        "y": 276,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 5,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 100
+      }
+    },
+    "PYoyo21.png": {
+      "frame": {
+        "x": 2,
+        "y": 976,
+        "w": 130,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 130,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PYoyo22.png": {
+      "frame": {
+        "x": 2,
+        "y": 1230,
+        "w": 124,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 2,
+        "w": 124,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PYoyo23.png": {
+      "frame": {
+        "x": 2,
+        "y": 720,
+        "w": 130,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 130,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PYoyo24.png": {
+      "frame": {
+        "x": 2,
+        "y": 848,
+        "w": 126,
+        "h": 130
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 126,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PYoyo25.png": {
+      "frame": {
+        "x": 2,
+        "y": 1102,
+        "w": 126,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PYoyo31.png": {
+      "frame": {
+        "x": 2,
+        "y": 292,
+        "w": 146,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 4,
+        "w": 146,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "PYoyo32.png": {
+      "frame": {
+        "x": 2,
+        "y": 578,
+        "w": 142,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 4,
+        "w": 142,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "PYoyo33.png": {
+      "frame": {
+        "x": 2,
+        "y": 148,
+        "w": 146,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 5,
+        "w": 146,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "PYoyo34.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 144,
+        "h": 146
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 144,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "PYoyo35.png": {
+      "frame": {
+        "x": 2,
+        "y": 434,
+        "w": 142,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 142,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "Yoyo-11.png": {
+      "frame": {
+        "x": 194,
+        "y": 1240,
+        "w": 58,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 4,
+        "w": 58,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo-12.png": {
+      "frame": {
+        "x": 182,
+        "y": 1038,
+        "w": 66,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 66,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo-13.png": {
+      "frame": {
+        "x": 182,
+        "y": 1038,
+        "w": 66,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 66,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo00.png": {
+      "frame": {
+        "x": 146,
+        "y": 454,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Yoyo01.png": {
+      "frame": {
+        "x": 146,
+        "y": 534,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Yoyo11.png": {
+      "frame": {
+        "x": 134,
+        "y": 1032,
+        "w": 46,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 11,
+        "w": 46,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo12.png": {
+      "frame": {
+        "x": 198,
+        "y": 852,
+        "w": 54,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 7,
+        "w": 54,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo13.png": {
+      "frame": {
+        "x": 204,
+        "y": 750,
+        "w": 48,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 9,
+        "w": 48,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo14.png": {
+      "frame": {
+        "x": 204,
+        "y": 802,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 10,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo21.png": {
+      "frame": {
+        "x": 134,
+        "y": 972,
+        "w": 56,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 6,
+        "w": 56,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo22.png": {
+      "frame": {
+        "x": 130,
+        "y": 1174,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 2,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo23.png": {
+      "frame": {
+        "x": 192,
+        "y": 976,
+        "w": 60,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 5,
+        "w": 60,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo24.png": {
+      "frame": {
+        "x": 128,
+        "y": 1306,
+        "w": 62,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 3,
+        "w": 62,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo31.png": {
+      "frame": {
+        "x": 134,
+        "y": 750,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo32.png": {
+      "frame": {
+        "x": 146,
+        "y": 614,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo33.png": {
+      "frame": {
+        "x": 182,
+        "y": 1106,
+        "w": 66,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 66,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Yoyo34.png": {
+      "frame": {
+        "x": 128,
+        "y": 1240,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    }
+  },
+  "meta": {
+    "image": "TYoyo.png",
+    "size": {
+      "w": 254,
+      "h": 1372
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

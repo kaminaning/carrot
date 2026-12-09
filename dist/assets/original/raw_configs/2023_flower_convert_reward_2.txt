@@ -1,0 +1,8 @@
+{
+"1":{"level":2,"reward_id":31010,"amount":[1,2],"amount_weight":[1000,900],"type_weight":500},
+"2":{"level":2,"reward_id":31007,"amount":[1,2,3],"amount_weight":[1000,1000,200],"type_weight":500},
+"3":{"level":2,"reward_id":6,"amount":[4,5,6],"amount_weight":[200,1000,200],"type_weight":500},
+"4":{"level":2,"reward_id":7,"amount":[4,5,6],"amount_weight":[1000,800,400],"type_weight":500},
+"5":{"level":2,"reward_id":9,"amount":[2,3,4],"amount_weight":[1000,800,400],"type_weight":500},
+"6":{"level":2,"reward_id":2,"amount":[2000,3000,4000],"amount_weight":[1000,600,200],"type_weight":500}
+}

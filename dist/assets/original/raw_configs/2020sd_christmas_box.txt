@@ -1,0 +1,7 @@
+{
+"54":{"appear_weight":10,"normal_hp":1000,"reward":[[10203,10]],"count":[[1,2]]},
+"55":{"appear_weight":10,"normal_hp":1000,"reward":[[10202,10]],"count":[[2,5]]},
+"56":{"appear_weight":10,"normal_hp":1000,"reward":[[2,10],[1,5]],"count":[[200,600],[2,5]]},
+"57":{"appear_weight":10,"normal_hp":2500,"reward":[[10203,10]],"count":[[4,7]]},
+"58":{"appear_weight":10,"normal_hp":2000,"reward":[[10202,10]],"count":[[7,15]]}
+}

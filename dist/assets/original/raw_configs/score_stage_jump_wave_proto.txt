@@ -1,0 +1,5 @@
+{"10":{"money":3000,"object":20,"score":120000},
+"20":{"money":12000,"object":30,"score":700000},
+"30":{"money":30000,"object":35,"score":2000000},
+"40":{"money":40000,"object":40,"score":3500000},
+"50":{"money":55000,"object":40,"score":7200000}}

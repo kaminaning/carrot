@@ -1,0 +1,6 @@
+{
+"1":{"producttype":1,"gainfrom":1,"name":"美妆盒","description":"轻拿轻放！箱子里都是易碎品！","weight":100},
+"3":{"producttype":3,"gainfrom":1,"name":"保洁桶","description":"爱护派对环境，争做文明观众。","weight":100},
+"2":{"producttype":2,"gainfrom":1,"name":"美食篮","description":"肚子饿了？先开这篮！","weight":100},
+"4":{"producttype":4,"gainfrom":1,"name":"玩具箱","description":"玩具们的集体宿舍，偶尔会偷偷跑出来捣蛋。","weight":100}
+}

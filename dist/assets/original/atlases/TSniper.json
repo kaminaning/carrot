@@ -1,0 +1,894 @@
+{
+  "frames": {
+    "PSniper01.png": {
+      "frame": {
+        "x": 348,
+        "y": 388,
+        "w": 38,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 14,
+        "w": 38,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper02.png": {
+      "frame": {
+        "x": 202,
+        "y": 262,
+        "w": 60,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 3,
+        "w": 60,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper03.png": {
+      "frame": {
+        "x": 230,
+        "y": 324,
+        "w": 60,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 3,
+        "w": 60,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper1-1.png": {
+      "frame": {
+        "x": 124,
+        "y": 174,
+        "w": 78,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 7,
+        "w": 78,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper1-2.png": {
+      "frame": {
+        "x": 82,
+        "y": 326,
+        "w": 74,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 5,
+        "w": 74,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper1-3.png": {
+      "frame": {
+        "x": 124,
+        "y": 248,
+        "w": 76,
+        "h": 76
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 5,
+        "w": 76,
+        "h": 76
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper11.png": {
+      "frame": {
+        "x": 348,
+        "y": 308,
+        "w": 22,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 2,
+        "w": 22,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper12.png": {
+      "frame": {
+        "x": 290,
+        "y": 284,
+        "w": 22,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 0,
+        "w": 22,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper13.png": {
+      "frame": {
+        "x": 230,
+        "y": 386,
+        "w": 26,
+        "h": 50
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 7,
+        "w": 26,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper14.png": {
+      "frame": {
+        "x": 82,
+        "y": 402,
+        "w": 28,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 7,
+        "w": 28,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSniper2-1.png": {
+      "frame": {
+        "x": 2,
+        "y": 112,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper2-2.png": {
+      "frame": {
+        "x": 119,
+        "y": 2,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper2-3.png": {
+      "frame": {
+        "x": 2,
+        "y": 204,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper21.png": {
+      "frame": {
+        "x": 202,
+        "y": 94,
+        "w": 24,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 4,
+        "w": 24,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper22.png": {
+      "frame": {
+        "x": 204,
+        "y": 174,
+        "w": 24,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 5,
+        "w": 24,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper23.png": {
+      "frame": {
+        "x": 158,
+        "y": 398,
+        "w": 32,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 13,
+        "w": 32,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper24.png": {
+      "frame": {
+        "x": 264,
+        "y": 262,
+        "w": 24,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 32,
+        "y": 17,
+        "w": 24,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper3-1.png": {
+      "frame": {
+        "x": 2,
+        "y": 112,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper3-2.png": {
+      "frame": {
+        "x": 119,
+        "y": 2,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper3-3.png": {
+      "frame": {
+        "x": 2,
+        "y": 204,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSniper31.png": {
+      "frame": {
+        "x": 94,
+        "y": 220,
+        "w": 28,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41,
+        "y": 6,
+        "w": 28,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 110
+      }
+    },
+    "PSniper32.png": {
+      "frame": {
+        "x": 94,
+        "y": 112,
+        "w": 28,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41,
+        "y": 3,
+        "w": 28,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 110
+      }
+    },
+    "PSniper33.png": {
+      "frame": {
+        "x": 230,
+        "y": 224,
+        "w": 36,
+        "h": 74
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 16,
+        "w": 36,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 110
+      }
+    },
+    "PSniper34.png": {
+      "frame": {
+        "x": 2,
+        "y": 380,
+        "w": 34,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 39,
+        "y": 12,
+        "w": 34,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 110
+      }
+    },
+    "Sniper-11.png": {
+      "frame": {
+        "x": 372,
+        "y": 218,
+        "w": 58,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 6,
+        "w": 58,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper-12.png": {
+      "frame": {
+        "x": 158,
+        "y": 326,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper-13.png": {
+      "frame": {
+        "x": 158,
+        "y": 326,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper00.png": {
+      "frame": {
+        "x": 211,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sniper00_blank.png": {
+      "frame": {
+        "x": 291,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sniper01.png": {
+      "frame": {
+        "x": 2,
+        "y": 296,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sniper01_blank.png": {
+      "frame": {
+        "x": 124,
+        "y": 94,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sniper11.png": {
+      "frame": {
+        "x": 372,
+        "y": 334,
+        "w": 54,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 9,
+        "w": 54,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper12.png": {
+      "frame": {
+        "x": 292,
+        "y": 366,
+        "w": 54,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 9,
+        "w": 54,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper13.png": {
+      "frame": {
+        "x": 292,
+        "y": 308,
+        "w": 54,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 5,
+        "w": 54,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper14.png": {
+      "frame": {
+        "x": 372,
+        "y": 278,
+        "w": 54,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 3,
+        "w": 54,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper21.png": {
+      "frame": {
+        "x": 369,
+        "y": 2,
+        "w": 62,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 5,
+        "w": 62,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper22.png": {
+      "frame": {
+        "x": 230,
+        "y": 156,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper23.png": {
+      "frame": {
+        "x": 364,
+        "y": 152,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper24.png": {
+      "frame": {
+        "x": 306,
+        "y": 218,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper31.png": {
+      "frame": {
+        "x": 296,
+        "y": 152,
+        "w": 66,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 66,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper32.png": {
+      "frame": {
+        "x": 228,
+        "y": 86,
+        "w": 66,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0,
+        "w": 66,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper33.png": {
+      "frame": {
+        "x": 296,
+        "y": 82,
+        "w": 66,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0,
+        "w": 66,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sniper34.png": {
+      "frame": {
+        "x": 364,
+        "y": 82,
+        "w": 66,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0,
+        "w": 66,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "tsnipersmog.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 115,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 108
+      }
+    }
+  },
+  "meta": {
+    "image": "TSniper.png",
+    "size": {
+      "w": 432,
+      "h": 432
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+"1":{"reward_id":[8,12],"weight":[[70,120],[1,2]],"count":[[10301,20],[10306,20],[10308,10]],"extra_reward_id":[4],"extra_count":[5],"extra_probably":[60]},
+"2":{"reward_id":[8,12],"weight":[[90,150],[1,2]],"count":[[10302,20],[10305,20],[10306,10],[10308,10]],"extra_reward_id":[4],"extra_count":[5],"extra_probably":[70]},
+"3":{"reward_id":[8,12],"weight":[[150,180],[1,2]],"count":[[10302,10],[10304,20],[10309,20]],"extra_reward_id":[4],"extra_count":[5],"extra_probably":[80]},
+"4":{"reward_id":[20006,12],"weight":[[4,5],[1,1]],"count":[[10314,10],[10315,20],[10316,10]],"extra_reward_id":[4],"extra_count":[5],"extra_probably":[40]}
+}

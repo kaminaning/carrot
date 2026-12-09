@@ -1,0 +1,514 @@
+{
+  "frames": {
+    "Arrow-11.png": {
+      "frame": {
+        "x": 204,
+        "y": 86,
+        "w": 60,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 4,
+        "w": 60,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow-12.png": {
+      "frame": {
+        "x": 136,
+        "y": 86,
+        "w": 66,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 66,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow-13.png": {
+      "frame": {
+        "x": 2,
+        "y": 204,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow00.png": {
+      "frame": {
+        "x": 62,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Arrow00_blank.png": {
+      "frame": {
+        "x": 222,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Arrow01.png": {
+      "frame": {
+        "x": 142,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Arrow01_blank.png": {
+      "frame": {
+        "x": 2,
+        "y": 124,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Arrow11.png": {
+      "frame": {
+        "x": 80,
+        "y": 120,
+        "w": 70,
+        "h": 54
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 8,
+        "w": 70,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow12.png": {
+      "frame": {
+        "x": 136,
+        "y": 154,
+        "w": 70,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 11,
+        "w": 70,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow13.png": {
+      "frame": {
+        "x": 136,
+        "y": 272,
+        "w": 70,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow21.png": {
+      "frame": {
+        "x": 208,
+        "y": 148,
+        "w": 70,
+        "h": 56
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 6,
+        "w": 70,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow22.png": {
+      "frame": {
+        "x": 266,
+        "y": 82,
+        "w": 70,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 70,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow23.png": {
+      "frame": {
+        "x": 208,
+        "y": 220,
+        "w": 70,
+        "h": 56
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow31.png": {
+      "frame": {
+        "x": 74,
+        "y": 254,
+        "w": 70,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 70,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow32.png": {
+      "frame": {
+        "x": 266,
+        "y": 154,
+        "w": 70,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 12,
+        "w": 70,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Arrow33.png": {
+      "frame": {
+        "x": 136,
+        "y": 210,
+        "w": 70,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PArrow01.png": {
+      "frame": {
+        "x": 2,
+        "y": 276,
+        "w": 40,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 15,
+        "w": 40,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PArrow02.png": {
+      "frame": {
+        "x": 80,
+        "y": 192,
+        "w": 54,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 1,
+        "w": 54,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PArrow11.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow12.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow21.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow22.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow31.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow32.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 32,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 70
+      }
+    },
+    "PArrow64.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 58,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 0,
+        "w": 58,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 120
+      }
+    }
+  },
+  "meta": {
+    "image": "TArrow.png",
+    "size": {
+      "w": 326,
+      "h": 326
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

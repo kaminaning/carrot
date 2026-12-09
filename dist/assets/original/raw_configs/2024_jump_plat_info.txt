@@ -1,0 +1,7 @@
+{
+"1":{"rewards":[10248,5],"width":250,"edge_width":0},
+"2":{"rewards":[10248,5],"width":202,"edge_width":0},
+"3":{"rewards":[10248,5],"width":154,"edge_width":0},
+"4":{"rewards":[10248,5],"width":108,"edge_width":0},
+"5":{"rewards":[10248,5],"width":159,"edge_width":0}
+}

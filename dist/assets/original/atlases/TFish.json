@@ -1,0 +1,614 @@
+{
+  "frames": {
+    "Fish-11.png": {
+      "frame": {
+        "x": 261,
+        "y": 380,
+        "w": 62,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 4,
+        "w": 62,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish-12.png": {
+      "frame": {
+        "x": 261,
+        "y": 380,
+        "w": 62,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 4,
+        "w": 62,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish-13.png": {
+      "frame": {
+        "x": 317,
+        "y": 160,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish00.png": {
+      "frame": {
+        "x": 2,
+        "y": 420,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Fish00_blank.png": {
+      "frame": {
+        "x": 170,
+        "y": 420,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Fish01.png": {
+      "frame": {
+        "x": 86,
+        "y": 420,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Fish01_blank.png": {
+      "frame": {
+        "x": 200,
+        "y": 228,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Fish11.png": {
+      "frame": {
+        "x": 325,
+        "y": 442,
+        "w": 50,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 5,
+        "w": 50,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish12.png": {
+      "frame": {
+        "x": 385,
+        "y": 442,
+        "w": 52,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 9,
+        "w": 52,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish13.png": {
+      "frame": {
+        "x": 452,
+        "y": 118,
+        "w": 46,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 1,
+        "w": 46,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish21.png": {
+      "frame": {
+        "x": 325,
+        "y": 374,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish22.png": {
+      "frame": {
+        "x": 261,
+        "y": 308,
+        "w": 70,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 70,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish23.png": {
+      "frame": {
+        "x": 393,
+        "y": 304,
+        "w": 58,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 0,
+        "w": 58,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish31.png": {
+      "frame": {
+        "x": 316,
+        "y": 232,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish32.png": {
+      "frame": {
+        "x": 388,
+        "y": 232,
+        "w": 70,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 5,
+        "w": 70,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Fish33.png": {
+      "frame": {
+        "x": 389,
+        "y": 160,
+        "w": 60,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 60,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFish-11.png": {
+      "frame": {
+        "x": 452,
+        "y": 220,
+        "w": 70,
+        "h": 36
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 70,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PFish-12.png": {
+      "frame": {
+        "x": 278,
+        "y": 228,
+        "w": 74,
+        "h": 36
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 74,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PFish-13.png": {
+      "frame": {
+        "x": 382,
+        "y": 118,
+        "w": 68,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 1,
+        "w": 68,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PFish-21.png": {
+      "frame": {
+        "x": 439,
+        "y": 442,
+        "w": 50,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 125,
+        "y": 125,
+        "w": 50,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish-22.png": {
+      "frame": {
+        "x": 323,
+        "y": 304,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 116,
+        "y": 116,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish-23.png": {
+      "frame": {
+        "x": 382,
+        "y": 2,
+        "w": 114,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 92,
+        "w": 114,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish-24.png": {
+      "frame": {
+        "x": 224,
+        "y": 2,
+        "w": 156,
+        "h": 156
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 72,
+        "y": 72,
+        "w": 156,
+        "h": 156
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish-25.png": {
+      "frame": {
+        "x": 2,
+        "y": 222,
+        "w": 196,
+        "h": 196
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 53,
+        "w": 196,
+        "h": 196
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish-26.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 220,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 40,
+        "y": 42,
+        "w": 220,
+        "h": 218
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "PFish01.png": {
+      "frame": {
+        "x": 451,
+        "y": 180,
+        "w": 40,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 17,
+        "w": 40,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFish02.png": {
+      "frame": {
+        "x": 391,
+        "y": 374,
+        "w": 66,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 4,
+        "w": 66,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFish11.png": {
+      "frame": {
+        "x": 248,
+        "y": 444,
+        "w": 49,
+        "h": 67
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 49,
+        "h": 67
+      },
+      "sourceSize": {
+        "w": 53,
+        "h": 73
+      }
+    },
+    "PFish21.png": {
+      "frame": {
+        "x": 200,
+        "y": 308,
+        "w": 59,
+        "h": 83
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 3,
+        "w": 59,
+        "h": 83
+      },
+      "sourceSize": {
+        "w": 63,
+        "h": 89
+      }
+    },
+    "PFish31.png": {
+      "frame": {
+        "x": 224,
+        "y": 160,
+        "w": 66,
+        "h": 91
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 4,
+        "w": 66,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 99
+      }
+    }
+  },
+  "meta": {
+    "image": "TFish.png",
+    "size": {
+      "w": 500,
+      "h": 500
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

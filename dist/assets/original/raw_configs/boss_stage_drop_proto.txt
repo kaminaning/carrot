@@ -1,0 +1,4 @@
+{"1_20001":{"quality":1,"drop_id":1,"prop_id":20001},
+"2_20002":{"quality":1,"drop_id":2,"prop_id":20002},
+"3_20004":{"quality":1,"drop_id":3,"prop_id":20004},
+"4_20005":{"quality":1,"drop_id":4,"prop_id":20005}}

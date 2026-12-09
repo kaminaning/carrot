@@ -1,0 +1,5 @@
+{
+"1":{"type":365,"wave":[1,5],"token":[2,5],"skillcd":12},
+"2":{"type":366,"wave":[4,9],"token":[2,5],"skillcd":10},
+"3":{"type":367,"wave":[10,22],"token":[2,5],"skillcd":10}
+}

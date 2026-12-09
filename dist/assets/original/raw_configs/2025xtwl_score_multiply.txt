@@ -1,0 +1,7 @@
+{
+"1":{"attack":[0,200000],"boss_value_multiply":40},
+"2":{"attack":[200001,350000],"boss_value_multiply":34},
+"3":{"attack":[350001,500000],"boss_value_multiply":28},
+"4":{"attack":[500001,650000],"boss_value_multiply":22},
+"5":{"attack":[650001,9999999],"boss_value_multiply":16}
+}

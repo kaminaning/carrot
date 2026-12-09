@@ -1,0 +1,6 @@
+{
+"1":{"change_reward":[10301,10306,10308],"change_count":[4,4,2]},
+"2":{"change_reward":[10302,10305,10306,10308],"change_count":[3,3,2,2]},
+"3":{"change_reward":[10302,10304,10306,10309],"change_count":[3,2,3,2]},
+"4":{"change_reward":[10314,10315,10316],"change_count":[1,2,2]}
+}

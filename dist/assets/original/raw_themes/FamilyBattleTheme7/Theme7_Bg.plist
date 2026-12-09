@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>Theme7_bg.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{0,0}</string>
+                <key>spriteSize</key>
+                <string>{1920,640}</string>
+                <key>spriteSourceSize</key>
+                <string>{1920,640}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{1920,640}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>pixelFormat</key>
+            <string>RGBA8888</string>
+            <key>premultiplyAlpha</key>
+            <true/>
+            <key>realTextureFileName</key>
+            <string>Theme7_Bg.pvr.ccz</string>
+            <key>size</key>
+            <string>{1924,644}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:9d83ffb58cec1e4cdd89269aa2645610:6eb41b3d57e19745af2665689daff0a3:03e5d0b0c789069e31e2d7c6d259211d$</string>
+            <key>textureFileName</key>
+            <string>Theme7_Bg.pvr.ccz</string>
+        </dict>
+    </dict>
+</plist>

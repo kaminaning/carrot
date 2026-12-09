@@ -1,0 +1,74 @@
+{
+  "frames": {
+    "Theme6_bg.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 640
+      }
+    },
+    "theme6_bg_l.png": {
+      "frame": {
+        "x": 1921,
+        "y": 0,
+        "w": 92,
+        "h": 500
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 500
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 500
+      }
+    },
+    "theme6_bg_r.png": {
+      "frame": {
+        "x": 1921,
+        "y": 501,
+        "w": 92,
+        "h": 500
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 0,
+        "w": 92,
+        "h": 500
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 500
+      }
+    }
+  },
+  "meta": {
+    "image": "Theme6_Bg.png",
+    "size": {
+      "w": 2013,
+      "h": 1001
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

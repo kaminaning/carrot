@@ -1,0 +1,8 @@
+{
+"1":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"幻夜之城"},
+"2":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"龙城遗迹"},
+"3":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"暗夜古堡"},
+"4":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"桃源仙宫"},
+"5":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"木偶剧院"},
+"6":{"bossprotolist":[],"questid":0,"specialstagelist":[],"name":"极地前哨"}
+}

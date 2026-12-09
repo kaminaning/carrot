@@ -1,0 +1,3 @@
+{
+"1":{"propcount":3,"propsum":4}
+}

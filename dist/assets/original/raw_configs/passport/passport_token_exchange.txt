@@ -1,0 +1,78 @@
+{
+    "5": {
+        "1": {
+            "award_id": 10126,
+            "award": "萝白白",
+            "count": 10,
+            "token_price": 25,
+            "time": 5,
+            "button": 1
+        },
+        "2": {
+            "award_id": 10123,
+            "award": "阿偶",
+            "count": 10,
+            "token_price": 25,
+            "time": 5,
+            "button": 1
+        },
+        "3": {
+            "award_id": 110042,
+            "award": "牵框初",
+            "count": 1,
+            "token_price": 25,
+            "time": 1,
+            "button": 2
+        },
+        "4": {
+            "award_id": 110043,
+            "award": "牵框初",
+            "count": 1,
+            "token_price": 35,
+            "time": 1,
+            "button": 2
+        },
+        "5": {
+            "award_id": 2,
+            "award": "金币",
+            "count": 2000,
+            "token_price": 5,
+            "time": 30,
+            "button": 2
+        }
+    },
+    "6": {
+        "1": {
+            "award_id": 10127,
+            "award": "波塞冬",
+            "count": 10,
+            "token_price": 25,
+            "time": 5,
+            "button": 1
+        },
+        "2": {
+            "award_id": 20008,
+            "award": "柿子",
+            "count": 15,
+            "token_price": 20,
+            "time": 5,
+            "button": 1
+        },
+        "3": {
+            "award_id": 110025,
+            "award": "群荟框",
+            "count": 1,
+            "token_price": 35,
+            "time": 1,
+            "button": 2
+        },
+        "4": {
+            "award_id": 2,
+            "award": "金币",
+            "count": 2000,
+            "token_price": 5,
+            "time": 30,
+            "button": 2
+        }
+    }
+}

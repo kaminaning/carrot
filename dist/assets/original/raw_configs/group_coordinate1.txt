@@ -1,0 +1,12 @@
+{
+"1":{"type":1,"coordinate":[887,70],"zorder":3},
+"2":{"type":1,"coordinate":[720,163],"zorder":2},
+"3":{"type":1,"coordinate":[1079,153],"zorder":2},
+"4":{"type":2,"coordinate":[612,273],"zorder":1},
+"5":{"type":2,"coordinate":[488,224],"zorder":3},
+"6":{"type":2,"coordinate":[514,34],"zorder":4},
+"7":{"type":2,"coordinate":[1142,3],"zorder":4},
+"8":{"type":2,"coordinate":[1168,270],"zorder":1},
+"9":{"type":2,"coordinate":[1358,3],"zorder":4},
+"10":{"type":2,"coordinate":[384,280],"zorder":1}
+}

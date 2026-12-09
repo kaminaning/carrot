@@ -1,0 +1,3 @@
+{
+"ghost":{"power":62,"frequency":100,"range":170,"speedreduce":50,"speedduration":1000}
+}

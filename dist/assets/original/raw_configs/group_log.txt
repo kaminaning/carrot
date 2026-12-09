@@ -1,0 +1,6 @@
+{
+"101":{"name":"绿丁","type":1,"describe":"【绿泡泡】","animation":0},
+"102":{"name":"黄鱼","type":1,"describe":"【黄辣丁】","animation":0},
+"103":{"name":"蓝水","type":1,"describe":"【蓝水滴】","animation":0},
+"104":{"name":"黄鸡","type":1,"describe":"【小鸡】","animation":0},
+}

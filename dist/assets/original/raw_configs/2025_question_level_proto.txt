@@ -1,0 +1,6 @@
+{
+"1":{"static_type":[[1,1000]],"winning_streak":6,"extra_rewards":[10231,1]},
+"2":{"static_type":[[1,1000],[2,2500],[3,500]],"winning_streak":12,"extra_rewards":[10231,2]},
+"3":{"static_type":[[2,1000],[3,5000]],"winning_streak":18,"extra_rewards":[10231,3]},
+"4":{"static_type":[[2,500],[3,5000]],"winning_streak":24,"extra_rewards":[10231,3]}
+}

@@ -1,0 +1,574 @@
+{
+  "frames": {
+    "relife_01.png": {
+      "frame": {
+        "x": 812,
+        "y": 810,
+        "w": 236,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 453,
+        "y": 48,
+        "w": 236,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_02.png": {
+      "frame": {
+        "x": 1272,
+        "y": 1054,
+        "w": 238,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 451,
+        "y": 52,
+        "w": 238,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_03.png": {
+      "frame": {
+        "x": 1032,
+        "y": 494,
+        "w": 242,
+        "h": 278
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 450,
+        "y": 53,
+        "w": 242,
+        "h": 278
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_04.png": {
+      "frame": {
+        "x": 1030,
+        "y": 1100,
+        "w": 240,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 450,
+        "y": 54,
+        "w": 240,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_05.png": {
+      "frame": {
+        "x": 1050,
+        "y": 774,
+        "w": 242,
+        "h": 278
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 448,
+        "y": 53,
+        "w": 242,
+        "h": 278
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_06.png": {
+      "frame": {
+        "x": 1100,
+        "y": 2,
+        "w": 250,
+        "h": 270
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 444,
+        "y": 53,
+        "w": 250,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_07.png": {
+      "frame": {
+        "x": 824,
+        "y": 2,
+        "w": 252,
+        "h": 274
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 443,
+        "y": 52,
+        "w": 252,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_08.png": {
+      "frame": {
+        "x": 772,
+        "y": 534,
+        "w": 258,
+        "h": 274
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 440,
+        "y": 53,
+        "w": 258,
+        "h": 274
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_09.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 268,
+        "h": 292
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 434,
+        "y": 57,
+        "w": 268,
+        "h": 292
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_10.png": {
+      "frame": {
+        "x": 264,
+        "y": 876,
+        "w": 274,
+        "h": 266
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 432,
+        "y": 80,
+        "w": 274,
+        "h": 266
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_11.png": {
+      "frame": {
+        "x": 532,
+        "y": 874,
+        "w": 278,
+        "h": 258
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 429,
+        "y": 88,
+        "w": 278,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_12.png": {
+      "frame": {
+        "x": 508,
+        "y": 1152,
+        "w": 282,
+        "h": 258
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 427,
+        "y": 89,
+        "w": 282,
+        "h": 258
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_13.png": {
+      "frame": {
+        "x": 770,
+        "y": 256,
+        "w": 276,
+        "h": 260
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 430,
+        "y": 86,
+        "w": 276,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_14.png": {
+      "frame": {
+        "x": 768,
+        "y": 1134,
+        "w": 266,
+        "h": 260
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 437,
+        "y": 84,
+        "w": 266,
+        "h": 260
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_15.png": {
+      "frame": {
+        "x": 536,
+        "y": 2,
+        "w": 252,
+        "h": 286
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 442,
+        "y": 58,
+        "w": 252,
+        "h": 286
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_16.png": {
+      "frame": {
+        "x": 522,
+        "y": 286,
+        "w": 246,
+        "h": 294
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 449,
+        "y": 48,
+        "w": 246,
+        "h": 294
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_17.png": {
+      "frame": {
+        "x": 2,
+        "y": 588,
+        "w": 256,
+        "h": 292
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 442,
+        "y": 50,
+        "w": 256,
+        "h": 292
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_18.png": {
+      "frame": {
+        "x": 2,
+        "y": 296,
+        "w": 260,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 443,
+        "y": 52,
+        "w": 260,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_19.png": {
+      "frame": {
+        "x": 2,
+        "y": 882,
+        "w": 260,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 443,
+        "y": 56,
+        "w": 260,
+        "h": 286
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_20.png": {
+      "frame": {
+        "x": 260,
+        "y": 588,
+        "w": 260,
+        "h": 286
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 443,
+        "y": 56,
+        "w": 260,
+        "h": 286
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_21.png": {
+      "frame": {
+        "x": 264,
+        "y": 296,
+        "w": 256,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 444,
+        "y": 51,
+        "w": 256,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_22.png": {
+      "frame": {
+        "x": 256,
+        "y": 1170,
+        "w": 250,
+        "h": 294
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 445,
+        "y": 48,
+        "w": 250,
+        "h": 294
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_23.png": {
+      "frame": {
+        "x": 2,
+        "y": 1170,
+        "w": 252,
+        "h": 292
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 445,
+        "y": 43,
+        "w": 252,
+        "h": 292
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_24.png": {
+      "frame": {
+        "x": 272,
+        "y": 2,
+        "w": 262,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 440,
+        "y": 40,
+        "w": 262,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_25.png": {
+      "frame": {
+        "x": 522,
+        "y": 582,
+        "w": 248,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 446,
+        "y": 37,
+        "w": 248,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_ad.png": {
+      "frame": {
+        "x": 508,
+        "y": 1436,
+        "w": 210,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 210,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 64
+      }
+    },
+    "relife_outgame_abo_25.png": {
+      "frame": {
+        "x": 522,
+        "y": 582,
+        "w": 248,
+        "h": 290
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 446,
+        "y": 37,
+        "w": 248,
+        "h": 290
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    },
+    "relife_outgame_marquee.png": {
+      "frame": {
+        "x": 1032,
+        "y": 256,
+        "w": 286,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 422,
+        "y": 315,
+        "w": 286,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 1136,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "image": "ReLife.png",
+    "size": {
+      "w": 1512,
+      "h": 1512
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

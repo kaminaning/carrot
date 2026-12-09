@@ -1,0 +1,144 @@
+{
+  "content_scale": 1.0,
+  "armature_data": [
+    {
+      "strVersion": "1.6.0.0",
+      "version": 1.6,
+      "name": "outgame_branch_theme6_17",
+      "bone_data": [
+        {
+          "name": "Layer2",
+          "parent": "",
+          "dI": 0,
+          "x": -3.634373664855957,
+          "y": -49.012992858886719,
+          "z": 1,
+          "cX": 1.0,
+          "cY": 1.0,
+          "kX": -1.53812826,
+          "kY": 1.53812826,
+          "arrow_x": 90.048004150390625,
+          "arrow_y": 1.1436941349529661E-06,
+          "effectbyskeleton": true,
+          "bl": 90,
+          "display_data": [
+            {
+              "name": "outgame_branch_theme6_17_01.png",
+              "displayType": 0,
+              "skin_data": [
+                {
+                  "x": 49.1055527,
+                  "y": -2.03155947,
+                  "cX": 1.00000012,
+                  "cY": 1.00000012,
+                  "kX": 1.53812826,
+                  "kY": -1.53812909
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animation_data": [
+    {
+      "name": "outgame_branch_theme6_17",
+      "mov_data": [
+        {
+          "name": "outgame_branch_theme6_17",
+          "dr": 321,
+          "lp": true,
+          "to": 0,
+          "drTW": 0,
+          "twE": 0,
+          "sc": 1.0,
+          "mov_bone_data": [
+            {
+              "name": "Layer2",
+              "dl": 0.0,
+              "frame_data": [
+                {
+                  "dI": 0,
+                  "x": -0.58823585510253906,
+                  "y": 0.58823525905609131,
+                  "z": 0,
+                  "cX": 1.0,
+                  "cY": 1.0,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 0,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": 4.4117641448974609,
+                  "y": 0.58823525905609131,
+                  "z": 0,
+                  "cX": 1.05,
+                  "cY": 0.95,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 90,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": -4.5882358551025391,
+                  "y": -2.4117646217346191,
+                  "z": 0,
+                  "cX": 0.96,
+                  "cY": 1.04,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 205,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": -0.58823585510253906,
+                  "y": 0.58823525905609131,
+                  "z": 0,
+                  "cX": 1.0,
+                  "cY": 1.0,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 320,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "texture_data": [
+    {
+      "name": "outgame_branch_theme6_17_01",
+      "width": 388.0,
+      "height": 100.0,
+      "pX": 0.5,
+      "pY": 0.5,
+      "plistFile": ""
+    }
+  ],
+  "config_file_path": [
+    "outgame_branch_theme6_170.plist"
+  ],
+  "config_png_path": [
+    "outgame_branch_theme6_170.png"
+  ]
+}

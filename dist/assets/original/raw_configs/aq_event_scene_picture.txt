@@ -1,0 +1,13 @@
+{
+"101":{"event":"关卡","road":"aq_101_event.png","icon":"0"},
+"102":{"event":"波波课堂","road":"aq_102_event.png","icon":"0"},
+"103":{"event":"猜丁壳","road":"aq_103_event.png","icon":"0"},
+"104":{"event":"钥匙","road":"0","icon":"aq_104_event.png"},
+"105":{"event":"钱袋","road":"0","icon":"aq_105_event.png"},
+"106":{"event":"建筑大亨","road":"0","icon":"aq_106_event.png"},
+"107":{"event":"违章建筑","road":"0","icon":"aq_107_event.png"},
+"108":{"event":"宝箱","road":"0","icon":"aq_108_event.png"},
+"109":{"event":"神秘事件","road":"aq_109_event.png","icon":"0"},
+"110":{"event":"小游戏","road":"aq_110_event.png","icon":""},
+"111":{"event":"文字反馈","road":"aq_111_event.png","icon":""}
+}

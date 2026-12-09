@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "datasetVersion": "2026-11-30.1",
+  "elapsedMs": 501,
+  "summary": {
+    "overallPass": true,
+    "clipsBaked": 3,
+    "totalCatalogRefRowsChecked": 111,
+    "totalCatalogMismatches": 0
+  },
+  "manifestClipEntries": [
+    {
+      "clipId": "AD_Theme1",
+      "clipJsonRel": "clips/AD_Theme1.json",
+      "status": "degraded"
+    },
+    {
+      "clipId": "ani_worldboss_theme1_small",
+      "clipJsonRel": "clips/ani_worldboss_theme1_small.json",
+      "status": "ok"
+    },
+    {
+      "clipId": "ani_beforewar_blessing_ani",
+      "clipJsonRel": "clips/ani_beforewar_blessing_ani.json",
+      "status": "missing_ref"
+    }
+  ],
+  "clips": [
+    {
+      "clipId": "AD_Theme1",
+      "clipJsonRel": "clips/AD_Theme1.json",
+      "sourcePath": "Themes/Theme1/AD_Theme1.ExportJson",
+      "animationId": "ANM.8e6bb59f8ac691c7",
+      "status": "degraded",
+      "movementCount": 2,
+      "boneCount": 21,
+      "displayTotal": 25,
+      "displayMatched": 25,
+      "textureTotal": 23,
+      "textureMatched": 23,
+      "missingRefCount": 0,
+      "danglingConfigRefs": [
+        "AD_Theme10.plist"
+      ],
+      "hideSentinelCount": 37,
+      "catalogRefRowsChecked": 48,
+      "catalogMismatches": []
+    },
+    {
+      "clipId": "ani_worldboss_theme1_small",
+      "clipJsonRel": "clips/ani_worldboss_theme1_small.json",
+      "sourcePath": "Themes/Theme1/ani_worldboss_theme1_small.ExportJson",
+      "animationId": "ANM.c5db72cfa248e7a6",
+      "status": "ok",
+      "movementCount": 7,
+      "boneCount": 4,
+      "displayTotal": 17,
+      "displayMatched": 17,
+      "textureTotal": 0,
+      "textureMatched": 0,
+      "missingRefCount": 0,
+      "danglingConfigRefs": [],
+      "hideSentinelCount": 25,
+      "catalogRefRowsChecked": 17,
+      "catalogMismatches": []
+    },
+    {
+      "clipId": "ani_beforewar_blessing_ani",
+      "clipJsonRel": "clips/ani_beforewar_blessing_ani.json",
+      "sourcePath": "Themes/Animation/ani_beforewar_blessing_ani.ExportJson",
+      "animationId": "ANM.eb174c5f02bd6aad",
+      "status": "missing_ref",
+      "movementCount": 2,
+      "boneCount": 24,
+      "displayTotal": 46,
+      "displayMatched": 40,
+      "textureTotal": 0,
+      "textureMatched": 0,
+      "missingRefCount": 6,
+      "danglingConfigRefs": [],
+      "hideSentinelCount": 30,
+      "catalogRefRowsChecked": 46,
+      "catalogMismatches": []
+    }
+  ]
+}

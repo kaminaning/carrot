@@ -1,0 +1,12 @@
+{
+"1":{"themeid":1,"taskid":1,"reward":[10,1],"count":3,"describe":"【童话之森】将1个三级建筑升到满级"},
+"2":{"themeid":1,"taskid":2,"reward":[10,1],"count":1,"describe":"解锁【中央大街】主题"},
+"3":{"themeid":1,"taskid":3,"reward":[10,2],"count":1,"describe":"【童话之森】达成全进度"},
+"4":{"themeid":2,"taskid":1,"reward":[10,1],"count":4,"describe":"【中央大街】将1个三级建筑升到满级"},
+"5":{"themeid":2,"taskid":2,"reward":[10,1],"count":1,"describe":"解锁【深海冒险】主题"},
+"6":{"themeid":2,"taskid":3,"reward":[10,2],"count":1,"describe":"【中央大街】达成全进度"},
+"7":{"themeid":3,"taskid":1,"reward":[10,1],"count":5,"describe":"【深海冒险】将1个三级建筑升到满级"},
+"8":{"themeid":3,"taskid":3,"reward":[10,2],"count":1,"describe":"【深海冒险】达成全进度"},
+"9":{"themeid":4,"taskid":1,"reward":[10,1],"count":5,"describe":"【剧场派对】将1个三级建筑升到满级"},
+"10":{"themeid":4,"taskid":3,"reward":[10,2],"count":1,"describe":"【剧场派对】达成全进度"}
+}

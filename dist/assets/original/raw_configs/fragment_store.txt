@@ -1,0 +1,13 @@
+{
+"1":{"fragment_weight":[10002,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"2":{"fragment_weight":[10003,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"3":{"fragment_weight":[10004,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"4":{"fragment_weight":[10005,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"5":{"fragment_weight":[10006,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"6":{"fragment_weight":[10007,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"7":{"fragment_weight":[10008,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"8":{"fragment_weight":[10009,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"9":{"fragment_weight":[10010,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"10":{"fragment_weight":[10011,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]},
+"11":{"fragment_weight":[10012,100],"reward_weight":[10],"consume_reward":[[5,7,1]],"frequency":[3]}
+}

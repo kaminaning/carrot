@@ -1,0 +1,11 @@
+{
+"201":{"name":"绿丁","type":1,"describe":"【深红】","animation":0},
+"202":{"name":"黄鱼","type":1,"describe":"【浅橙】","animation":0},
+"203":{"name":"蓝水","type":1,"describe":"【鹅黄】","animation":0},
+"204":{"name":"黄鸡","type":1,"describe":"【青绿】","animation":0},
+"205":{"name":"绿丁","type":1,"describe":"【亮蓝】","animation":0},
+"206":{"name":"黄鱼","type":1,"describe":"【紫】","animation":0},
+"207":{"name":"蓝水","type":1,"describe":"【粉】","animation":0},
+"208":{"name":"黄鸡","type":1,"describe":"【白】","animation":0},
+"209":{"name":"黄鸡","type":1,"describe":"【灰黑】","animation":0},
+}

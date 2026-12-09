@@ -1,0 +1,9 @@
+{
+"101_1":{"consume":[4,10],"balloon_count":[[0,0]],"box_hp":[10000,12000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[0,0]],"win_exp":30},
+"101_2":{"consume":[4,10],"balloon_count":[[3,2,2400],[8,3,3600],[12,2,5800]],"box_hp":[15000,15000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[0,0]],"win_exp":30},
+"101_3":{"consume":[4,10],"balloon_count":[[4,2,2700],[13,3,4500],[15,3,5800]],"box_hp":[12000,14000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[6,5],[7,5]],"win_exp":30},
+"101_4":{"consume":[4,10],"balloon_count":[[6,3,2400],[10,3,4200],[16,3,6300]],"box_hp":[12000,12000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[0,0]],"win_exp":30},
+"101_5":{"consume":[4,10],"balloon_count":[[3,2,2800],[8,3,3900],[15,3,8200]],"box_hp":[13000,16000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[6,10],[7,10]],"win_exp":30},
+"101_6":{"consume":[4,10],"balloon_count":[[4,3,2700],[9,3,4200],[15,3,8200]],"box_hp":[13000,14000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[0,0]],"win_exp":30},
+"101_7":{"consume":[4,10],"balloon_count":[[3,2,2800],[10,3,5200],[16,3,7200]],"box_hp":[15000,18000],"win_reward":[[2,1000],[1,5],[6,2]],"best_reward":[[6,3],[7,3]],"clear_reward":[[1,5]],"box_reward":[[6,20],[7,20]],"win_exp":30}
+}

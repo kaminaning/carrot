@@ -1,0 +1,634 @@
+{
+  "frames": {
+    "Anchor-11.png": {
+      "frame": {
+        "x": 684,
+        "y": 72,
+        "w": 58,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 6,
+        "w": 58,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor-12.png": {
+      "frame": {
+        "x": 624,
+        "y": 2,
+        "w": 66,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 66,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor-13.png": {
+      "frame": {
+        "x": 624,
+        "y": 2,
+        "w": 66,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 1,
+        "w": 66,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor00.png": {
+      "frame": {
+        "x": 192,
+        "y": 170,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Anchor00_blank.png": {
+      "frame": {
+        "x": 352,
+        "y": 170,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Anchor01.png": {
+      "frame": {
+        "x": 272,
+        "y": 170,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Anchor01_blank.png": {
+      "frame": {
+        "x": 612,
+        "y": 134,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Anchor11.png": {
+      "frame": {
+        "x": 748,
+        "y": 198,
+        "w": 52,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 7,
+        "w": 52,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor12.png": {
+      "frame": {
+        "x": 802,
+        "y": 186,
+        "w": 46,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 12,
+        "w": 46,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor13.png": {
+      "frame": {
+        "x": 750,
+        "y": 2,
+        "w": 48,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 9,
+        "w": 48,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor21.png": {
+      "frame": {
+        "x": 126,
+        "y": 192,
+        "w": 60,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 60,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor22.png": {
+      "frame": {
+        "x": 744,
+        "y": 70,
+        "w": 52,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 8,
+        "w": 52,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor23.png": {
+      "frame": {
+        "x": 690,
+        "y": 198,
+        "w": 56,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 56,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor31.png": {
+      "frame": {
+        "x": 690,
+        "y": 132,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor32.png": {
+      "frame": {
+        "x": 66,
+        "y": 192,
+        "w": 58,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 4,
+        "w": 58,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Anchor33.png": {
+      "frame": {
+        "x": 2,
+        "y": 192,
+        "w": 62,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 4,
+        "w": 62,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor-11.png": {
+      "frame": {
+        "x": 360,
+        "y": 134,
+        "w": 28,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 116,
+        "y": 116,
+        "w": 28,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor-12.png": {
+      "frame": {
+        "x": 798,
+        "y": 56,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 106,
+        "y": 106,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor-13.png": {
+      "frame": {
+        "x": 430,
+        "y": 134,
+        "w": 92,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 85,
+        "y": 83,
+        "w": 92,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor-14.png": {
+      "frame": {
+        "x": 360,
+        "y": 2,
+        "w": 130,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 65,
+        "y": 65,
+        "w": 130,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor-15.png": {
+      "frame": {
+        "x": 192,
+        "y": 2,
+        "w": 166,
+        "h": 166
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 48,
+        "w": 166,
+        "h": 166
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor-16.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 188,
+        "h": 188
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36,
+        "y": 37,
+        "w": 188,
+        "h": 188
+      },
+      "sourceSize": {
+        "w": 260,
+        "h": 260
+      }
+    },
+    "PAnchor01.png": {
+      "frame": {
+        "x": 692,
+        "y": 2,
+        "w": 56,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 33,
+        "y": 20,
+        "w": 56,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PAnchor02.png": {
+      "frame": {
+        "x": 524,
+        "y": 134,
+        "w": 88,
+        "h": 86
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 18,
+        "w": 88,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PAnchor03.png": {
+      "frame": {
+        "x": 492,
+        "y": 2,
+        "w": 130,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 130,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 130,
+        "h": 130
+      }
+    },
+    "PAnchor11.png": {
+      "frame": {
+        "x": 748,
+        "y": 198,
+        "w": 52,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 7,
+        "w": 52,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor12.png": {
+      "frame": {
+        "x": 800,
+        "y": 2,
+        "w": 46,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 11,
+        "w": 46,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor21.png": {
+      "frame": {
+        "x": 126,
+        "y": 192,
+        "w": 60,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 60,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor22.png": {
+      "frame": {
+        "x": 756,
+        "y": 130,
+        "w": 52,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 7,
+        "w": 52,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor31.png": {
+      "frame": {
+        "x": 690,
+        "y": 132,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PAnchor32.png": {
+      "frame": {
+        "x": 624,
+        "y": 72,
+        "w": 60,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 6,
+        "w": 60,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    }
+  },
+  "meta": {
+    "image": "TAnchor.png",
+    "size": {
+      "w": 850,
+      "h": 256
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

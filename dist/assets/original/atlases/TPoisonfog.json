@@ -1,0 +1,574 @@
+{
+  "frames": {
+    "PPoisonfog-11.png": {
+      "frame": {
+        "x": 516,
+        "y": 330,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 23,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PPoisonfog-12.png": {
+      "frame": {
+        "x": 386,
+        "y": 466,
+        "w": 42,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 15,
+        "w": 42,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PPoisonfog-13.png": {
+      "frame": {
+        "x": 68,
+        "y": 465,
+        "w": 44,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 14,
+        "w": 44,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PPoisonfog01.png": {
+      "frame": {
+        "x": 484,
+        "y": 462,
+        "w": 52,
+        "h": 28
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0,
+        "w": 52,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 30
+      }
+    },
+    "PPoisonfog02.png": {
+      "frame": {
+        "x": 430,
+        "y": 466,
+        "w": 52,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 0,
+        "w": 52,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 30
+      }
+    },
+    "PPoisonfog03.png": {
+      "frame": {
+        "x": 504,
+        "y": 392,
+        "w": 50,
+        "h": 28
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 50,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 30
+      }
+    },
+    "PPoisonfog11.png": {
+      "frame": {
+        "x": 916,
+        "y": 300,
+        "w": 210,
+        "h": 234
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 53,
+        "y": 38,
+        "w": 210,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 310,
+        "h": 310
+      }
+    },
+    "PPoisonfog12.png": {
+      "frame": {
+        "x": 1454,
+        "y": 2,
+        "w": 236,
+        "h": 262
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 24,
+        "w": 236,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 310,
+        "h": 310
+      }
+    },
+    "PPoisonfog13.png": {
+      "frame": {
+        "x": 1186,
+        "y": 2,
+        "w": 266,
+        "h": 294
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 21,
+        "y": 8,
+        "w": 266,
+        "h": 294
+      },
+      "sourceSize": {
+        "w": 310,
+        "h": 310
+      }
+    },
+    "PPoisonfog14.png": {
+      "frame": {
+        "x": 630,
+        "y": 2,
+        "w": 284,
+        "h": 304
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 2,
+        "w": 284,
+        "h": 304
+      },
+      "sourceSize": {
+        "w": 310,
+        "h": 310
+      }
+    },
+    "PPoisonfog31.png": {
+      "frame": {
+        "x": 1454,
+        "y": 266,
+        "w": 224,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 63,
+        "y": 54,
+        "w": 224,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PPoisonfog32.png": {
+      "frame": {
+        "x": 916,
+        "y": 2,
+        "w": 268,
+        "h": 296
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 38,
+        "y": 31,
+        "w": 268,
+        "h": 296
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PPoisonfog33.png": {
+      "frame": {
+        "x": 330,
+        "y": 2,
+        "w": 298,
+        "h": 326
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 24,
+        "y": 11,
+        "w": 298,
+        "h": 326
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PPoisonfog34.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 326,
+        "h": 344
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 3,
+        "w": 326,
+        "h": 344
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "Poisonfog00.png": {
+      "frame": {
+        "x": 112,
+        "y": 348,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Poisonfog00_blank.png": {
+      "frame": {
+        "x": 192,
+        "y": 348,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Poisonfog01.png": {
+      "frame": {
+        "x": 114,
+        "y": 432,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Poisonfog01_blank.png": {
+      "frame": {
+        "x": 198,
+        "y": 428,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Poisonfog11.png": {
+      "frame": {
+        "x": 452,
+        "y": 398,
+        "w": 50,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 2,
+        "w": 50,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog12.png": {
+      "frame": {
+        "x": 460,
+        "y": 330,
+        "w": 54,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 5,
+        "w": 54,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog13.png": {
+      "frame": {
+        "x": 2,
+        "y": 465,
+        "w": 44,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 1,
+        "w": 44,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog21.png": {
+      "frame": {
+        "x": 400,
+        "y": 330,
+        "w": 58,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 1,
+        "w": 58,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog22.png": {
+      "frame": {
+        "x": 334,
+        "y": 330,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 1,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog23.png": {
+      "frame": {
+        "x": 332,
+        "y": 418,
+        "w": 52,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 0,
+        "w": 52,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog31.png": {
+      "frame": {
+        "x": 270,
+        "y": 348,
+        "w": 62,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 0,
+        "w": 62,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog32.png": {
+      "frame": {
+        "x": 386,
+        "y": 398,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 1,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Poisonfog33.png": {
+      "frame": {
+        "x": 276,
+        "y": 418,
+        "w": 54,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 0,
+        "w": 54,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "tplanesmog.png": {
+      "frame": {
+        "x": 2,
+        "y": 348,
+        "w": 115,
+        "h": 108
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 108
+      }
+    }
+  },
+  "meta": {
+    "image": "TPoisonfog.png",
+    "size": {
+      "w": 1692,
+      "h": 512
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

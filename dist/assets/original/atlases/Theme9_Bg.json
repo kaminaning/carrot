@@ -1,0 +1,234 @@
+{
+  "frames": {
+    "Theme9_bg.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 640
+      }
+    },
+    "Theme9_bg_l_01.png": {
+      "frame": {
+        "x": 0,
+        "y": 641,
+        "w": 93,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 72
+      }
+    },
+    "Theme9_bg_l_02.png": {
+      "frame": {
+        "x": 0,
+        "y": 714,
+        "w": 43,
+        "h": 63
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 43,
+        "h": 63
+      },
+      "sourceSize": {
+        "w": 43,
+        "h": 63
+      }
+    },
+    "Theme9_bg_l_03.png": {
+      "frame": {
+        "x": 174,
+        "y": 677,
+        "w": 50,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 60
+      }
+    },
+    "Theme9_bg_l_04.png": {
+      "frame": {
+        "x": 174,
+        "y": 641,
+        "w": 58,
+        "h": 35
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 58,
+        "h": 35
+      },
+      "sourceSize": {
+        "w": 58,
+        "h": 35
+      }
+    },
+    "Theme9_bg_l_05.png": {
+      "frame": {
+        "x": 1921,
+        "y": 568,
+        "w": 114,
+        "h": 567
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 114,
+        "h": 567
+      },
+      "sourceSize": {
+        "w": 114,
+        "h": 567
+      }
+    },
+    "Theme9_bg_r_01.png": {
+      "frame": {
+        "x": 94,
+        "y": 641,
+        "w": 79,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 79,
+        "h": 89
+      }
+    },
+    "Theme9_bg_r_02.png": {
+      "frame": {
+        "x": 44,
+        "y": 714,
+        "w": 38,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 38,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 38,
+        "h": 40
+      }
+    },
+    "Theme9_bg_r_03.png": {
+      "frame": {
+        "x": 233,
+        "y": 641,
+        "w": 55,
+        "h": 57
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 57
+      },
+      "sourceSize": {
+        "w": 55,
+        "h": 57
+      }
+    },
+    "Theme9_bg_r_04.png": {
+      "frame": {
+        "x": 83,
+        "y": 731,
+        "w": 50,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 60
+      }
+    },
+    "Theme9_bg_r_05.png": {
+      "frame": {
+        "x": 1921,
+        "y": 0,
+        "w": 116,
+        "h": 567
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 116,
+        "h": 567
+      },
+      "sourceSize": {
+        "w": 116,
+        "h": 567
+      }
+    }
+  },
+  "meta": {
+    "image": "Theme9_Bg.png",
+    "size": {
+      "w": 2037,
+      "h": 1135
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

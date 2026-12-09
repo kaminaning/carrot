@@ -1,0 +1,6 @@
+{
+"1":{"reward_id":[8],"count":[8,16]},
+"2":{"reward_id":[8],"count":[11,18]},
+"3":{"reward_id":[8],"count":[13,20]},
+"4":{"reward_id":[8],"count":[16,22]}
+}

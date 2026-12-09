@@ -1,0 +1,194 @@
+{
+  "frames": {
+    "Random00.png": {
+      "frame": {
+        "x": 90,
+        "y": 136,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Random00_blank.png": {
+      "frame": {
+        "x": 84,
+        "y": 220,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Random01.png": {
+      "frame": {
+        "x": 110,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Random01_blank.png": {
+      "frame": {
+        "x": 162,
+        "y": 226,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "TRandom00.png": {
+      "frame": {
+        "x": 170,
+        "y": 86,
+        "w": 70,
+        "h": 66
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 3,
+        "w": 70,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "TRandom11.png": {
+      "frame": {
+        "x": 170,
+        "y": 158,
+        "w": 66,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36,
+        "y": 40,
+        "w": 66,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 140
+      }
+    },
+    "TRandom12.png": {
+      "frame": {
+        "x": 2,
+        "y": 220,
+        "w": 80,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 35,
+        "w": 80,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 140
+      }
+    },
+    "TRandom13.png": {
+      "frame": {
+        "x": 2,
+        "y": 136,
+        "w": 86,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 29,
+        "w": 86,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 140
+      }
+    },
+    "TRandom14.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 132,
+        "h": 106
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 12,
+        "w": 132,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 140
+      }
+    }
+  },
+  "meta": {
+    "image": "TRandom.png",
+    "size": {
+      "w": 240,
+      "h": 306
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

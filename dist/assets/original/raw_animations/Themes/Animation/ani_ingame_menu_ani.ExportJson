@@ -1,0 +1,144 @@
+{
+  "content_scale": 1.0,
+  "armature_data": [
+    {
+      "strVersion": "1.6.0.0",
+      "version": 1.6,
+      "name": "ingame_menu_ani",
+      "bone_data": [
+        {
+          "name": "jiemian",
+          "parent": "",
+          "dI": 0,
+          "x": -2.0,
+          "y": 275.49755859375,
+          "z": 1,
+          "cX": 1.0,
+          "cY": 1.0,
+          "kX": 1.56471741,
+          "kY": -1.56471741,
+          "arrow_x": 329.006103515625,
+          "arrow_y": 1.296568188990932E-05,
+          "effectbyskeleton": true,
+          "bl": 329,
+          "display_data": [
+            {
+              "name": "ingame_menu_bg.png",
+              "displayType": 0,
+              "skin_data": [
+                {
+                  "x": 275.5046,
+                  "y": 0.325247169,
+                  "cX": 1.0,
+                  "cY": 1.0,
+                  "kX": -1.56471741,
+                  "kY": 1.56472325
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animation_data": [
+    {
+      "name": "ingame_menu_ani",
+      "mov_data": [
+        {
+          "name": "ingame_menu_ani_appear",
+          "dr": 31,
+          "lp": false,
+          "to": 0,
+          "drTW": 0,
+          "twE": 0,
+          "sc": 1.0,
+          "mov_bone_data": [
+            {
+              "name": "jiemian",
+              "dl": 0.0,
+              "frame_data": [
+                {
+                  "dI": 0,
+                  "x": 0.0,
+                  "y": 40.0,
+                  "z": 0,
+                  "cX": 0.0,
+                  "cY": 1.0,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 0,
+                  "twE": 1,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": 0.0,
+                  "y": -3.0,
+                  "z": 0,
+                  "cX": 1.03,
+                  "cY": 0.97,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 15,
+                  "twE": 5,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": 0.0,
+                  "y": 2.0,
+                  "z": 0,
+                  "cX": 0.98,
+                  "cY": 1.02,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 20,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                },
+                {
+                  "dI": 0,
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0,
+                  "cX": 1.0,
+                  "cY": 1.0,
+                  "kX": 0.0,
+                  "kY": 0.0,
+                  "fi": 30,
+                  "twE": 0,
+                  "tweenFrame": true,
+                  "bd_src": 1,
+                  "bd_dst": 771
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "texture_data": [
+    {
+      "name": "ingame_menu_bg",
+      "width": 440.0,
+      "height": 580.0,
+      "pX": 0.5,
+      "pY": 0.5,
+      "plistFile": ""
+    }
+  ],
+  "config_file_path": [
+    "ingame_menu_ani0.plist"
+  ],
+  "config_png_path": [
+    "ingame_menu_ani0.png"
+  ]
+}

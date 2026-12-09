@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" renderorder="right-down" width="13" height="7" tilewidth="70" tileheight="70">
+ <properties>
+  <property name="guidestyle" value="1"/>
+  <property name="prop" value="S1,SC1,LP"/>
+ </properties>
+ <tileset firstgid="1" name="PATH" tilewidth="40" tileheight="40">
+  <image source="../../../Icon.png" width="57" height="57"/>
+ </tileset>
+ <objectgroup name="PATH">
+  <object name="PT1" x="280" y="70"/>
+  <object name="PT2" x="280" y="210"/>
+  <object name="PT3" x="140" y="210"/>
+  <object name="PT4" x="140" y="350"/>
+  <object name="PT5" x="700" y="350"/>
+  <object name="PT6" x="700" y="210"/>
+  <object name="PT7" x="560" y="210"/>
+  <object name="PT8" x="560" y="70">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object name="PT9" x="630" y="70"/>
+  <object name="S1Ob1" x="420" y="280" width="70" height="70"/>
+  <object name="S1Ob2" x="350" y="210" width="70" height="70"/>
+  <object name="S1Ob3" x="490" y="210" width="70" height="70"/>
+  <object name="LPOb1" type="2" x="280" y="70" width="70" height="70"/>
+  <object name="LPOb2" type="28" x="280" y="210" width="70" height="70"/>
+  <object name="LPOb3" type="27" x="140" y="210" width="70" height="70"/>
+  <object name="LPOb4" type="29" x="140" y="350" width="70" height="70"/>
+  <object name="LPOb5" type="28" x="700" y="350" width="70" height="70"/>
+  <object name="LPOb6" type="26" x="700" y="210" width="70" height="70"/>
+  <object name="LPOb7" type="29" x="560" y="210" width="70" height="70"/>
+  <object name="LPOb8" type="2" x="560" y="70" width="70" height="70"/>
+  <object name="LPOb9" type="20" x="280" y="70" width="70" height="140"/>
+  <object name="LPOb10" type="20" x="560" y="70" width="70" height="140"/>
+  <object name="LPOb11" type="15" x="280" y="350" width="350" height="70"/>
+  <object name="Obj1" x="210" y="280" width="70" height="70"/>
+  <object name="Obj2" x="0" y="0" width="140" height="490"/>
+  <object name="Obj3" x="140" y="0" width="140" height="210"/>
+  <object name="Obj4" x="140" y="420" width="630" height="70"/>
+  <object name="Obj5" x="280" y="0" width="490" height="70"/>
+  <object name="Obj6" x="770" y="0" width="140" height="490"/>
+  <object name="Obj7" x="630" y="140" width="140" height="70"/>
+  <object name="Obj8" x="350" y="70" width="210" height="140"/>
+  <object name="Obj9" x="280" y="280" width="140" height="70"/>
+  <object name="Obj10" x="490" y="280" width="210" height="70"/>
+  <object name="Obj11" x="420" y="210" width="70" height="70"/>
+  <object name="Obj12" x="700" y="70" width="70" height="70"/>
+ </objectgroup>
+</map>

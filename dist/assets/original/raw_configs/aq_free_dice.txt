@@ -1,0 +1,5 @@
+{
+"1":{"reward":[9,3],"count":1,"re_time":24,"describe":"每日登录"},
+"2":{"reward":[9,2],"count":3,"re_time":24,"describe":"观看广告"},
+"3":{"reward":[9,1],"count":1,"re_time":24,"describe":"建造/升级建筑"}
+}

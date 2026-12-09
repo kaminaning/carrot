@@ -1,0 +1,3 @@
+{
+"1":{"boss_time":260,"boss_appear":[4,5],"boss_blood":300000,"phase":[70,40,0],"reward":[7,6,6],"skill_cd":40}
+}

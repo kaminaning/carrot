@@ -1,0 +1,5 @@
+{
+"1":{"open_weight":[[101,10],[102,10]],"ordinary_reward":[0],"ordinary_count":[[0,0]],"time_second":0,"time_reward":[0],"time_count":[[0,0]]},
+"101":{"open_weight":[[0,0]],"ordinary_reward":[0],"ordinary_count":[[0,0]],"time_second":0,"time_reward":[0],"time_count":[[0,0]]},
+"102":{"open_weight":[[0,0]],"ordinary_reward":[1,2],"ordinary_count":[[1,3],[200,1000]],"time_second":20,"time_reward":[6,7,1,2],"time_count":[[2,5],[2,5],[1,5],[200,1000]]}
+}

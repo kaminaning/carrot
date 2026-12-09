@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.2" tiledversion="1.3.3" orientation="orthogonal" renderorder="right-down" width="13" height="7" tilewidth="70" tileheight="70" infinite="0" nextlayerid="3" nextobjectid="74">
+ <properties>
+  <property name="prop" value="S1,S2,S3,L1,L2,L3,B1,B2,B3,SC1,BC1,LP,DB1,H1"/>
+ </properties>
+ <tileset firstgid="1" name="PATH" tilewidth="40" tileheight="40">
+  <image source="../../Resources/Icon.png" width="57" height="57"/>
+ </tileset>
+ <objectgroup id="2" name="PATH">
+  <object id="1" name="PT1" x="0" y="70"/>
+  <object id="2" name="PT2" x="140" y="70"/>
+  <object id="3" name="PT3" x="420" y="350"/>
+  <object id="4" name="PT4" x="700" y="70"/>
+  <object id="5" name="PT501" x="840" y="70"/>
+  <object id="6" name="PT502" x="0" y="280"/>
+  <object id="7" name="PT6" x="0" y="420"/>
+  <object id="8" name="PT701" x="280" y="420"/>
+  <object id="15" name="PT702" x="280" y="70"/>
+  <object id="16" name="PT801" x="560" y="70"/>
+  <object id="18" name="PT802" x="560" y="420"/>
+  <object id="19" name="PT9" x="840" y="420"/>
+  <object id="20" name="PT10" x="840" y="280">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object id="21" name="PT11" x="840" y="210"/>
+  <object id="22" name="LPOb1" type="1" x="0" y="70" width="70" height="70"/>
+  <object id="23" name="LPOb2" type="11" x="70" y="70" width="70" height="70"/>
+  <object id="24" name="LPOb3" type="53" x="140" y="70" width="70" height="70">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object id="25" name="LPOb4" type="61" x="210" y="140" width="70" height="70"/>
+  <object id="26" name="LPOb5" type="59" x="280" y="210" width="70" height="70"/>
+  <object id="27" name="LPOb6" type="60" x="350" y="280" width="70" height="70"/>
+  <object id="28" name="LPOb7" type="59" x="420" y="350" width="70" height="70"/>
+  <object id="30" name="LPOb8" type="61" x="490" y="280" width="70" height="70"/>
+  <object id="31" name="LPOb9" type="60" x="560" y="210" width="70" height="70"/>
+  <object id="32" name="LPOb10" type="59" x="630" y="140" width="70" height="70"/>
+  <object id="33" name="LPOb11" type="53" x="700" y="70" width="70" height="70"/>
+  <object id="35" name="LPOb12" type="10" x="700" y="70" width="140" height="70"/>
+  <object id="36" name="LPOb13" type="50" x="840" y="70" width="70" height="70">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object id="37" name="LPOb14" type="51" x="0" y="280" width="70" height="70"/>
+  <object id="38" name="LPOb15" type="29" x="0" y="420" width="70" height="70"/>
+  <object id="39" name="LPOb16" type="11" x="140" y="420" width="70" height="70"/>
+  <object id="53" name="LPOb17" type="11" x="700" y="420" width="70" height="70"/>
+  <object id="42" name="LPOb18" type="50" x="280" y="420" width="70" height="70">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object id="52" name="LPOb19" type="28" x="840" y="420" width="70" height="70"/>
+  <object id="45" name="LPOb20" type="50" x="280" y="70" width="70" height="70"/>
+  <object id="46" name="LPOb21" type="11" x="420" y="70" width="70" height="70"/>
+  <object id="47" name="LPOb22" type="50" x="560" y="70" width="70" height="70">
+   <properties>
+    <property name="flipx" value="180"/>
+   </properties>
+  </object>
+  <object id="48" name="LPOb23" type="50" x="560" y="420" width="70" height="70"/>
+  <object id="51" name="LPOb24" type="20" x="840" y="280" width="70" height="140"/>
+  <object id="50" name="LPOb25" type="2" x="840" y="280" width="70" height="70"/>
+  <object id="55" name="B3Ob1" x="70" y="140" width="140" height="140"/>
+  <object id="56" name="B3Ob2" x="700" y="140" width="140" height="140"/>
+  <object id="57" name="S1Ob1" x="140" y="0" width="70" height="70"/>
+  <object id="58" name="S1Ob2" x="210" y="70" width="70" height="70"/>
+  <object id="59" name="S1Ob3" x="70" y="280" width="70" height="70"/>
+  <object id="60" name="S1Ob4" x="350" y="210" width="70" height="70"/>
+  <object id="61" name="S1Ob5" x="420" y="280" width="70" height="70"/>
+  <object id="62" name="S1Ob6" x="490" y="210" width="70" height="70"/>
+  <object id="63" name="S1Ob7" x="280" y="350" width="70" height="70"/>
+  <object id="64" name="S1Ob8" x="630" y="70" width="70" height="70"/>
+  <object id="65" name="S1Ob9" x="700" y="0" width="70" height="70"/>
+  <object id="66" name="S1Ob10" x="770" y="280" width="70" height="70"/>
+  <object id="67" name="S1Ob11" x="560" y="350" width="70" height="70"/>
+  <object id="68" name="L3Ob1" x="280" y="0" width="140" height="70"/>
+  <object id="69" name="L3Ob2" x="490" y="0" width="140" height="70"/>
+  <object id="70" name="L3Ob3" x="280" y="140" width="140" height="70"/>
+  <object id="71" name="L3Ob4" x="490" y="140" width="140" height="70"/>
+  <object id="72" name="L3Ob5" x="70" y="350" width="140" height="70"/>
+  <object id="73" name="L3Ob6" x="210" y="280" width="140" height="70"/>
+  <object id="74" name="L3Ob7" x="560" y="280" width="140" height="70"/>
+  <object id="75" name="L3Ob8" x="700" y="350" width="140" height="70"/>
+  <object id="77" name="L3Ob9" x="350" y="420" width="140" height="70"/>
+  <object id="78" name="SC1Ob1" x="0" y="210" width="70" height="70"/>
+  <object id="79" name="SC1Ob2" x="420" y="0" width="70" height="70"/>
+  <object id="80" name="H1Ob1" x="210" y="0" width="70" height="70"/>
+  <object id="81" name="H1Ob2" x="630" y="0" width="70" height="70"/>
+  <object id="82" name="H1Ob3" x="420" y="210" width="70" height="70"/>
+  <object id="83" name="H1Ob4" x="350" y="350" width="70" height="70"/>
+  <object id="84" name="H1Ob5" x="490" y="350" width="70" height="70"/>
+  <object id="85" name="H1Ob6" x="140" y="280" width="70" height="70"/>
+  <object id="86" name="H1Ob7" x="700" y="280" width="70" height="70"/>
+  <object id="94" name="LPOb26" type="56" x="210" y="140" width="70" height="70"/>
+  <object id="95" name="LPOb27" type="56" x="280" y="210" width="70" height="70"/>
+  <object id="96" name="LPOb28" type="56" x="350" y="280" width="70" height="70"/>
+  <object id="97" name="LPOb29" type="56" x="420" y="350" width="70" height="70"/>
+  <object id="98" name="LPOb30" type="57" x="490" y="280" width="70" height="70"/>
+  <object id="99" name="LPOb31" type="57" x="560" y="210" width="70" height="70"/>
+  <object id="100" name="LPOb32" type="57" x="630" y="140" width="70" height="70"/>
+  <object id="101" name="LPOb33" type="57" x="700" y="70" width="70" height="70"/>
+  <object id="88" name="Obj1" x="0" y="140" width="70" height="70"/>
+  <object id="89" name="Obj2" x="0" y="0" width="140" height="70"/>
+  <object id="92" name="Obj3" x="840" y="140" width="70" height="70"/>
+  <object id="93" name="Obj4" x="770" y="0" width="140" height="70"/>
+  <object id="102" name="Obj5" x="210" y="350" width="70" height="70"/>
+  <object id="103" name="Obj6" x="490" y="420" width="70" height="70"/>
+  <object id="104" name="Obj7" x="630" y="350" width="70" height="70"/>
+  <object id="105" name="S1Ob12" x="420" y="140" width="70" height="70"/>
+  <object id="106" name="S1Ob13" x="210" y="210" width="70" height="70"/>
+  <object id="107" name="S1Ob14" x="630" y="210" width="70" height="70"/>
+ </objectgroup>
+</map>

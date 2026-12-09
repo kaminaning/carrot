@@ -1,0 +1,6 @@
+{
+"1":{"type":1,"winmoney":[50001,8],"prophpratio":13000,"monsterhpratio":8500},
+"2":{"type":2,"winmoney":[50001,8],"prophpratio":15000,"monsterhpratio":12000},
+"3":{"type":3,"winmoney":[50001,8],"prophpratio":17000,"monsterhpratio":17000},
+"4":{"type":4,"winmoney":[0],"prophpratio":14000,"monsterhpratio":11000}
+}

@@ -1,0 +1,11 @@
+{
+"1":{"openid":501,"mapid":[41101,41102,41103,41104,41105,41106,41107,41108,41109,41110],"towernum":[3,6],"propratio":10000,"monsterratio":6000,"winexp":0,"dropnum":[2,6],"ndropid":1,"bdropnum":[2,6],"bdropid":2,"picture_id":1},
+"2":{"openid":502,"mapid":[42101,42102,42103,42104,42105,42106,42107,42108,42109,42110],"towernum":[3,7],"propratio":11000,"monsterratio":6000,"winexp":0,"dropnum":[2,4],"ndropid":3,"bdropnum":[4,6],"bdropid":4,"picture_id":1},
+"3":{"openid":503,"mapid":[43101,43102,43103,43104,43105,43106,43107,43108],"towernum":[4,8],"propratio":11000,"monsterratio":6000,"winexp":0,"dropnum":[2,4],"ndropid":5,"bdropnum":[4,10],"bdropid":6,"picture_id":2},
+"4":{"openid":504,"mapid":[44101,44102,44103,44104,44105,44106,44107,44108],"towernum":[4,8],"propratio":12000,"monsterratio":8000,"winexp":0,"dropnum":[2,4],"ndropid":7,"bdropnum":[6,10],"bdropid":8,"picture_id":2},
+"5":{"openid":505,"mapid":[45101,45102,45103,45104,45105,45106,45107,45108],"towernum":[5,8],"propratio":13000,"monsterratio":10000,"winexp":0,"dropnum":[1,4],"ndropid":9,"bdropnum":[2,6],"bdropid":10,"picture_id":2},
+"6":{"openid":506,"mapid":[46101,46102,46103,46104,46105,46106,46107,46108],"towernum":[5,8],"propratio":13000,"monsterratio":10000,"winexp":0,"dropnum":[1,5],"ndropid":11,"bdropnum":[6,10],"bdropid":11,"picture_id":1},
+"7":{"openid":507,"mapid":[47101,47102,47103,47104,47105,47106,47107,46108],"towernum":[5,8],"propratio":13000,"monsterratio":10000,"winexp":0,"dropnum":[1,5],"ndropid":12,"bdropnum":[6,10],"bdropid":12,"picture_id":1},
+"8":{"openid":508,"mapid":[48101,48102,48103,48104,48105,48106,48107,48108],"towernum":[5,8],"propratio":13000,"monsterratio":10000,"winexp":0,"dropnum":[1,5],"ndropid":13,"bdropnum":[6,10],"bdropid":13,"picture_id":1},
+"9":{"openid":509,"mapid":[49101,49102,49103,49104,49105,49106,49107,49108],"towernum":[5,8],"propratio":13000,"monsterratio":10000,"winexp":0,"dropnum":[1,5],"ndropid":14,"bdropnum":[6,10],"bdropid":14,"picture_id":1}
+}

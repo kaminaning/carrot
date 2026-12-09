@@ -1,0 +1,5 @@
+{
+"1":{"frequency":2,"consume":[0],"time":[0,12]},
+"2":{"frequency":1,"consume":[0],"time":[0]},
+"3":{"frequency":5,"consume":[20,30,50,50,50],"time":[0]}
+}

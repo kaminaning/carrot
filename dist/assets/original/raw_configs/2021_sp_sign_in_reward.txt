@@ -1,0 +1,9 @@
+{
+"1":{"reward":10204,"count":1},
+"2":{"reward":10108,"count":20},
+"3":{"reward":10204,"count":2},
+"4":{"reward":10204,"count":2},
+"5":{"reward":10108,"count":30},
+"6":{"reward":10204,"count":3},
+"7":{"reward":10108,"count":50}
+}

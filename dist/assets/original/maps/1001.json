@@ -1,0 +1,949 @@
+{
+  "mapId": "1001",
+  "stageId": "1_1",
+  "tmxRel": "Maps/PassMode/Theme1/1001.tmx",
+  "tmxSha256": "b9dea0d46534236954f344134c249d5ae7d6a9e050bd2f6f58408babc31f0680",
+  "grid": {
+    "cols": 13,
+    "rows": 7,
+    "tileWidth": 70,
+    "tileHeight": 70,
+    "widthPx": 910,
+    "heightPx": 490
+  },
+  "waypoints": [
+    {
+      "index": 1,
+      "name": "PT1",
+      "x": 280,
+      "y": 420,
+      "xTmx": 280,
+      "yTmx": 70
+    },
+    {
+      "index": 2,
+      "name": "PT2",
+      "x": 280,
+      "y": 280,
+      "xTmx": 280,
+      "yTmx": 210
+    },
+    {
+      "index": 3,
+      "name": "PT3",
+      "x": 140,
+      "y": 280,
+      "xTmx": 140,
+      "yTmx": 210
+    },
+    {
+      "index": 4,
+      "name": "PT4",
+      "x": 140,
+      "y": 140,
+      "xTmx": 140,
+      "yTmx": 350
+    },
+    {
+      "index": 5,
+      "name": "PT5",
+      "x": 700,
+      "y": 140,
+      "xTmx": 700,
+      "yTmx": 350
+    },
+    {
+      "index": 6,
+      "name": "PT6",
+      "x": 700,
+      "y": 280,
+      "xTmx": 700,
+      "yTmx": 210
+    },
+    {
+      "index": 7,
+      "name": "PT7",
+      "x": 560,
+      "y": 280,
+      "xTmx": 560,
+      "yTmx": 210
+    },
+    {
+      "index": 8,
+      "name": "PT8",
+      "x": 560,
+      "y": 420,
+      "xTmx": 560,
+      "yTmx": 70,
+      "flipX": 180,
+      "properties": {
+        "flipx": "180"
+      }
+    },
+    {
+      "index": 9,
+      "name": "PT9",
+      "x": 630,
+      "y": 420,
+      "xTmx": 630,
+      "yTmx": 70
+    }
+  ],
+  "lpobSlots": [
+    {
+      "slotId": 0,
+      "name": "LPOb1",
+      "lpobType": 2,
+      "lpFrameName": "1_LP2.png",
+      "x": 280,
+      "y": 350,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 4,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 1,
+      "name": "LPOb2",
+      "lpobType": 28,
+      "lpFrameName": "1_LP28.png",
+      "x": 280,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 4,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 2,
+      "name": "LPOb3",
+      "lpobType": 27,
+      "lpFrameName": "1_LP27.png",
+      "x": 140,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 2,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 3,
+      "name": "LPOb4",
+      "lpobType": 29,
+      "lpFrameName": "1_LP29.png",
+      "x": 140,
+      "y": 70,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 2,
+          "row": 1
+        }
+      ]
+    },
+    {
+      "slotId": 4,
+      "name": "LPOb5",
+      "lpobType": 28,
+      "lpFrameName": "1_LP28.png",
+      "x": 700,
+      "y": 70,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 10,
+          "row": 1
+        }
+      ]
+    },
+    {
+      "slotId": 5,
+      "name": "LPOb6",
+      "lpobType": 26,
+      "lpFrameName": "1_LP26.png",
+      "x": 700,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 10,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 6,
+      "name": "LPOb7",
+      "lpobType": 29,
+      "lpFrameName": "1_LP29.png",
+      "x": 560,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 8,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 7,
+      "name": "LPOb8",
+      "lpobType": 2,
+      "lpFrameName": "1_LP2.png",
+      "x": 560,
+      "y": 350,
+      "width": 70,
+      "height": 70,
+      "cells": [
+        {
+          "col": 8,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 8,
+      "name": "LPOb9",
+      "lpobType": 20,
+      "lpFrameName": "1_LP20.png",
+      "x": 280,
+      "y": 280,
+      "width": 70,
+      "height": 140,
+      "cells": [
+        {
+          "col": 4,
+          "row": 4
+        },
+        {
+          "col": 4,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 9,
+      "name": "LPOb10",
+      "lpobType": 20,
+      "lpFrameName": "1_LP20.png",
+      "x": 560,
+      "y": 280,
+      "width": 70,
+      "height": 140,
+      "cells": [
+        {
+          "col": 8,
+          "row": 4
+        },
+        {
+          "col": 8,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 10,
+      "name": "LPOb11",
+      "lpobType": 15,
+      "lpFrameName": "1_LP15.png",
+      "x": 280,
+      "y": 70,
+      "width": 350,
+      "height": 70,
+      "cells": [
+        {
+          "col": 4,
+          "row": 1
+        },
+        {
+          "col": 5,
+          "row": 1
+        },
+        {
+          "col": 6,
+          "row": 1
+        },
+        {
+          "col": 7,
+          "row": 1
+        },
+        {
+          "col": 8,
+          "row": 1
+        }
+      ]
+    }
+  ],
+  "obstacles": [
+    {
+      "id": 0,
+      "name": "S1Ob1",
+      "kind": "SCENERY_OBSTACLE",
+      "x": 420,
+      "y": 140,
+      "width": 70,
+      "height": 70,
+      "spriteFrame": "S1.png",
+      "obstacleProtoId": 39,
+      "cells": [
+        {
+          "col": 6,
+          "row": 2
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "S1Ob2",
+      "kind": "SCENERY_OBSTACLE",
+      "x": 350,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "spriteFrame": "S1.png",
+      "obstacleProtoId": 39,
+      "cells": [
+        {
+          "col": 5,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "S1Ob3",
+      "kind": "SCENERY_OBSTACLE",
+      "x": 490,
+      "y": 210,
+      "width": 70,
+      "height": 70,
+      "spriteFrame": "S1.png",
+      "obstacleProtoId": 39,
+      "cells": [
+        {
+          "col": 7,
+          "row": 3
+        }
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "pathIndex": 1,
+      "waypoints": [
+        {
+          "index": 1,
+          "name": "PT1",
+          "x": 280,
+          "y": 420,
+          "xTmx": 280,
+          "yTmx": 70
+        },
+        {
+          "index": 2,
+          "name": "PT2",
+          "x": 280,
+          "y": 280,
+          "xTmx": 280,
+          "yTmx": 210
+        },
+        {
+          "index": 3,
+          "name": "PT3",
+          "x": 140,
+          "y": 280,
+          "xTmx": 140,
+          "yTmx": 210
+        },
+        {
+          "index": 4,
+          "name": "PT4",
+          "x": 140,
+          "y": 140,
+          "xTmx": 140,
+          "yTmx": 350
+        },
+        {
+          "index": 5,
+          "name": "PT5",
+          "x": 700,
+          "y": 140,
+          "xTmx": 700,
+          "yTmx": 350
+        },
+        {
+          "index": 6,
+          "name": "PT6",
+          "x": 700,
+          "y": 280,
+          "xTmx": 700,
+          "yTmx": 210
+        },
+        {
+          "index": 7,
+          "name": "PT7",
+          "x": 560,
+          "y": 280,
+          "xTmx": 560,
+          "yTmx": 210
+        },
+        {
+          "index": 8,
+          "name": "PT8",
+          "x": 560,
+          "y": 420,
+          "xTmx": 560,
+          "yTmx": 70,
+          "flipX": 180,
+          "properties": {
+            "flipx": "180"
+          }
+        },
+        {
+          "index": 9,
+          "name": "PT9",
+          "x": 630,
+          "y": 420,
+          "xTmx": 630,
+          "yTmx": 70
+        }
+      ]
+    }
+  ],
+  "lpDecorSprites": [
+    {
+      "slotId": 0,
+      "name": "LPOb1",
+      "type": 2,
+      "frameName": "1_LP2.png",
+      "x": 280,
+      "y": 350,
+      "centerX": 315,
+      "centerY": 385,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 4,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 1,
+      "name": "LPOb2",
+      "type": 28,
+      "frameName": "1_LP28.png",
+      "x": 280,
+      "y": 210,
+      "centerX": 315,
+      "centerY": 245,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 4,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 2,
+      "name": "LPOb3",
+      "type": 27,
+      "frameName": "1_LP27.png",
+      "x": 140,
+      "y": 210,
+      "centerX": 175,
+      "centerY": 245,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 2,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 3,
+      "name": "LPOb4",
+      "type": 29,
+      "frameName": "1_LP29.png",
+      "x": 140,
+      "y": 70,
+      "centerX": 175,
+      "centerY": 105,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 2,
+          "row": 1
+        }
+      ]
+    },
+    {
+      "slotId": 4,
+      "name": "LPOb5",
+      "type": 28,
+      "frameName": "1_LP28.png",
+      "x": 700,
+      "y": 70,
+      "centerX": 735,
+      "centerY": 105,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 10,
+          "row": 1
+        }
+      ]
+    },
+    {
+      "slotId": 5,
+      "name": "LPOb6",
+      "type": 26,
+      "frameName": "1_LP26.png",
+      "x": 700,
+      "y": 210,
+      "centerX": 735,
+      "centerY": 245,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 10,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 6,
+      "name": "LPOb7",
+      "type": 29,
+      "frameName": "1_LP29.png",
+      "x": 560,
+      "y": 210,
+      "centerX": 595,
+      "centerY": 245,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 8,
+          "row": 3
+        }
+      ]
+    },
+    {
+      "slotId": 7,
+      "name": "LPOb8",
+      "type": 2,
+      "frameName": "1_LP2.png",
+      "x": 560,
+      "y": 350,
+      "centerX": 595,
+      "centerY": 385,
+      "width": 70,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 8,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 8,
+      "name": "LPOb9",
+      "type": 20,
+      "frameName": "1_LP20.png",
+      "x": 280,
+      "y": 280,
+      "centerX": 315,
+      "centerY": 350,
+      "width": 70,
+      "height": 140,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 4,
+          "row": 4
+        },
+        {
+          "col": 4,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 9,
+      "name": "LPOb10",
+      "type": 20,
+      "frameName": "1_LP20.png",
+      "x": 560,
+      "y": 280,
+      "centerX": 595,
+      "centerY": 350,
+      "width": 70,
+      "height": 140,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 8,
+          "row": 4
+        },
+        {
+          "col": 8,
+          "row": 5
+        }
+      ]
+    },
+    {
+      "slotId": 10,
+      "name": "LPOb11",
+      "type": 15,
+      "frameName": "1_LP15.png",
+      "x": 280,
+      "y": 70,
+      "centerX": 455,
+      "centerY": 105,
+      "width": 350,
+      "height": 70,
+      "flipX": false,
+      "flipY": false,
+      "cells": [
+        {
+          "col": 4,
+          "row": 1
+        },
+        {
+          "col": 5,
+          "row": 1
+        },
+        {
+          "col": 6,
+          "row": 1
+        },
+        {
+          "col": 7,
+          "row": 1
+        },
+        {
+          "col": 8,
+          "row": 1
+        }
+      ]
+    }
+  ],
+  "initialBuildCells": [
+    {
+      "col": 0,
+      "row": 0
+    },
+    {
+      "col": 1,
+      "row": 0
+    },
+    {
+      "col": 2,
+      "row": 0
+    },
+    {
+      "col": 3,
+      "row": 0
+    },
+    {
+      "col": 4,
+      "row": 0
+    },
+    {
+      "col": 5,
+      "row": 0
+    },
+    {
+      "col": 6,
+      "row": 0
+    },
+    {
+      "col": 7,
+      "row": 0
+    },
+    {
+      "col": 8,
+      "row": 0
+    },
+    {
+      "col": 9,
+      "row": 0
+    },
+    {
+      "col": 10,
+      "row": 0
+    },
+    {
+      "col": 11,
+      "row": 0
+    },
+    {
+      "col": 12,
+      "row": 0
+    },
+    {
+      "col": 0,
+      "row": 1
+    },
+    {
+      "col": 1,
+      "row": 1
+    },
+    {
+      "col": 11,
+      "row": 1
+    },
+    {
+      "col": 12,
+      "row": 1
+    },
+    {
+      "col": 0,
+      "row": 2
+    },
+    {
+      "col": 1,
+      "row": 2
+    },
+    {
+      "col": 3,
+      "row": 2
+    },
+    {
+      "col": 4,
+      "row": 2
+    },
+    {
+      "col": 5,
+      "row": 2
+    },
+    {
+      "col": 7,
+      "row": 2
+    },
+    {
+      "col": 8,
+      "row": 2
+    },
+    {
+      "col": 9,
+      "row": 2
+    },
+    {
+      "col": 11,
+      "row": 2
+    },
+    {
+      "col": 12,
+      "row": 2
+    },
+    {
+      "col": 0,
+      "row": 3
+    },
+    {
+      "col": 1,
+      "row": 3
+    },
+    {
+      "col": 6,
+      "row": 3
+    },
+    {
+      "col": 11,
+      "row": 3
+    },
+    {
+      "col": 12,
+      "row": 3
+    },
+    {
+      "col": 0,
+      "row": 4
+    },
+    {
+      "col": 1,
+      "row": 4
+    },
+    {
+      "col": 2,
+      "row": 4
+    },
+    {
+      "col": 3,
+      "row": 4
+    },
+    {
+      "col": 5,
+      "row": 4
+    },
+    {
+      "col": 6,
+      "row": 4
+    },
+    {
+      "col": 7,
+      "row": 4
+    },
+    {
+      "col": 9,
+      "row": 4
+    },
+    {
+      "col": 10,
+      "row": 4
+    },
+    {
+      "col": 11,
+      "row": 4
+    },
+    {
+      "col": 12,
+      "row": 4
+    },
+    {
+      "col": 0,
+      "row": 5
+    },
+    {
+      "col": 1,
+      "row": 5
+    },
+    {
+      "col": 2,
+      "row": 5
+    },
+    {
+      "col": 3,
+      "row": 5
+    },
+    {
+      "col": 5,
+      "row": 5
+    },
+    {
+      "col": 6,
+      "row": 5
+    },
+    {
+      "col": 7,
+      "row": 5
+    },
+    {
+      "col": 10,
+      "row": 5
+    },
+    {
+      "col": 11,
+      "row": 5
+    },
+    {
+      "col": 12,
+      "row": 5
+    },
+    {
+      "col": 0,
+      "row": 6
+    },
+    {
+      "col": 1,
+      "row": 6
+    },
+    {
+      "col": 2,
+      "row": 6
+    },
+    {
+      "col": 3,
+      "row": 6
+    },
+    {
+      "col": 4,
+      "row": 6
+    },
+    {
+      "col": 5,
+      "row": 6
+    },
+    {
+      "col": 6,
+      "row": 6
+    },
+    {
+      "col": 7,
+      "row": 6
+    },
+    {
+      "col": 8,
+      "row": 6
+    },
+    {
+      "col": 9,
+      "row": 6
+    },
+    {
+      "col": 10,
+      "row": 6
+    },
+    {
+      "col": 11,
+      "row": 6
+    },
+    {
+      "col": 12,
+      "row": 6
+    }
+  ],
+  "notBuildCells": [],
+  "slideTracks": [],
+  "presetTowers": [],
+  "properties": {
+    "guidestyle": "1",
+    "prop": "S1,SC1,LP"
+  }
+}

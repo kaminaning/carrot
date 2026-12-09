@@ -1,0 +1,5 @@
+{
+"1":{"prop":[10233,1],"price":[2,1000],"limit":0,"buy_price":0,"product_id":"0"},
+"2":{"prop":[10234,1],"price":[2,1500],"limit":0,"buy_price":0,"product_id":"0"},
+"3":{"prop":[10235,1],"price":[1,10],"limit":5,"buy_price":1,"product_id":"com.carrot3.gem077"}
+}

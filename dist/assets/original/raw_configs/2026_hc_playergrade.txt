@@ -1,0 +1,7 @@
+{
+"1":{"order_submit":25,"order_count":[[1,100],[2,100]],"order_list":[3,6]},
+"2":{"order_submit":40,"order_count":[[1,100],[2,100]],"order_list":[5,7]},
+"3":{"order_submit":90,"order_count":[[1,100],[2,100]],"order_list":[5,8]},
+"4":{"order_submit":130,"order_count":[[1,600],[2,400]],"order_list":[6,8]},
+"5":{"order_submit":999,"order_count":[[1,600],[2,400]],"order_list":[6,9]}
+}

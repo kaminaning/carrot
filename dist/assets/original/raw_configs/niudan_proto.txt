@@ -1,0 +1,6 @@
+{"1":{"firstdropid":8,"rewardmoney":1000,"cdseconds":169200,"consumecount":0,"niudancount":1,"rewardexp":20,"dropid":1},
+"2":{"firstdropid":2,"rewardmoney":1000,"cdseconds":0,"consumecount":100,"niudancount":1,"rewardexp":20,"dropid":2},
+"3":{"firstdropid":3,"rewardmoney":1000,"cdseconds":0,"consumecount":900,"niudancount":1,"rewardexp":20,"dropid":3},
+"4":{"firstdropid":4,"rewardmoney":500,"cdseconds":82800,"consumecount":0,"niudancount":1,"rewardexp":10,"dropid":4},
+"5":{"firstdropid":4,"rewardmoney":500,"cdseconds":0,"consumecount":5000,"niudancount":1,"rewardexp":10,"dropid":4},
+"6":{"firstdropid":5,"rewardmoney":500,"cdseconds":0,"consumecount":45000,"niudancount":1,"rewardexp":10,"dropid":5}}

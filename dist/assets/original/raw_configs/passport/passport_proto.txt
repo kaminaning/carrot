@@ -1,0 +1,4 @@
+{
+"5":{"garde_exp":300,"max_grade":80,"exp_multiple":20,"vipcoin_multiple":400,"character_id":11126,"character_skin":[1,4],"task_daily_num":6,"task_weekly_num":5,"grade_price":30,"change_id":22},
+"6":{"garde_exp":300,"max_grade":80,"exp_multiple":20,"vipcoin_multiple":400,"character_id":11127,"character_skin":[1,4],"task_daily_num":6,"task_weekly_num":5,"grade_price":30,"change_id":22}
+}

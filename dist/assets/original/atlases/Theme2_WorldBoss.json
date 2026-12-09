@@ -1,0 +1,614 @@
+{
+  "frames": {
+    "worldboss_peasant_small_ani_1.png": {
+      "frame": {
+        "x": 802,
+        "y": 2,
+        "w": 138,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 69,
+        "w": 138,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_2.png": {
+      "frame": {
+        "x": 150,
+        "y": 266,
+        "w": 140,
+        "h": 136
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 71,
+        "w": 140,
+        "h": 136
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_3.png": {
+      "frame": {
+        "x": 656,
+        "y": 142,
+        "w": 138,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 69,
+        "w": 138,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_4.png": {
+      "frame": {
+        "x": 512,
+        "y": 134,
+        "w": 138,
+        "h": 142
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 65,
+        "w": 138,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_5.png": {
+      "frame": {
+        "x": 512,
+        "y": 134,
+        "w": 138,
+        "h": 142
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 65,
+        "w": 138,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_6.png": {
+      "frame": {
+        "x": 358,
+        "y": 2,
+        "w": 152,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 69,
+        "w": 152,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_7.png": {
+      "frame": {
+        "x": 2,
+        "y": 134,
+        "w": 142,
+        "h": 146
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 61,
+        "w": 142,
+        "h": 146
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_8.png": {
+      "frame": {
+        "x": 658,
+        "y": 2,
+        "w": 142,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 69,
+        "w": 142,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_small_ani_9.png": {
+      "frame": {
+        "x": 802,
+        "y": 2,
+        "w": 138,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 69,
+        "w": 138,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1.png": {
+      "frame": {
+        "x": 796,
+        "y": 142,
+        "w": 134,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 53,
+        "w": 134,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_blood_1.png": {
+      "frame": {
+        "x": 580,
+        "y": 282,
+        "w": 132,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 35,
+        "w": 132,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_blood_2.png": {
+      "frame": {
+        "x": 150,
+        "y": 134,
+        "w": 144,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 31,
+        "w": 144,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_blood_3.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 176,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 31,
+        "w": 176,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_speed_1.png": {
+      "frame": {
+        "x": 430,
+        "y": 390,
+        "w": 132,
+        "h": 126
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 35,
+        "w": 132,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_speed_2.png": {
+      "frame": {
+        "x": 512,
+        "y": 2,
+        "w": 144,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 31,
+        "w": 144,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_1_speed_3.png": {
+      "frame": {
+        "x": 180,
+        "y": 2,
+        "w": 176,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 31,
+        "w": 176,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_2.png": {
+      "frame": {
+        "x": 2,
+        "y": 494,
+        "w": 136,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 56,
+        "w": 136,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_3.png": {
+      "frame": {
+        "x": 282,
+        "y": 476,
+        "w": 132,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 53,
+        "w": 132,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_4.png": {
+      "frame": {
+        "x": 2,
+        "y": 602,
+        "w": 126,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 51,
+        "w": 126,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_5.png": {
+      "frame": {
+        "x": 140,
+        "y": 514,
+        "w": 128,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 53,
+        "w": 128,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_6.png": {
+      "frame": {
+        "x": 140,
+        "y": 514,
+        "w": 128,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 53,
+        "w": 128,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_7.png": {
+      "frame": {
+        "x": 440,
+        "y": 274,
+        "w": 138,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 47,
+        "w": 138,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_8.png": {
+      "frame": {
+        "x": 144,
+        "y": 404,
+        "w": 136,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 53,
+        "w": 136,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_ani_9.png": {
+      "frame": {
+        "x": 796,
+        "y": 142,
+        "w": 134,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 53,
+        "w": 134,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_1.png": {
+      "frame": {
+        "x": 796,
+        "y": 252,
+        "w": 134,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 53,
+        "w": 134,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_2.png": {
+      "frame": {
+        "x": 2,
+        "y": 388,
+        "w": 140,
+        "h": 104
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 48,
+        "w": 140,
+        "h": 104
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_3.png": {
+      "frame": {
+        "x": 296,
+        "y": 142,
+        "w": 142,
+        "h": 112
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 50,
+        "w": 142,
+        "h": 112
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_4.png": {
+      "frame": {
+        "x": 296,
+        "y": 256,
+        "w": 142,
+        "h": 106
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 56,
+        "w": 142,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_5.png": {
+      "frame": {
+        "x": 2,
+        "y": 278,
+        "w": 140,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 55,
+        "w": 140,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_peasant_smallfree_go_ani_6.png": {
+      "frame": {
+        "x": 292,
+        "y": 364,
+        "w": 136,
+        "h": 110
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 53,
+        "w": 136,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    }
+  },
+  "meta": {
+    "image": "Theme2_WorldBoss.png",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

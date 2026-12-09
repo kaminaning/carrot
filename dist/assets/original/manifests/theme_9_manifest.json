@@ -1,0 +1,25 @@
+{
+  "themeId": 9,
+  "atlases": [
+    {
+      "id": "Theme9_Monsters",
+      "atlasJsonRel": "atlases/Theme9_Monsters.json",
+      "textureRel": "atlases/Theme9_Monsters.png"
+    },
+    {
+      "id": "Theme9_Objects",
+      "atlasJsonRel": "atlases/Theme9_Objects.json",
+      "textureRel": "atlases/Theme9_Objects.png"
+    },
+    {
+      "id": "Theme9_Bg",
+      "atlasJsonRel": "atlases/Theme9_Bg.json",
+      "textureRel": "atlases/Theme9_Bg.png"
+    },
+    {
+      "id": "Theme9_WorldBoss",
+      "atlasJsonRel": "atlases/Theme9_WorldBoss.json",
+      "textureRel": "atlases/Theme9_WorldBoss.png"
+    }
+  ]
+}

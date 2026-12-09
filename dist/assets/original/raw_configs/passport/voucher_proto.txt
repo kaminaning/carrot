@@ -1,0 +1,12 @@
+{
+"1":{"price":6,"reward":[13,60],"product_id":"com.carrot3.gem104","goods_id":104},
+"2":{"price":18,"reward":[13,190],"product_id":"com.carrot3.gem105","goods_id":105},
+"3":{"price":30,"reward":[13,380],"product_id":"com.carrot3.gem106","goods_id":106},
+"4":{"price":68,"reward":[13,860],"product_id":"com.carrot3.gem107","goods_id":107},
+"5":{"price":128,"reward":[13,1680],"product_id":"com.carrot3.gem108","goods_id":108},
+"6":{"price":258,"reward":[13,3580],"product_id":"com.carrot3.gem109","goods_id":109},
+"7":{"price":30,"reward":[13,350],"product_id":"com.carrot3.gem126","goods_id":126},
+"8":{"price":68,"reward":[13,810],"product_id":"com.carrot3.gem127","goods_id":127},
+"9":{"price":128,"reward":[13,1560],"product_id":"com.carrot3.gem128","goods_id":128},
+"10":{"price":258,"reward":[13,3180],"product_id":"com.carrot3.gem129","goods_id":129}
+}

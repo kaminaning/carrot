@@ -1,0 +1,4 @@
+{
+"5":{"viptop_exp_upgrade":20,"viptop_exp_acc":20,"vip_price":680,"change_id1":20,"viptop_price":1280,"change_id2":21,"vip_minus_price":600,"change_id3":150},
+"6":{"viptop_exp_upgrade":20,"viptop_exp_acc":20,"vip_price":680,"change_id1":20,"viptop_price":1280,"change_id2":21,"vip_minus_price":600,"change_id3":150}
+}

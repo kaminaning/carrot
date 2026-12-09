@@ -1,0 +1,3 @@
+{
+"1":{"dailynum":3,"power_limit":50,"power_regain":60,"adv_rewards":[10246,10],"adv_num":2,"adv_box_num":3,"adv_box_rewards":5,"adv_double":200}
+}

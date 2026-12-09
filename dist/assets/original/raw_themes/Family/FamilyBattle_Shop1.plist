@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>family_shop_theme7_frame.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{1,2}</string>
+                <key>spriteSize</key>
+                <string>{1199,681}</string>
+                <key>spriteSourceSize</key>
+                <string>{1203,749}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{1199,681}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>pixelFormat</key>
+            <string>RGBA8888</string>
+            <key>premultiplyAlpha</key>
+            <true/>
+            <key>realTextureFileName</key>
+            <string>FamilyBattle_Shop1.pvr.ccz</string>
+            <key>size</key>
+            <string>{2048,2048}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:f158989dafe21e8e22b2d2f5e172d586:12a251b1682569946ba22a486a6d3b9e:9a1b1dd7bb25bd57260a9db93a5bd20e$</string>
+            <key>textureFileName</key>
+            <string>FamilyBattle_Shop1.pvr.ccz</string>
+        </dict>
+    </dict>
+</plist>

@@ -1,0 +1,7 @@
+{
+"1037":{"peakScore":87,"sumScore":40000,"type":"Act25QA"},
+"100001":{"peakScore":6000,"sumScore":700000,"type":"family_battle"},
+"1041":{"peakScore":680,"sumScore":70000,"type":"2025_bbnc"},
+"1043":{"peakScore":1000,"sumScore":7000,"type":"2025xtwl"},
+"1046":{"peakScore":1000,"sumScore":7000,"type":"2025xtwl"}
+}

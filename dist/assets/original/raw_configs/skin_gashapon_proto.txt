@@ -1,0 +1,3 @@
+{
+"1":{"consume_count":5,"fixed_reward":[4,10],"random_reward":[[1,70],[2,25],[3,5]]}
+}

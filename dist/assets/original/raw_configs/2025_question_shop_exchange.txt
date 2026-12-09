@@ -1,0 +1,7 @@
+{
+"1":{"award_id":20008,"award":"柿子碎片","count":15,"token_price":800,"time":20},
+"2":{"award_id":110025,"award":"群英荟萃头像框","count":1,"token_price":1500,"time":1},
+"3":{"award_id":100034,"award":"群英荟萃头像","count":1,"token_price":1200,"time":1},
+"4":{"award_id":50002,"award":"远征体力","count":20,"token_price":400,"time":5},
+"5":{"award_id":10232,"award":"福袋","count":1,"token_price":300,"time":99}
+}

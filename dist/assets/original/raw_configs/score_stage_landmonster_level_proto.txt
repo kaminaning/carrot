@@ -1,0 +1,5 @@
+{"1":{"carscore":1000,"carnum":5},
+"2":{"carscore":2000,"carnum":5},
+"3":{"carscore":4000,"carnum":5},
+"4":{"carscore":8000,"carnum":5},
+"5":{"carscore":16000,"carnum":5}}

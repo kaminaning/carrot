@@ -1,0 +1,494 @@
+{
+  "frames": {
+    "FBottle-11.png": {
+      "frame": {
+        "x": 534,
+        "y": 64,
+        "w": 58,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 6,
+        "w": 58,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle-12.png": {
+      "frame": {
+        "x": 390,
+        "y": 2,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle-13.png": {
+      "frame": {
+        "x": 390,
+        "y": 2,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 1,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle00.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "FBottle00_blank.png": {
+      "frame": {
+        "x": 162,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "FBottle01.png": {
+      "frame": {
+        "x": 82,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "FBottle01_blank.png": {
+      "frame": {
+        "x": 240,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "FBottle11.png": {
+      "frame": {
+        "x": 500,
+        "y": 69,
+        "w": 32,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 11,
+        "w": 32,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle12.png": {
+      "frame": {
+        "x": 62,
+        "y": 86,
+        "w": 34,
+        "h": 54
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 10,
+        "w": 34,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle13.png": {
+      "frame": {
+        "x": 524,
+        "y": 2,
+        "w": 28,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 1,
+        "w": 28,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle21.png": {
+      "frame": {
+        "x": 2,
+        "y": 86,
+        "w": 34,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 6,
+        "w": 34,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle22.png": {
+      "frame": {
+        "x": 292,
+        "y": 82,
+        "w": 38,
+        "h": 58
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 7,
+        "w": 38,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle23.png": {
+      "frame": {
+        "x": 158,
+        "y": 86,
+        "w": 32,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 1,
+        "w": 32,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle31.png": {
+      "frame": {
+        "x": 418,
+        "y": 72,
+        "w": 44,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 5,
+        "w": 44,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle32.png": {
+      "frame": {
+        "x": 352,
+        "y": 74,
+        "w": 48,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 5,
+        "w": 48,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "FBottle33.png": {
+      "frame": {
+        "x": 222,
+        "y": 82,
+        "w": 40,
+        "h": 68
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 15,
+        "y": 0,
+        "w": 40,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFBottle01.png": {
+      "frame": {
+        "x": 118,
+        "y": 86,
+        "w": 38,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 17,
+        "w": 38,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFBottle02.png": {
+      "frame": {
+        "x": 318,
+        "y": 2,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PFBottle11.png": {
+      "frame": {
+        "x": 482,
+        "y": 71,
+        "w": 16,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 0,
+        "w": 16,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 51
+      }
+    },
+    "PFBottle12.png": {
+      "frame": {
+        "x": 482,
+        "y": 71,
+        "w": 16,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 0,
+        "w": 16,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 51
+      }
+    },
+    "PFBottle21.png": {
+      "frame": {
+        "x": 554,
+        "y": 2,
+        "w": 22,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 0,
+        "w": 22,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 56
+      }
+    },
+    "PFBottle22.png": {
+      "frame": {
+        "x": 578,
+        "y": 2,
+        "w": 22,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 0,
+        "w": 22,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 56
+      }
+    },
+    "PFBottle31.png": {
+      "frame": {
+        "x": 460,
+        "y": 2,
+        "w": 30,
+        "h": 67
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 0,
+        "w": 30,
+        "h": 67
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 67
+      }
+    },
+    "PFBottle32.png": {
+      "frame": {
+        "x": 492,
+        "y": 2,
+        "w": 30,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 20,
+        "y": 0,
+        "w": 30,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 65
+      }
+    }
+  },
+  "meta": {
+    "image": "TFirebottle.png",
+    "size": {
+      "w": 602,
+      "h": 124
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

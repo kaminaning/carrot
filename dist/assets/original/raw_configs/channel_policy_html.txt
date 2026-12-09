@@ -1,0 +1,6 @@
+{
+	"Oppo":{"network":"http://clientcdn.cairot.com/policy/index.html", "local":"private_policy.html"},
+	"Vivo":{"network":"http://clientcdn.cairot.com/policy/index.html", "local":"private_policy.html"},
+	"XiaoMi":{"network":"http://clientcdn.cairot.com/policy/index.html", "local":"private_policy.html"},
+	"Bilibili":{"network":"http://clientcdn.cairot.com/policy/index.html", "local":"private_policy.html"}
+}

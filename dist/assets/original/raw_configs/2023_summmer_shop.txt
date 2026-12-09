@@ -1,0 +1,6 @@
+{
+"1":{"content":[[10220,1]],"price":1,"product_id":"com.carrot3.gem032","limit":0},
+"2":{"content":[[10220,6],[10219,15]],"price":6,"product_id":"com.carrot3.gem030","limit":0},
+"3":{"content":[[10220,6],[10219,200]],"price":6,"product_id":"com.carrot3.gem031","limit":1},
+"4":{"content":[[10220,21],[10219,2500]],"price":30,"product_id":"com.carrot3.gem033","limit":1}
+}

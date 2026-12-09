@@ -1,0 +1,754 @@
+{
+  "frames": {
+    "Mushroom-11.png": {
+      "frame": {
+        "x": 370,
+        "y": 698,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 38,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom-12.png": {
+      "frame": {
+        "x": 370,
+        "y": 698,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 38,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom-13.png": {
+      "frame": {
+        "x": 370,
+        "y": 698,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 38,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom00.png": {
+      "frame": {
+        "x": 1493,
+        "y": 736,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Mushroom00_blank.png": {
+      "frame": {
+        "x": 1250,
+        "y": 870,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Mushroom01.png": {
+      "frame": {
+        "x": 1250,
+        "y": 624,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Mushroom01_blank.png": {
+      "frame": {
+        "x": 1330,
+        "y": 870,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Mushroom11.png": {
+      "frame": {
+        "x": 982,
+        "y": 900,
+        "w": 58,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 58,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom12.png": {
+      "frame": {
+        "x": 708,
+        "y": 902,
+        "w": 58,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 10,
+        "w": 58,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom13.png": {
+      "frame": {
+        "x": 370,
+        "y": 638,
+        "w": 56,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 5,
+        "w": 56,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom21.png": {
+      "frame": {
+        "x": 658,
+        "y": 500,
+        "w": 64,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 4,
+        "w": 64,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom22.png": {
+      "frame": {
+        "x": 1493,
+        "y": 820,
+        "w": 64,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 9,
+        "w": 64,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom23.png": {
+      "frame": {
+        "x": 658,
+        "y": 564,
+        "w": 62,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 1,
+        "w": 62,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom31.png": {
+      "frame": {
+        "x": 658,
+        "y": 356,
+        "w": 70,
+        "h": 68
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 2,
+        "w": 70,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom32.png": {
+      "frame": {
+        "x": 658,
+        "y": 428,
+        "w": 70,
+        "h": 66
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 4,
+        "w": 70,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Mushroom33.png": {
+      "frame": {
+        "x": 1408,
+        "y": 846,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PMushroom-11.png": {
+      "frame": {
+        "x": 1250,
+        "y": 736,
+        "w": 124,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 12,
+        "w": 124,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "PMushroom-21.png": {
+      "frame": {
+        "x": 2,
+        "y": 734,
+        "w": 216,
+        "h": 218
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 11,
+        "w": 216,
+        "h": 218
+      },
+      "sourceSize": {
+        "w": 240,
+        "h": 240
+      }
+    },
+    "PMushroom01.png": {
+      "frame": {
+        "x": 1250,
+        "y": 708,
+        "w": 26,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 22,
+        "w": 26,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PMushroom02.png": {
+      "frame": {
+        "x": 768,
+        "y": 902,
+        "w": 42,
+        "h": 44
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 13,
+        "w": 42,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PMushroom03.png": {
+      "frame": {
+        "x": 1480,
+        "y": 880,
+        "w": 58,
+        "h": 60
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 5,
+        "w": 58,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PMushroom11.png": {
+      "frame": {
+        "x": 220,
+        "y": 734,
+        "w": 206,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 71,
+        "y": 72,
+        "w": 206,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PMushroom12.png": {
+      "frame": {
+        "x": 1368,
+        "y": 238,
+        "w": 230,
+        "h": 234
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 59,
+        "y": 61,
+        "w": 230,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PMushroom13.png": {
+      "frame": {
+        "x": 982,
+        "y": 628,
+        "w": 266,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 41,
+        "y": 41,
+        "w": 266,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PMushroom14.png": {
+      "frame": {
+        "x": 428,
+        "y": 638,
+        "w": 278,
+        "h": 282
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 36,
+        "y": 37,
+        "w": 278,
+        "h": 282
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PMushroom15.png": {
+      "frame": {
+        "x": 372,
+        "y": 356,
+        "w": 280,
+        "h": 284
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 35,
+        "y": 36,
+        "w": 280,
+        "h": 284
+      },
+      "sourceSize": {
+        "w": 350,
+        "h": 350
+      }
+    },
+    "PMushroom21.png": {
+      "frame": {
+        "x": 1368,
+        "y": 2,
+        "w": 234,
+        "h": 234
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 108,
+        "y": 110,
+        "w": 234,
+        "h": 234
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom22.png": {
+      "frame": {
+        "x": 1340,
+        "y": 470,
+        "w": 264,
+        "h": 262
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 94,
+        "y": 96,
+        "w": 264,
+        "h": 262
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom23.png": {
+      "frame": {
+        "x": 1036,
+        "y": 320,
+        "w": 302,
+        "h": 302
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 74,
+        "y": 75,
+        "w": 302,
+        "h": 302
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom24.png": {
+      "frame": {
+        "x": 1048,
+        "y": 2,
+        "w": 318,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 70,
+        "w": 318,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom25.png": {
+      "frame": {
+        "x": 728,
+        "y": 2,
+        "w": 318,
+        "h": 316
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 66,
+        "y": 69,
+        "w": 318,
+        "h": 316
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom31.png": {
+      "frame": {
+        "x": 708,
+        "y": 628,
+        "w": 272,
+        "h": 272
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 91,
+        "w": 272,
+        "h": 272
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom32.png": {
+      "frame": {
+        "x": 728,
+        "y": 320,
+        "w": 306,
+        "h": 306
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 73,
+        "y": 74,
+        "w": 306,
+        "h": 306
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom33.png": {
+      "frame": {
+        "x": 372,
+        "y": 2,
+        "w": 354,
+        "h": 352
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 48,
+        "y": 49,
+        "w": 354,
+        "h": 352
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom34.png": {
+      "frame": {
+        "x": 2,
+        "y": 368,
+        "w": 366,
+        "h": 364
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 45,
+        "w": 366,
+        "h": 364
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "PMushroom35.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 368,
+        "h": 364
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 42,
+        "y": 45,
+        "w": 368,
+        "h": 364
+      },
+      "sourceSize": {
+        "w": 450,
+        "h": 450
+      }
+    },
+    "tmushroomsmog.png": {
+      "frame": {
+        "x": 1376,
+        "y": 736,
+        "w": 115,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 108
+      }
+    }
+  },
+  "meta": {
+    "image": "TMushroom.png",
+    "size": {
+      "w": 1604,
+      "h": 958
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

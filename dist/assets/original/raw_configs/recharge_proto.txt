@@ -1,0 +1,14 @@
+{
+"1":{"price":10,"name":"10宝石","zuanshi":10,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem001","order":1,"icon":"currency_gem_coin_1.png","limit_to":0,"change_id":52},
+"2":{"price":60,"name":"60宝石","zuanshi":60,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem002","order":2,"icon":"currency_gem_coin_2.png","limit_to":0,"change_id":53},
+"3":{"price":120,"name":"120宝石","zuanshi":120,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem003","order":3,"icon":"currency_gem_coin_3.png","limit_to":0,"change_id":54},
+"4":{"price":240,"name":"240宝石","zuanshi":240,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem004","order":4,"icon":"currency_gem_coin_4.png","limit_to":0,"change_id":55},
+"5":{"price":600,"name":"600宝石","zuanshi":600,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem005","order":5,"icon":"currency_gem_coin_5.png","limit_to":0,"change_id":56},
+"6":{"price":1200,"name":"1200宝石","zuanshi":1200,"give":0,"limit":0,"currency":0,"platform":1,"product_id":"com.carrot3.gem006","order":6,"icon":"currency_gem_coin_6.png","limit_to":0,"change_id":57},
+"201":{"price":10,"name":"10宝石","zuanshi":10,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem001","order":1,"icon":"currency_gem_coin_1.png","limit_to":0,"change_id":52},
+"202":{"price":60,"name":"60宝石","zuanshi":60,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem002","order":2,"icon":"currency_gem_coin_2.png","limit_to":0,"change_id":53},
+"203":{"price":120,"name":"120宝石","zuanshi":120,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem003","order":3,"icon":"currency_gem_coin_3.png","limit_to":0,"change_id":54},
+"204":{"price":240,"name":"240宝石","zuanshi":240,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem004","order":4,"icon":"currency_gem_coin_4.png","limit_to":0,"change_id":55},
+"205":{"price":600,"name":"600宝石","zuanshi":600,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem005","order":5,"icon":"currency_gem_coin_5.png","limit_to":0,"change_id":56},
+"206":{"price":1200,"name":"1200宝石","zuanshi":1200,"give":0,"limit":0,"currency":0,"platform":2,"product_id":"com.carrot3.gem006","order":6,"icon":"currency_gem_coin_6.png","limit_to":0,"change_id":57} 
+}

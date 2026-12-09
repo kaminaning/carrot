@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T01:54:56.355Z",
+  "themeManifestsBuilt": 9,
+  "totalOriginalFiles": 10439,
+  "totalOriginalMB": 935.32,
+  "categories": {
+    "audio": {
+      "copied": 0,
+      "skipped": 565,
+      "totalFiles": 565,
+      "totalBytes": 80208260
+    },
+    "audio_raw": {
+      "copied": 0,
+      "skipped": 1,
+      "totalFiles": 1,
+      "totalBytes": 18897
+    },
+    "fonts": {
+      "copied": 0,
+      "skipped": 3,
+      "totalFiles": 3,
+      "totalBytes": 2239268
+    },
+    "ui_game": {
+      "copied": 0,
+      "skipped": 21,
+      "totalFiles": 21,
+      "totalBytes": 316040
+    },
+    "plain_png": {
+      "copied": 0,
+      "skipped": 220,
+      "totalFiles": 220,
+      "totalBytes": 6793370
+    },
+    "raw_themes_png": {
+      "copied": 0,
+      "skipped": 734,
+      "totalFiles": 734,
+      "totalBytes": 696854003
+    },
+    "raw_themes_plist": {
+      "copied": 0,
+      "skipped": 746,
+      "totalFiles": 746,
+      "totalBytes": 27299407
+    },
+    "raw_maps": {
+      "copied": 0,
+      "skipped": 6833,
+      "totalFiles": 6833,
+      "totalBytes": 38785650
+    },
+    "raw_configs": {
+      "copied": 0,
+      "skipped": 414,
+      "totalFiles": 414,
+      "totalBytes": 5534680
+    },
+    "raw_animations": {
+      "copied": 0,
+      "skipped": 902,
+      "totalFiles": 902,
+      "totalBytes": 122706282
+    }
+  }
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>act_family_battle_preview.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{-1,-1}</string>
+                <key>spriteSize</key>
+                <string>{503,575}</string>
+                <key>spriteSourceSize</key>
+                <string>{511,577}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{503,575}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>pixelFormat</key>
+            <string>RGBA8888</string>
+            <key>premultiplyAlpha</key>
+            <true/>
+            <key>realTextureFileName</key>
+            <string>MainNewSence3.pvr.ccz</string>
+            <key>size</key>
+            <string>{512,1024}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:d9619f583e4439923d7ac7ac66361ec2:23759133eac4f3484a4b8a85f0396257:a4086308c5c0dc3177337ec1be0509a0$</string>
+            <key>textureFileName</key>
+            <string>MainNewSence3.pvr.ccz</string>
+        </dict>
+    </dict>
+</plist>

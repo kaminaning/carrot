@@ -1,0 +1,7 @@
+{
+"1":{"reward":[10118,100],"skin":11118,"price":60,"tpricepoint":"com.carrot3.gem103"},
+"2":{"reward":[10118,20],"skin":0,"price":12,"tpricepoint":"com.carrot3.gem099"},
+"3":{"reward":[10118,50],"skin":0,"price":30,"tpricepoint":"com.carrot3.gem100"},
+"4":{"reward":[10118,100],"skin":0,"price":50,"tpricepoint":"com.carrot3.gem101"},
+"5":{"reward":[],"skin":11118,"price":30,"tpricepoint":"com.carrot3.gem102"}
+}

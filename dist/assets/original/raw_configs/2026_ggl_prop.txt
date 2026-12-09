@@ -1,0 +1,6 @@
+{
+"1":{"score":24,"ani_count":3},
+"2":{"score":48,"ani_count":4},
+"3":{"score":96,"ani_count":7},
+"4":{"score":144,"ani_count":12}
+}

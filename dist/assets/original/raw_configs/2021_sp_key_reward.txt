@@ -1,0 +1,8 @@
+{
+"10204":{"keyreward":[2],"key_count":900,"box_count":0,"weight":[10]},
+"10205":{"keyreward":[2],"key_count":300,"box_count":0,"weight":[10]},
+"10206":{"keyreward":[2],"key_count":300,"box_count":0,"weight":[10]},
+"10207":{"keyreward":[2],"key_count":300,"box_count":0,"weight":[10]},
+"10208":{"keyreward":[2],"key_count":300,"box_count":0,"weight":[10]},
+"10209":{"keyreward":[2],"key_count":300,"box_count":0,"weight":[10]}
+}

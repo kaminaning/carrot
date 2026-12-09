@@ -1,0 +1,814 @@
+{
+  "frames": {
+    "PSmallBell01.png": {
+      "frame": {
+        "x": 891,
+        "y": 1610,
+        "w": 82,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 7,
+        "w": 82,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 102
+      }
+    },
+    "PSmallBell02.png": {
+      "frame": {
+        "x": 803,
+        "y": 1610,
+        "w": 88,
+        "h": 86
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 88,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 102
+      }
+    },
+    "PSmallBell03.png": {
+      "frame": {
+        "x": 738,
+        "y": 409,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 2,
+        "w": 96,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 102
+      }
+    },
+    "PSmallBell04.png": {
+      "frame": {
+        "x": 634,
+        "y": 409,
+        "w": 102,
+        "h": 102
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 102
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 102
+      }
+    },
+    "PSmallBell11.png": {
+      "frame": {
+        "x": 836,
+        "y": 409,
+        "w": 93,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 93
+      }
+    },
+    "PSmallBell110.png": {
+      "frame": {
+        "x": 1321,
+        "y": 409,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell111.png": {
+      "frame": {
+        "x": 1321,
+        "y": 796,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell112.png": {
+      "frame": {
+        "x": 1321,
+        "y": 1183,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell113.png": {
+      "frame": {
+        "x": 527,
+        "y": 2,
+        "w": 393,
+        "h": 393
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 393,
+        "h": 393
+      },
+      "sourceSize": {
+        "w": 393,
+        "h": 393
+      }
+    },
+    "PSmallBell114.png": {
+      "frame": {
+        "x": 1299,
+        "y": 2,
+        "w": 405,
+        "h": 405
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 405,
+        "h": 405
+      },
+      "sourceSize": {
+        "w": 405,
+        "h": 405
+      }
+    },
+    "PSmallBell115.png": {
+      "frame": {
+        "x": 880,
+        "y": 968,
+        "w": 417,
+        "h": 417
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 417,
+        "h": 417
+      },
+      "sourceSize": {
+        "w": 417,
+        "h": 417
+      }
+    },
+    "PSmallBell12.png": {
+      "frame": {
+        "x": 890,
+        "y": 706,
+        "w": 187,
+        "h": 187
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 187,
+        "h": 187
+      },
+      "sourceSize": {
+        "w": 187,
+        "h": 187
+      }
+    },
+    "PSmallBell13.png": {
+      "frame": {
+        "x": 2,
+        "y": 1421,
+        "w": 261,
+        "h": 261
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 261,
+        "h": 261
+      },
+      "sourceSize": {
+        "w": 261,
+        "h": 261
+      }
+    },
+    "PSmallBell14.png": {
+      "frame": {
+        "x": 1014,
+        "y": 1387,
+        "w": 305,
+        "h": 305
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 305,
+        "h": 305
+      },
+      "sourceSize": {
+        "w": 305,
+        "h": 305
+      }
+    },
+    "PSmallBell15.png": {
+      "frame": {
+        "x": 1014,
+        "y": 1387,
+        "w": 305,
+        "h": 305
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 305,
+        "h": 305
+      },
+      "sourceSize": {
+        "w": 305,
+        "h": 305
+      }
+    },
+    "PSmallBell16.png": {
+      "frame": {
+        "x": 1014,
+        "y": 1387,
+        "w": 305,
+        "h": 305
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 305,
+        "h": 305
+      },
+      "sourceSize": {
+        "w": 305,
+        "h": 305
+      }
+    },
+    "PSmallBell17.png": {
+      "frame": {
+        "x": 1321,
+        "y": 409,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell18.png": {
+      "frame": {
+        "x": 1321,
+        "y": 409,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell19.png": {
+      "frame": {
+        "x": 1321,
+        "y": 409,
+        "w": 385,
+        "h": 385
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 385,
+        "h": 385
+      },
+      "sourceSize": {
+        "w": 385,
+        "h": 385
+      }
+    },
+    "PSmallBell21.png": {
+      "frame": {
+        "x": 527,
+        "y": 409,
+        "w": 105,
+        "h": 105
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 105,
+        "h": 105
+      },
+      "sourceSize": {
+        "w": 105,
+        "h": 105
+      }
+    },
+    "PSmallBell210.png": {
+      "frame": {
+        "x": 449,
+        "y": 527,
+        "w": 439,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 439,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 439,
+        "h": 439
+      }
+    },
+    "PSmallBell211.png": {
+      "frame": {
+        "x": 2,
+        "y": 527,
+        "w": 445,
+        "h": 445
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 445,
+        "h": 445
+      },
+      "sourceSize": {
+        "w": 445,
+        "h": 445
+      }
+    },
+    "PSmallBell212.png": {
+      "frame": {
+        "x": 2,
+        "y": 974,
+        "w": 445,
+        "h": 445
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 445,
+        "h": 445
+      },
+      "sourceSize": {
+        "w": 445,
+        "h": 445
+      }
+    },
+    "PSmallBell22.png": {
+      "frame": {
+        "x": 803,
+        "y": 1399,
+        "w": 209,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 209,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 209,
+        "h": 209
+      }
+    },
+    "PSmallBell23.png": {
+      "frame": {
+        "x": 506,
+        "y": 1399,
+        "w": 295,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 295,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 295,
+        "h": 295
+      }
+    },
+    "PSmallBell24.png": {
+      "frame": {
+        "x": 922,
+        "y": 2,
+        "w": 353,
+        "h": 353
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 353,
+        "h": 353
+      },
+      "sourceSize": {
+        "w": 353,
+        "h": 353
+      }
+    },
+    "PSmallBell25.png": {
+      "frame": {
+        "x": 922,
+        "y": 2,
+        "w": 353,
+        "h": 353
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 353,
+        "h": 353
+      },
+      "sourceSize": {
+        "w": 353,
+        "h": 353
+      }
+    },
+    "PSmallBell26.png": {
+      "frame": {
+        "x": 922,
+        "y": 2,
+        "w": 353,
+        "h": 353
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 353,
+        "h": 353
+      },
+      "sourceSize": {
+        "w": 353,
+        "h": 353
+      }
+    },
+    "PSmallBell27.png": {
+      "frame": {
+        "x": 449,
+        "y": 527,
+        "w": 439,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 439,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 439,
+        "h": 439
+      }
+    },
+    "PSmallBell28.png": {
+      "frame": {
+        "x": 449,
+        "y": 527,
+        "w": 439,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 439,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 439,
+        "h": 439
+      }
+    },
+    "PSmallBell29.png": {
+      "frame": {
+        "x": 449,
+        "y": 527,
+        "w": 439,
+        "h": 439
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 439,
+        "h": 439
+      },
+      "sourceSize": {
+        "w": 439,
+        "h": 439
+      }
+    },
+    "PSmallBell31.png": {
+      "frame": {
+        "x": 1321,
+        "y": 1570,
+        "w": 127,
+        "h": 127
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 127,
+        "h": 127
+      },
+      "sourceSize": {
+        "w": 127,
+        "h": 127
+      }
+    },
+    "PSmallBell32.png": {
+      "frame": {
+        "x": 265,
+        "y": 1421,
+        "w": 239,
+        "h": 239
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 239
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 239
+      }
+    },
+    "PSmallBell33.png": {
+      "frame": {
+        "x": 931,
+        "y": 357,
+        "w": 347,
+        "h": 347
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 347,
+        "h": 347
+      },
+      "sourceSize": {
+        "w": 347,
+        "h": 347
+      }
+    },
+    "PSmallBell34.png": {
+      "frame": {
+        "x": 449,
+        "y": 968,
+        "w": 429,
+        "h": 429
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 429,
+        "h": 429
+      },
+      "sourceSize": {
+        "w": 429,
+        "h": 429
+      }
+    },
+    "PSmallBell35.png": {
+      "frame": {
+        "x": 449,
+        "y": 968,
+        "w": 429,
+        "h": 429
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 429,
+        "h": 429
+      },
+      "sourceSize": {
+        "w": 429,
+        "h": 429
+      }
+    },
+    "PSmallBell36.png": {
+      "frame": {
+        "x": 449,
+        "y": 968,
+        "w": 429,
+        "h": 429
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 429,
+        "h": 429
+      },
+      "sourceSize": {
+        "w": 429,
+        "h": 429
+      }
+    },
+    "PSmallBell37.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 523,
+        "h": 523
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 523
+      },
+      "sourceSize": {
+        "w": 523,
+        "h": 523
+      }
+    },
+    "PSmallBell38.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 523,
+        "h": 523
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 523
+      },
+      "sourceSize": {
+        "w": 523,
+        "h": 523
+      }
+    },
+    "PSmallBell39.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 523,
+        "h": 523
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 523,
+        "h": 523
+      },
+      "sourceSize": {
+        "w": 523,
+        "h": 523
+      }
+    }
+  },
+  "meta": {
+    "image": "TSmallBell.png",
+    "size": {
+      "w": 1708,
+      "h": 1700
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+"301":{"name":"绿丁","type":1,"describe":"【圆框】","animation":0},
+"302":{"name":"黄鱼","type":1,"describe":"【6角星】","animation":0},
+"303":{"name":"蓝水","type":1,"describe":"【菱形】","animation":0},
+"304":{"name":"黄鸡","type":1,"describe":"【双圆】","animation":0},
+}

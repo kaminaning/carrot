@@ -1,0 +1,15 @@
+{
+"1":{"award_id":"11111","award":"波波大王","count":1,"token_price":600,"time":1},
+"2":{"award_id":"11111_4","award":"皮肤波波大侠","count":1,"token_price":800,"time":1},
+"3":{"award_id":"10111","award":"波波大王角色碎片","count":50,"token_price":350,"time":5},
+"4":{"award_id":"6","award":"装扮券","count":5,"token_price":60,"time":6},
+"5":{"award_id":"7","award":"角色券","count":5,"token_price":60,"time":6},
+"6":{"award_id":"9","award":"普通骰子","count":3,"token_price":60,"time":5},
+"7":{"award_id":"10","award":"高级骰子","count":1,"token_price":70,"time":3},
+"8":{"award_id":"31007","award":"返回起点","count":1,"token_price":40,"time":3},
+"9":{"award_id":"31010","award":"核弹","count":1,"token_price":40,"time":3},
+"10":{"award_id":"31008","award":"金币箱","count":1,"token_price":30,"time":3},
+"11":{"award_id":"31009","award":"地雷","count":1,"token_price":20,"time":3},
+"12":{"award_id":"1","award":"钻石","count":50,"token_price":90,"time":6},
+"13":{"award_id":"2","award":"金币","count":300,"token_price":20,"time":999}
+}

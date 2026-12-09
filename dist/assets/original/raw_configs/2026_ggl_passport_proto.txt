@@ -1,0 +1,3 @@
+{
+"1":{"garde_exp":100,"max_grade":40,"character_id":11128,"character_skin":[1,4],"grade_price":30,"change_id3":19,"viptop_exp_upgrade":5000,"vip_price_1":680,"change_id1":17,"viptop_price":980,"change_id2":18,"vip_minus_price":300}
+}

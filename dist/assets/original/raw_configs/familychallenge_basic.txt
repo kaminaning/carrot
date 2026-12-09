@@ -1,0 +1,3 @@
+{
+"1":{"tower_num":5,"initial_tower_num":3,"vip_tower_num":1,"daily_ticket":20,"commonlevel_cost":6,"difficultlevel_cost":8,"scorelevel_cost":6,"endlevel_cost":10}
+}

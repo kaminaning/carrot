@@ -1,0 +1,6 @@
+{
+"1":{"reward":[20013,10],"price":60,"change_id":1},
+"2":{"reward":[20013,50],"price":300,"change_id":2},
+"3":{"reward":[20013,100],"price":600,"change_id":3},
+"4":{"reward":[20013,150],"price":750,"change_id":4}
+}

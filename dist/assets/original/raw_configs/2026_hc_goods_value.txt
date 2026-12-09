@@ -1,0 +1,16 @@
+{
+"1":{"type":11,"value":2},
+"2":{"type":12,"value":2},
+"3":{"type":13,"value":4},
+"4":{"type":14,"value":8},
+"5":{"type":15,"value":14},
+"6":{"type":16,"value":20},
+"7":{"type":17,"value":30},
+"8":{"type":21,"value":6},
+"9":{"type":22,"value":6},
+"10":{"type":23,"value":12},
+"11":{"type":24,"value":24},
+"12":{"type":25,"value":42},
+"13":{"type":26,"value":60},
+"14":{"type":27,"value":90}
+}

@@ -1,0 +1,7 @@
+{
+"1":{"level_score":100,"level_rewrds":[[6,3]]},
+"2":{"level_score":300,"level_rewrds":[[7,3]]},
+"3":{"level_score":500,"level_rewrds":[[50002,20]]},
+"4":{"level_score":700,"level_rewrds":[[10201,3],[10239,2]]},
+"5":{"level_score":1000,"level_rewrds":[[32010,1],[10239,3]]}
+}

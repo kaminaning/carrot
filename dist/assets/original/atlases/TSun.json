@@ -1,0 +1,614 @@
+{
+  "frames": {
+    "PSun01.png": {
+      "frame": {
+        "x": 926,
+        "y": 714,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 13,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun02.png": {
+      "frame": {
+        "x": 914,
+        "y": 970,
+        "w": 70,
+        "h": 52
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9,
+        "w": 70,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun03.png": {
+      "frame": {
+        "x": 914,
+        "y": 1042,
+        "w": 68,
+        "h": 52
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 8,
+        "w": 68,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun04.png": {
+      "frame": {
+        "x": 914,
+        "y": 898,
+        "w": 70,
+        "h": 54
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7,
+        "w": 70,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun05.png": {
+      "frame": {
+        "x": 926,
+        "y": 646,
+        "w": 66,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 13,
+        "w": 66,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun06.png": {
+      "frame": {
+        "x": 926,
+        "y": 714,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 13,
+        "w": 64,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun07.png": {
+      "frame": {
+        "x": 914,
+        "y": 970,
+        "w": 70,
+        "h": 52
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 9,
+        "w": 70,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun08.png": {
+      "frame": {
+        "x": 914,
+        "y": 1042,
+        "w": 68,
+        "h": 52
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 8,
+        "w": 68,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun09.png": {
+      "frame": {
+        "x": 914,
+        "y": 898,
+        "w": 70,
+        "h": 54
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 7,
+        "w": 70,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSun11.png": {
+      "frame": {
+        "x": 680,
+        "y": 898,
+        "w": 232,
+        "h": 226
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 49,
+        "y": 53,
+        "w": 232,
+        "h": 226
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 330
+      }
+    },
+    "PSun12.png": {
+      "frame": {
+        "x": 698,
+        "y": 2,
+        "w": 282,
+        "h": 278
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 18,
+        "w": 282,
+        "h": 278
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 330
+      }
+    },
+    "PSun13.png": {
+      "frame": {
+        "x": 360,
+        "y": 330,
+        "w": 320,
+        "h": 302
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 15,
+        "w": 320,
+        "h": 302
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 330
+      }
+    },
+    "PSun14.png": {
+      "frame": {
+        "x": 2,
+        "y": 716,
+        "w": 310,
+        "h": 298
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 19,
+        "w": 310,
+        "h": 298
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 330
+      }
+    },
+    "PSun15.png": {
+      "frame": {
+        "x": 664,
+        "y": 330,
+        "w": 308,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 4,
+        "w": 308,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 330,
+        "h": 330
+      }
+    },
+    "PSun31.png": {
+      "frame": {
+        "x": 680,
+        "y": 646,
+        "w": 250,
+        "h": 244
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 60,
+        "y": 64,
+        "w": 250,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 370
+      }
+    },
+    "PSun32.png": {
+      "frame": {
+        "x": 360,
+        "y": 652,
+        "w": 318,
+        "h": 314
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 32,
+        "y": 20,
+        "w": 318,
+        "h": 314
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 370
+      }
+    },
+    "PSun33.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 360,
+        "h": 342
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 16,
+        "w": 360,
+        "h": 342
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 370
+      }
+    },
+    "PSun34.png": {
+      "frame": {
+        "x": 346,
+        "y": 2,
+        "w": 350,
+        "h": 326
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 31,
+        "w": 350,
+        "h": 326
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 370
+      }
+    },
+    "PSun35.png": {
+      "frame": {
+        "x": 2,
+        "y": 364,
+        "w": 350,
+        "h": 356
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 4,
+        "w": 350,
+        "h": 356
+      },
+      "sourceSize": {
+        "w": 370,
+        "h": 370
+      }
+    },
+    "Sun-11.png": {
+      "frame": {
+        "x": 926,
+        "y": 832,
+        "w": 44,
+        "h": 42
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 13,
+        "w": 44,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sun-12.png": {
+      "frame": {
+        "x": 926,
+        "y": 780,
+        "w": 50,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 10,
+        "w": 50,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sun-13.png": {
+      "frame": {
+        "x": 66,
+        "y": 1028,
+        "w": 58,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 5,
+        "w": 58,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sun00.png": {
+      "frame": {
+        "x": 419,
+        "y": 968,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sun00_blank.png": {
+      "frame": {
+        "x": 587,
+        "y": 968,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sun01.png": {
+      "frame": {
+        "x": 503,
+        "y": 968,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sun01_blank.png": {
+      "frame": {
+        "x": 419,
+        "y": 1048,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Sun11.png": {
+      "frame": {
+        "x": 2,
+        "y": 1028,
+        "w": 62,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 5,
+        "w": 62,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sun21.png": {
+      "frame": {
+        "x": 571,
+        "y": 1048,
+        "w": 68,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 2,
+        "w": 68,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Sun31.png": {
+      "frame": {
+        "x": 499,
+        "y": 1048,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "tsunsmog.png": {
+      "frame": {
+        "x": 302,
+        "y": 968,
+        "w": 115,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 108
+      }
+    }
+  },
+  "meta": {
+    "image": "TSun.png",
+    "size": {
+      "w": 978,
+      "h": 1126
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

@@ -1,0 +1,5 @@
+{
+"1":{"coefficient":75},
+"2":{"coefficient":50},
+"3":{"coefficient":25}
+}

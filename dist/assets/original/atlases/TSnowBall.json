@@ -1,0 +1,614 @@
+{
+  "frames": {
+    "PSnowBall-11.png": {
+      "frame": {
+        "x": 452,
+        "y": 2,
+        "w": 82,
+        "h": 50
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 39,
+        "w": 82,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "PSnowBall01.png": {
+      "frame": {
+        "x": 272,
+        "y": 2,
+        "w": 178,
+        "h": 178
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 47,
+        "y": 47,
+        "w": 178,
+        "h": 178
+      },
+      "sourceSize": {
+        "w": 270,
+        "h": 270
+      }
+    },
+    "PSnowBall02.png": {
+      "frame": {
+        "x": 2,
+        "y": 270,
+        "w": 210,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 30,
+        "y": 30,
+        "w": 210,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 270,
+        "h": 270
+      }
+    },
+    "PSnowBall03.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 268,
+        "h": 266
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 268,
+        "h": 266
+      },
+      "sourceSize": {
+        "w": 270,
+        "h": 270
+      }
+    },
+    "PSnowBall11.png": {
+      "frame": {
+        "x": 74,
+        "y": 482,
+        "w": 24,
+        "h": 30
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 4,
+        "w": 24,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall12.png": {
+      "frame": {
+        "x": 2,
+        "y": 482,
+        "w": 24,
+        "h": 34
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 5,
+        "w": 24,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall13.png": {
+      "frame": {
+        "x": 38,
+        "y": 482,
+        "w": 24,
+        "h": 34
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 5,
+        "w": 24,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall21.png": {
+      "frame": {
+        "x": 456,
+        "y": 268,
+        "w": 26,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 5,
+        "w": 26,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall22.png": {
+      "frame": {
+        "x": 452,
+        "y": 154,
+        "w": 26,
+        "h": 42
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 4,
+        "w": 26,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall23.png": {
+      "frame": {
+        "x": 469,
+        "y": 226,
+        "w": 26,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 5,
+        "w": 26,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall31.png": {
+      "frame": {
+        "x": 469,
+        "y": 182,
+        "w": 32,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 5,
+        "w": 32,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall32.png": {
+      "frame": {
+        "x": 452,
+        "y": 86,
+        "w": 32,
+        "h": 50
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 5,
+        "w": 32,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PSnowBall33.png": {
+      "frame": {
+        "x": 452,
+        "y": 120,
+        "w": 32,
+        "h": 50
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 4,
+        "w": 32,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall-11.png": {
+      "frame": {
+        "x": 436,
+        "y": 388,
+        "w": 56,
+        "h": 56
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 56,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall-12.png": {
+      "frame": {
+        "x": 318,
+        "y": 292,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall-13.png": {
+      "frame": {
+        "x": 318,
+        "y": 292,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall00.png": {
+      "frame": {
+        "x": 389,
+        "y": 182,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "SnowBall00_blank.png": {
+      "frame": {
+        "x": 214,
+        "y": 426,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "SnowBall01.png": {
+      "frame": {
+        "x": 214,
+        "y": 342,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "SnowBall01_blank.png": {
+      "frame": {
+        "x": 294,
+        "y": 364,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "SnowBall11.png": {
+      "frame": {
+        "x": 424,
+        "y": 446,
+        "w": 40,
+        "h": 52
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 9,
+        "w": 40,
+        "h": 52
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall12.png": {
+      "frame": {
+        "x": 272,
+        "y": 292,
+        "w": 44,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 14,
+        "w": 44,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall13.png": {
+      "frame": {
+        "x": 466,
+        "y": 446,
+        "w": 36,
+        "h": 54
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 7,
+        "w": 36,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall21.png": {
+      "frame": {
+        "x": 372,
+        "y": 388,
+        "w": 54,
+        "h": 62
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 4,
+        "w": 54,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall22.png": {
+      "frame": {
+        "x": 366,
+        "y": 444,
+        "w": 56,
+        "h": 60
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 6,
+        "w": 56,
+        "h": 60
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall23.png": {
+      "frame": {
+        "x": 390,
+        "y": 334,
+        "w": 52,
+        "h": 64
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 0,
+        "w": 52,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall31.png": {
+      "frame": {
+        "x": 294,
+        "y": 444,
+        "w": 60,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 4,
+        "y": 0,
+        "w": 60,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall32.png": {
+      "frame": {
+        "x": 390,
+        "y": 266,
+        "w": 64,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 2,
+        "y": 4,
+        "w": 64,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "SnowBall33.png": {
+      "frame": {
+        "x": 214,
+        "y": 270,
+        "w": 56,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 0,
+        "w": 56,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "tsnowballsmog.png": {
+      "frame": {
+        "x": 272,
+        "y": 182,
+        "w": 115,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 115,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 115,
+        "h": 108
+      }
+    }
+  },
+  "meta": {
+    "image": "TSnowBall.png",
+    "size": {
+      "w": 504,
+      "h": 508
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

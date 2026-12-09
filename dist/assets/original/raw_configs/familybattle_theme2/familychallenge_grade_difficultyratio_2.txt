@@ -1,0 +1,21 @@
+{
+"1":{"grade_ prophpratio":8000,"grade_monsterhpratio":7000},
+"2":{"grade_ prophpratio":8000,"grade_monsterhpratio":7000},
+"3":{"grade_ prophpratio":8000,"grade_monsterhpratio":7000},
+"4":{"grade_ prophpratio":9000,"grade_monsterhpratio":7000},
+"5":{"grade_ prophpratio":9000,"grade_monsterhpratio":6000},
+"6":{"grade_ prophpratio":9000,"grade_monsterhpratio":6000},
+"7":{"grade_ prophpratio":9000,"grade_monsterhpratio":7000},
+"8":{"grade_ prophpratio":9000,"grade_monsterhpratio":7000},
+"9":{"grade_ prophpratio":10000,"grade_monsterhpratio":8000},
+"10":{"grade_ prophpratio":10000,"grade_monsterhpratio":8000},
+"11":{"grade_ prophpratio":10000,"grade_monsterhpratio":8000},
+"12":{"grade_ prophpratio":13000,"grade_monsterhpratio":10000},
+"13":{"grade_ prophpratio":13000,"grade_monsterhpratio":11000},
+"14":{"grade_ prophpratio":15000,"grade_monsterhpratio":11000},
+"15":{"grade_ prophpratio":15000,"grade_monsterhpratio":12000},
+"16":{"grade_ prophpratio":16000,"grade_monsterhpratio":12000},
+"17":{"grade_ prophpratio":16000,"grade_monsterhpratio":13000},
+"18":{"grade_ prophpratio":15000,"grade_monsterhpratio":13000},
+"19":{"grade_ prophpratio":15000,"grade_monsterhpratio":10000}
+}

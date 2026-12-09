@@ -1,0 +1,154 @@
+{
+  "frames": {
+    "Theme3_bg.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 1920,
+        "h": 640
+      }
+    },
+    "Theme3_bg_01.png": {
+      "frame": {
+        "x": 1921,
+        "y": 0,
+        "w": 107,
+        "h": 570
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 70,
+        "w": 107,
+        "h": 570
+      },
+      "sourceSize": {
+        "w": 119,
+        "h": 640
+      }
+    },
+    "Theme3_bg_02.png": {
+      "frame": {
+        "x": 16,
+        "y": 740,
+        "w": 67,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 267,
+        "w": 67,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 119,
+        "h": 640
+      }
+    },
+    "Theme3_bg_03.png": {
+      "frame": {
+        "x": 0,
+        "y": 831,
+        "w": 75,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 213,
+        "w": 75,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 119,
+        "h": 640
+      }
+    },
+    "Theme3_bg_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 740,
+        "w": 15,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 43,
+        "y": 131,
+        "w": 15,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 119,
+        "h": 640
+      }
+    },
+    "Theme3_bg_05.png": {
+      "frame": {
+        "x": 1921,
+        "y": 571,
+        "w": 104,
+        "h": 566
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 74,
+        "w": 104,
+        "h": 566
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 640
+      }
+    },
+    "Theme3_bg_06.png": {
+      "frame": {
+        "x": 0,
+        "y": 641,
+        "w": 94,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 124,
+        "w": 94,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 640
+      }
+    }
+  },
+  "meta": {
+    "image": "Theme3_Bg.png",
+    "size": {
+      "w": 2028,
+      "h": 1137
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

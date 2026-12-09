@@ -1,0 +1,9 @@
+{
+"201":{"name":"红","type":1,"describe":"创建家园即可获得","animation":0},
+"203":{"name":"黄","type":1,"describe":"创建家园即可获得","animation":0},
+"204":{"name":"绿","type":1,"describe":"创建家园即可获得","animation":0},
+"205":{"name":"蓝","type":1,"describe":"创建家园即可获得","animation":0},
+"207":{"name":"粉","type":1,"describe":"创建家园即可获得","animation":0},
+"208":{"name":"白","type":1,"describe":"创建家园即可获得","animation":0},
+"209":{"name":"黑","type":1,"describe":"创建家园即可获得","animation":0}
+}

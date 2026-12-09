@@ -1,0 +1,554 @@
+{
+  "frames": {
+    "Glove-11.png": {
+      "frame": {
+        "x": 766,
+        "y": 26,
+        "w": 58,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 6,
+        "w": 58,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Glove-12.png": {
+      "frame": {
+        "x": 696,
+        "y": 52,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Glove-13.png": {
+      "frame": {
+        "x": 696,
+        "y": 52,
+        "w": 68,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 1,
+        "y": 1,
+        "w": 68,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Glove00.png": {
+      "frame": {
+        "x": 74,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Glove00_blank.png": {
+      "frame": {
+        "x": 234,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Glove01.png": {
+      "frame": {
+        "x": 154,
+        "y": 2,
+        "w": 78,
+        "h": 82
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 6,
+        "y": 8,
+        "w": 78,
+        "h": 82
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Glove01_blank.png": {
+      "frame": {
+        "x": 312,
+        "y": 2,
+        "w": 76,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 76,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "Glove11.png": {
+      "frame": {
+        "x": 766,
+        "y": 86,
+        "w": 34,
+        "h": 46
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 12,
+        "w": 34,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Glove21.png": {
+      "frame": {
+        "x": 650,
+        "y": 2,
+        "w": 48,
+        "h": 56
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 11,
+        "y": 7,
+        "w": 48,
+        "h": 56
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "Glove31.png": {
+      "frame": {
+        "x": 500,
+        "y": 60,
+        "w": 60,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 4,
+        "w": 60,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PGlove-11.png": {
+      "frame": {
+        "x": 180,
+        "y": 86,
+        "w": 70,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 2,
+        "w": 70,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PGlove-12.png": {
+      "frame": {
+        "x": 104,
+        "y": 86,
+        "w": 74,
+        "h": 36
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 3,
+        "y": 3,
+        "w": 74,
+        "h": 36
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PGlove-13.png": {
+      "frame": {
+        "x": 252,
+        "y": 82,
+        "w": 68,
+        "h": 40
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 1,
+        "w": 68,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 42
+      }
+    },
+    "PGlove01.png": {
+      "frame": {
+        "x": 826,
+        "y": 26,
+        "w": 54,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 5,
+        "w": 54,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PGlove02.png": {
+      "frame": {
+        "x": 624,
+        "y": 52,
+        "w": 70,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "PGlove11.png": {
+      "frame": {
+        "x": 2,
+        "y": 102,
+        "w": 20,
+        "h": 100
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 20,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 100
+      }
+    },
+    "PGlove12.png": {
+      "frame": {
+        "x": 322,
+        "y": 82,
+        "w": 32,
+        "h": 78
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 18,
+        "y": 0,
+        "w": 32,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove13.png": {
+      "frame": {
+        "x": 578,
+        "y": 2,
+        "w": 48,
+        "h": 70
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 0,
+        "w": 48,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove14.png": {
+      "frame": {
+        "x": 814,
+        "y": 86,
+        "w": 34,
+        "h": 44
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 17,
+        "y": 0,
+        "w": 34,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove21.png": {
+      "frame": {
+        "x": 764,
+        "y": 2,
+        "w": 22,
+        "h": 100
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 100
+      }
+    },
+    "PGlove22.png": {
+      "frame": {
+        "x": 402,
+        "y": 74,
+        "w": 48,
+        "h": 96
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 0,
+        "w": 48,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove23.png": {
+      "frame": {
+        "x": 390,
+        "y": 2,
+        "w": 70,
+        "h": 84
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove24.png": {
+      "frame": {
+        "x": 708,
+        "y": 2,
+        "w": 48,
+        "h": 54
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 0,
+        "w": 48,
+        "h": 54
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 100
+      }
+    },
+    "PGlove31.png": {
+      "frame": {
+        "x": 764,
+        "y": 2,
+        "w": 22,
+        "h": 100
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 22,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 22,
+        "h": 100
+      }
+    },
+    "PGlove32.png": {
+      "frame": {
+        "x": 476,
+        "y": 2,
+        "w": 56,
+        "h": 100
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 0,
+        "w": 56,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 110
+      }
+    },
+    "PGlove33.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 70,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 110
+      }
+    },
+    "PGlove34.png": {
+      "frame": {
+        "x": 562,
+        "y": 60,
+        "w": 60,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 0,
+        "w": 60,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 110
+      }
+    }
+  },
+  "meta": {
+    "image": "TGlove.png",
+    "size": {
+      "w": 882,
+      "h": 124
+    },
+    "format": "RGBA8888",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

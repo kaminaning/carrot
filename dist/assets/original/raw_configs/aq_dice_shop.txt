@@ -1,0 +1,5 @@
+{
+"1":{"content":1,"price":30,"product_id":"com.carrot3.gem016","name":"1颗高级骰子","change_id":123},
+"2":{"content":3,"price":80,"product_id":"com.carrot3.gem018","name":"3颗高级骰子","change_id":124},
+"3":{"content":5,"price":120,"product_id":"com.carrot3.gem019","name":"5颗骰子礼包","change_id":125}
+}

@@ -1,0 +1,6 @@
+{
+"1":{"reward":[20009,10],"price":6,"tpricepoint":"com.carrot3.gem085"},
+"2":{"reward":[20009,50],"price":30,"tpricepoint":"com.carrot3.gem086"},
+"3":{"reward":[20009,100],"price":60,"tpricepoint":"com.carrot3.gem087"},
+"4":{"reward":[20009,150],"price":75,"tpricepoint":"com.carrot3.gem088"}
+}

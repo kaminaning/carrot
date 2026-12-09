@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" renderorder="left-up" width="13" height="7" tilewidth="70" tileheight="70">
+   <properties>
+      <property name="prop" value="L3,S1,BC1,B1,SC1,LP"/>
+   </properties>
+   <tileset firstgid="1" name="Obj_demo" tilewidth="70" tileheight="70">
+      <image source="Obj_demo.jpg" width="910" height="490"/>
+   </tileset>
+   <objectgroup name="PATH">
+      <object name="L3Ob1" x="0" y="0" width="140" height="70"/>
+      <object name="S1Ob1" x="140" y="0" width="70" height="70"/>
+      <object name="L3Ob2" x="210" y="0" width="140" height="70"/>
+      <object name="L3Ob3" x="560" y="0" width="140" height="70"/>
+      <object name="S1Ob2" x="700" y="0" width="70" height="70"/>
+      <object name="L3Ob4" x="770" y="0" width="140" height="70"/>
+      <object name="S1Ob3" x="350" y="70" width="70" height="70"/>
+      <object name="S1Ob4" x="490" y="70" width="70" height="70"/>
+      <object name="S1Ob5" x="350" y="140" width="70" height="70"/>
+      <object name="S1Ob6" x="490" y="140" width="70" height="70"/>
+      <object name="S1Ob7" x="70" y="210" width="70" height="70"/>
+      <object name="S1Ob8" x="770" y="210" width="70" height="70"/>
+      <object name="BC1Ob1" x="70" y="280" width="140" height="140"/>
+      <object name="B1Ob1" x="210" y="280" width="140" height="140"/>
+      <object name="B1Ob2" x="560" y="280" width="140" height="140"/>
+      <object name="BC1Ob2" x="700" y="280" width="140" height="140"/>
+      <object name="SC1Ob1" x="420" y="420" width="70" height="70"/>
+      <object name="LPOb1" type="24" x="70" y="420" width="280" height="70"/>
+      <object name="LPOb2" type="24" x="560" y="420" width="280" height="70"/>
+      <object name="LPOb3" type="34" x="0" y="140" width="70" height="280"/>
+      <object name="LPOb4" type="34" x="840" y="140" width="70" height="280"/>
+      <object name="LPOb5" type="32" x="420" y="70" width="70" height="140"/>
+      <object name="LPOb6" type="3" x="420" y="0" width="70" height="70"/>
+      <object name="LPOb7" type="5" x="0" y="70" width="70" height="70"/>
+      <object name="LPOb8" type="21" x="70" y="70" width="70" height="70"/>
+      <object name="LPOb9" type="6" x="140" y="70" width="70" height="70"/>
+      <object name="LPOb10" type="5" x="210" y="70" width="70" height="70"/>
+      <object name="LPOb11" type="6" x="280" y="70" width="70" height="70"/>
+      <object name="LPOb12" type="5" x="560" y="70" width="70" height="70"/>
+      <object name="LPOb13" type="6" x="630" y="70" width="70" height="70"/>
+      <object name="LPOb14" type="5" x="700" y="70" width="70" height="70"/>
+      <object name="LPOb15" type="21" x="770" y="70" width="70" height="70"/>
+      <object name="LPOb16" type="6" x="840" y="70" width="70" height="70"/>
+      <object name="LPOb17" type="31" x="140" y="140" width="70" height="70"/>
+      <object name="LPOb18" type="31" x="210" y="140" width="70" height="70"/>
+      <object name="LPOb19" type="31" x="280" y="140" width="70" height="70"/>
+      <object name="LPOb20" type="31" x="560" y="140" width="70" height="70"/>
+      <object name="LPOb21" type="31" x="630" y="140" width="70" height="70"/>
+      <object name="LPOb22" type="31" x="700" y="140" width="70" height="70"/>
+      <object name="LPOb23" type="7" x="140" y="210" width="70" height="70"/>
+      <object name="LPOb24" type="8" x="210" y="210" width="70" height="70"/>
+      <object name="LPOb25" type="7" x="280" y="210" width="70" height="70"/>
+      <object name="LPOb26" type="21" x="350" y="210" width="70" height="70"/>
+      <object name="LPOb27" type="12" x="420" y="210" width="70" height="70"/>
+      <object name="LPOb28" type="21" x="490" y="210" width="70" height="70"/>
+      <object name="LPOb29" type="8" x="560" y="210" width="70" height="70"/>
+      <object name="LPOb30" type="7" x="630" y="210" width="70" height="70"/>
+      <object name="LPOb31" type="8" x="700" y="210" width="70" height="70"/>
+      <object name="LPOb32" type="5" x="350" y="350" width="70" height="70"/>
+      <object name="LPOb33" type="21" x="420" y="350" width="70" height="70"/>
+      <object name="LPOb34" type="6" x="490" y="350" width="70" height="70"/>
+      <object name="LPOb35" type="7" x="0" y="420" width="70" height="70"/>
+      <object name="LPOb36" type="8" x="350" y="420" width="70" height="70"/>
+      <object name="LPOb37" type="7" x="490" y="420" width="70" height="70"/>
+      <object name="LPOb38" type="8" x="840" y="420" width="70" height="70"/>
+      <object name="PT1" x="420" y="0"/>
+      <object name="PT2" x="420" y="210"/>
+      <object name="PT3" x="280" y="210"/>
+      <object name="PT4" x="280" y="70"/>
+      <object name="PT5" x="210" y="70"/>
+      <object name="PT6" x="210" y="210"/>
+      <object name="PT7" x="140" y="210"/>
+      <object name="PT8" x="140" y="70"/>
+      <object name="PT9" x="0" y="70"/>
+      <object name="PT10" x="0" y="420"/>
+      <object name="PT11" x="350" y="420"/>
+      <object name="PT12" x="350" y="350"/>
+      <object name="PT13" x="420" y="350"/>
+      <object name="PT14" x="420" y="280"/>
+      <object name="2PT1" x="420" y="0"/>
+      <object name="2PT2" x="420" y="210"/>
+      <object name="2PT3" x="560" y="210"/>
+      <object name="2PT4" x="560" y="70"/>
+      <object name="2PT5" x="630" y="70"/>
+      <object name="2PT6" x="630" y="210"/>
+      <object name="2PT7" x="700" y="210"/>
+      <object name="2PT8" x="700" y="70"/>
+      <object name="2PT9" x="840" y="70"/>
+      <object name="2PT10" x="840" y="420"/>
+      <object name="2PT11" x="490" y="420"/>
+      <object name="2PT12" x="490" y="350"/>
+      <object name="2PT13" x="420" y="350"/>
+      <object name="2PT14" x="420" y="280"/>
+      <object name="Obj1" x="350" y="0" width="70" height="70"/>
+      <object name="Obj2" x="490" y="0" width="70" height="70"/>
+      <object name="Obj3" x="70" y="140" width="70" height="70"/>
+      <object name="Obj4" x="770" y="140" width="70" height="70"/>
+      <object name="Obj5" x="350" y="280" width="70" height="70"/>
+      <object name="Obj6" x="490" y="280" width="70" height="70"/>
+   </objectgroup>
+</map>

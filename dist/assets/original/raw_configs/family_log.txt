@@ -1,0 +1,8 @@
+{
+"101":{"name":"绿丁","type":1,"describe":"创建家园即可获得","animation":0},
+"103":{"name":"雨滴","type":1,"describe":"创建家园即可获得","animation":0},
+"105":{"name":"云朵","type":1,"describe":"创建家园即可获得","animation":0},
+"106":{"name":"太阳花","type":1,"describe":"创建家园即可获得","animation":0},
+"107":{"name":"便便","type":1,"describe":"创建家园即可获得","animation":0},
+"108":{"name":"章鱼","type":1,"describe":"创建家园即可获得","animation":0}
+}

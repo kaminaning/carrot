@@ -1,0 +1,514 @@
+{
+  "frames": {
+    "BOMB01.png": {
+      "frame": {
+        "x": 377,
+        "y": 330,
+        "w": 60,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 0,
+        "w": 60,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 80
+      }
+    },
+    "BOMB02.png": {
+      "frame": {
+        "x": 377,
+        "y": 248,
+        "w": 64,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 0,
+        "w": 64,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 80
+      }
+    },
+    "BOMB03.png": {
+      "frame": {
+        "x": 377,
+        "y": 412,
+        "w": 56,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 6,
+        "w": 56,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 80
+      }
+    },
+    "BOMB11.png": {
+      "frame": {
+        "x": 355,
+        "y": 488,
+        "w": 72,
+        "h": 66
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 114,
+        "y": 113,
+        "w": 72,
+        "h": 66
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "BOMB12.png": {
+      "frame": {
+        "x": 145,
+        "y": 478,
+        "w": 112,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 89,
+        "y": 91,
+        "w": 112,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "BOMB13.png": {
+      "frame": {
+        "x": 230,
+        "y": 594,
+        "w": 190,
+        "h": 168
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 54,
+        "y": 67,
+        "w": 190,
+        "h": 168
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "BOMB14.png": {
+      "frame": {
+        "x": 2,
+        "y": 644,
+        "w": 226,
+        "h": 194
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 37,
+        "y": 49,
+        "w": 226,
+        "h": 194
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "BOMB15.png": {
+      "frame": {
+        "x": 145,
+        "y": 248,
+        "w": 230,
+        "h": 228
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 34,
+        "y": 37,
+        "w": 230,
+        "h": 228
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "BOMB16.png": {
+      "frame": {
+        "x": 145,
+        "y": 2,
+        "w": 274,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 28,
+        "w": 274,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 300
+      }
+    },
+    "good70.png": {
+      "frame": {
+        "x": 138,
+        "y": 860,
+        "w": 4,
+        "h": 4
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 31,
+        "w": 4,
+        "h": 4
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 70
+      }
+    },
+    "towerbuff_ani_01.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 141,
+        "h": 640
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 141,
+        "h": 640
+      },
+      "sourceSize": {
+        "w": 207,
+        "h": 640
+      }
+    },
+    "towerbuff_bg.png": {
+      "frame": {
+        "x": 230,
+        "y": 764,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    },
+    "towerbuff_bg_01.png": {
+      "frame": {
+        "x": 322,
+        "y": 764,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 88,
+        "h": 88
+      }
+    },
+    "towerbuff_bg_02.png": {
+      "frame": {
+        "x": 138,
+        "y": 850,
+        "w": 8,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 8
+      }
+    },
+    "towerbuff_bg_03.png": {
+      "frame": {
+        "x": 108,
+        "y": 854,
+        "w": 28,
+        "h": 10
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 10
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 10
+      }
+    },
+    "towerbuff_bg_04.png": {
+      "frame": {
+        "x": 32,
+        "y": 840,
+        "w": 28,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 24
+      }
+    },
+    "towerbuff_bg_05.png": {
+      "frame": {
+        "x": 145,
+        "y": 594,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      }
+    },
+    "towerbuff_bg_06.png": {
+      "frame": {
+        "x": 138,
+        "y": 840,
+        "w": 8,
+        "h": 28
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 28
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 28
+      }
+    },
+    "towerbuff_bg_07.png": {
+      "frame": {
+        "x": 2,
+        "y": 840,
+        "w": 28,
+        "h": 26
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 26
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 26
+      }
+    },
+    "towerbuff_bg_08.png": {
+      "frame": {
+        "x": 104,
+        "y": 840,
+        "w": 32,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 12
+      }
+    },
+    "towerbuff_bg_09.png": {
+      "frame": {
+        "x": 179,
+        "y": 594,
+        "w": 32,
+        "h": 30
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 30
+      }
+    },
+    "towerbuff_bg_10.png": {
+      "frame": {
+        "x": 62,
+        "y": 854,
+        "w": 10,
+        "h": 44
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 10,
+        "h": 44
+      },
+      "sourceSize": {
+        "w": 10,
+        "h": 44
+      }
+    },
+    "towerbuff_bg_11.png": {
+      "frame": {
+        "x": 62,
+        "y": 840,
+        "w": 12,
+        "h": 40
+      },
+      "rotated": true,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 12,
+        "h": 40
+      },
+      "sourceSize": {
+        "w": 12,
+        "h": 40
+      }
+    },
+    "towerbuff_bg_12.png": {
+      "frame": {
+        "x": 259,
+        "y": 478,
+        "w": 94,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 94
+      }
+    },
+    "towerbuff_bg_15.png": {
+      "frame": {
+        "x": 230,
+        "y": 764,
+        "w": 90,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 90,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 90,
+        "h": 90
+      }
+    }
+  },
+  "meta": {
+    "image": "Bomb.png",
+    "size": {
+      "w": 443,
+      "h": 868
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

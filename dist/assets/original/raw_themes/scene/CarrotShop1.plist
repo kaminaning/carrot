@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>frames</key>
+        <dict>
+            <key>carrotshop_bg.png</key>
+            <dict>
+                <key>aliases</key>
+                <array/>
+                <key>spriteOffset</key>
+                <string>{0,0}</string>
+                <key>spriteSize</key>
+                <string>{1920,640}</string>
+                <key>spriteSourceSize</key>
+                <string>{1920,640}</string>
+                <key>textureRect</key>
+                <string>{{2,2},{1920,640}}</string>
+                <key>textureRotated</key>
+                <false/>
+            </dict>
+        </dict>
+        <key>metadata</key>
+        <dict>
+            <key>format</key>
+            <integer>3</integer>
+            <key>pixelFormat</key>
+            <string>RGB565</string>
+            <key>premultiplyAlpha</key>
+            <true/>
+            <key>realTextureFileName</key>
+            <string>CarrotShop1.pvr.ccz</string>
+            <key>size</key>
+            <string>{1924,644}</string>
+            <key>smartupdate</key>
+            <string>$TexturePacker:SmartUpdate:dfa60183ef1910e9b9bb0e8a85398702:91f24866f6c5125a4491edb65c6cc3e0:d251ab030f9fa61911311988476c6971$</string>
+            <key>textureFileName</key>
+            <string>CarrotShop1.pvr.ccz</string>
+        </dict>
+    </dict>
+</plist>

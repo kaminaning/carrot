@@ -1,0 +1,6 @@
+{
+"4":{"type":2,"rate":0,"skinid":41005,"debrisid":40005},
+"1":{"type":1,"rate":6800,"skinid":41002,"debrisid":40002},
+"2":{"type":1,"rate":7100,"skinid":41003,"debrisid":40003},
+"3":{"type":1,"rate":7100,"skinid":41004,"debrisid":40004}
+}

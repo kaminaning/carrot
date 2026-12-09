@@ -1,0 +1,12 @@
+{
+"1":{"name":"闯关次数","desc":"通过100个城市冒险关卡","reward":200,"target_num":[100],"order":1,"type":2,"level":0,"wnd":"3"},
+"2":{"name":"支线关卡","desc":"通过20个时空秘境关卡","reward":200,"target_num":[20],"order":1,"type":2,"level":0,"wnd":"12"},
+"3":{"name":"角色收集","desc":"完成20次角色收集","reward":200,"target_num":[20],"order":1,"type":2,"level":0,"wnd":"12"},
+"4":{"name":"宠物收集","desc":"完成30次宠物收集","reward":200,"target_num":[30],"order":1,"type":2,"level":0,"wnd":"12"},
+"5":{"name":"抢夺宝箱","desc":"完成50次抢夺宝箱","reward":200,"target_num":[50],"order":1,"type":2,"level":0,"wnd":"12"},
+"6":{"name":"角色升级","desc":"升级任意角色至40级","reward":200,"target_num":[40],"order":1,"type":2,"level":0,"wnd":"1"},
+"7":{"name":"角色扭蛋机","desc":"抽10次角色扭蛋机","reward":200,"target_num":[10],"order":1,"type":2,"level":0,"wnd":"13"},
+"8":{"name":"装扮扭蛋机","desc":"抽10次装扮扭蛋机","reward":200,"target_num":[10],"order":1,"type":2,"level":0,"wnd":"13"},
+"9":{"name":"糖果赛飞碟","desc":"在糖果赛中累计消灭200个飞碟","reward":200,"target_num":[200],"order":1,"type":2,"level":0,"wnd":"2"},
+"10":{"name":"远征徽章","desc":"累计获得3次远征徽章","reward":200,"target_num":[3],"order":1,"type":2,"level":0,"wnd":"12"}
+}

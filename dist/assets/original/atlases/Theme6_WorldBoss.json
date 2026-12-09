@@ -1,0 +1,1214 @@
+{
+  "frames": {
+    "worldboss_manager_small_ani_1.png": {
+      "frame": {
+        "x": 122,
+        "y": 439,
+        "w": 110,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 59,
+        "w": 110,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_2.png": {
+      "frame": {
+        "x": 246,
+        "y": 238,
+        "w": 116,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 61,
+        "w": 116,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_3.png": {
+      "frame": {
+        "x": 364,
+        "y": 238,
+        "w": 116,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 59,
+        "w": 116,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_4.png": {
+      "frame": {
+        "x": 136,
+        "y": 2,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 59,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_5.png": {
+      "frame": {
+        "x": 264,
+        "y": 2,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 59,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_6.png": {
+      "frame": {
+        "x": 246,
+        "y": 120,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 59,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_ani_7.png": {
+      "frame": {
+        "x": 2,
+        "y": 514,
+        "w": 120,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 59,
+        "w": 120,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_small_base_ani.png": {
+      "frame": {
+        "x": 118,
+        "y": 242,
+        "w": 123,
+        "h": 73
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 123,
+        "h": 73
+      },
+      "sourceSize": {
+        "w": 123,
+        "h": 75
+      }
+    },
+    "worldboss_manager_smallfree_ani_1.png": {
+      "frame": {
+        "x": 358,
+        "y": 356,
+        "w": 110,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 37,
+        "w": 110,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_2.png": {
+      "frame": {
+        "x": 240,
+        "y": 354,
+        "w": 116,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 39,
+        "w": 116,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_3.png": {
+      "frame": {
+        "x": 482,
+        "y": 238,
+        "w": 116,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 37,
+        "w": 116,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_4.png": {
+      "frame": {
+        "x": 392,
+        "y": 2,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 37,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_5.png": {
+      "frame": {
+        "x": 374,
+        "y": 120,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 37,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_6.png": {
+      "frame": {
+        "x": 520,
+        "y": 2,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 13,
+        "y": 37,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_ani_7.png": {
+      "frame": {
+        "x": 122,
+        "y": 317,
+        "w": 120,
+        "h": 116
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 16,
+        "y": 37,
+        "w": 120,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_1.png": {
+      "frame": {
+        "x": 2,
+        "y": 388,
+        "w": 124,
+        "h": 118
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 38,
+        "w": 124,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_2.png": {
+      "frame": {
+        "x": 2,
+        "y": 256,
+        "w": 130,
+        "h": 110
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 37,
+        "w": 130,
+        "h": 110
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_3.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 132,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 40,
+        "w": 132,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_4.png": {
+      "frame": {
+        "x": 2,
+        "y": 120,
+        "w": 134,
+        "h": 114
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 9,
+        "y": 42,
+        "w": 134,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_5.png": {
+      "frame": {
+        "x": 502,
+        "y": 120,
+        "w": 126,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 14,
+        "y": 41,
+        "w": 126,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_manager_smallfree_go_ani_6.png": {
+      "frame": {
+        "x": 118,
+        "y": 120,
+        "w": 126,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 38,
+        "w": 126,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 210,
+        "h": 210
+      }
+    },
+    "worldboss_small_blood_1.png": {
+      "frame": {
+        "x": 300,
+        "y": 552,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_blood_2.png": {
+      "frame": {
+        "x": 600,
+        "y": 238,
+        "w": 48,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 12,
+        "w": 48,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_blood_3.png": {
+      "frame": {
+        "x": 566,
+        "y": 356,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_effect_1.png": {
+      "frame": {
+        "x": 330,
+        "y": 470,
+        "w": 64,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 13,
+        "w": 64,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_effect_2.png": {
+      "frame": {
+        "x": 240,
+        "y": 470,
+        "w": 80,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 80,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_effect_3.png": {
+      "frame": {
+        "x": 120,
+        "y": 551,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 8,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_effect_4.png": {
+      "frame": {
+        "x": 396,
+        "y": 468,
+        "w": 66,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 13,
+        "w": 66,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_effect_5.png": {
+      "frame": {
+        "x": 210,
+        "y": 552,
+        "w": 80,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 80,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_effect_6.png": {
+      "frame": {
+        "x": 476,
+        "y": 356,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 8,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_small_load_1.png": {
+      "frame": {
+        "x": 606,
+        "y": 328,
+        "w": 42,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 28,
+        "w": 42,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_2.png": {
+      "frame": {
+        "x": 460,
+        "y": 602,
+        "w": 38,
+        "h": 90
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 26,
+        "w": 38,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_3.png": {
+      "frame": {
+        "x": 360,
+        "y": 546,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 22,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_4.png": {
+      "frame": {
+        "x": 464,
+        "y": 494,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_5.png": {
+      "frame": {
+        "x": 476,
+        "y": 446,
+        "w": 46,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 12,
+        "w": 46,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_6.png": {
+      "frame": {
+        "x": 566,
+        "y": 450,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_load_7.png": {
+      "frame": {
+        "x": 606,
+        "y": 418,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 17,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_shadow.png": {
+      "frame": {
+        "x": 210,
+        "y": 634,
+        "w": 73,
+        "h": 14
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 73,
+        "h": 14
+      },
+      "sourceSize": {
+        "w": 73,
+        "h": 14
+      }
+    },
+    "worldboss_small_speed_1.png": {
+      "frame": {
+        "x": 400,
+        "y": 544,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_speed_2.png": {
+      "frame": {
+        "x": 460,
+        "y": 554,
+        "w": 46,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 12,
+        "w": 46,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_small_speed_3.png": {
+      "frame": {
+        "x": 552,
+        "y": 544,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_blood_1.png": {
+      "frame": {
+        "x": 300,
+        "y": 552,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_blood_2.png": {
+      "frame": {
+        "x": 600,
+        "y": 238,
+        "w": 48,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 27,
+        "y": 12,
+        "w": 48,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_blood_3.png": {
+      "frame": {
+        "x": 566,
+        "y": 356,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_effect_1.png": {
+      "frame": {
+        "x": 330,
+        "y": 470,
+        "w": 64,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 12,
+        "y": 13,
+        "w": 64,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_effect_2.png": {
+      "frame": {
+        "x": 240,
+        "y": 470,
+        "w": 80,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 80,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_effect_3.png": {
+      "frame": {
+        "x": 120,
+        "y": 551,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 8,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_effect_4.png": {
+      "frame": {
+        "x": 396,
+        "y": 468,
+        "w": 66,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 10,
+        "y": 13,
+        "w": 66,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_effect_5.png": {
+      "frame": {
+        "x": 210,
+        "y": 552,
+        "w": 80,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 5,
+        "y": 8,
+        "w": 80,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_effect_6.png": {
+      "frame": {
+        "x": 476,
+        "y": 356,
+        "w": 88,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 31,
+        "y": 8,
+        "w": 88,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 100
+      }
+    },
+    "worldboss_smallfree_load_1.png": {
+      "frame": {
+        "x": 606,
+        "y": 328,
+        "w": 42,
+        "h": 88
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 19,
+        "y": 28,
+        "w": 42,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_2.png": {
+      "frame": {
+        "x": 460,
+        "y": 602,
+        "w": 38,
+        "h": 90
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 23,
+        "y": 26,
+        "w": 38,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_3.png": {
+      "frame": {
+        "x": 360,
+        "y": 546,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 22,
+        "y": 22,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_4.png": {
+      "frame": {
+        "x": 464,
+        "y": 494,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 7,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_5.png": {
+      "frame": {
+        "x": 476,
+        "y": 446,
+        "w": 46,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 28,
+        "y": 12,
+        "w": 46,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_6.png": {
+      "frame": {
+        "x": 566,
+        "y": 450,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_load_7.png": {
+      "frame": {
+        "x": 606,
+        "y": 418,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 25,
+        "y": 17,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_speed_1.png": {
+      "frame": {
+        "x": 400,
+        "y": 544,
+        "w": 58,
+        "h": 86
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 8,
+        "y": 8,
+        "w": 58,
+        "h": 86
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_speed_2.png": {
+      "frame": {
+        "x": 460,
+        "y": 554,
+        "w": 46,
+        "h": 88
+      },
+      "rotated": true,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 29,
+        "y": 12,
+        "w": 46,
+        "h": 88
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    },
+    "worldboss_smallfree_speed_3.png": {
+      "frame": {
+        "x": 552,
+        "y": 544,
+        "w": 38,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": true,
+      "spriteSourceSize": {
+        "x": 26,
+        "y": 3,
+        "w": 38,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 120
+      }
+    }
+  },
+  "meta": {
+    "image": "Theme6_WorldBoss.png",
+    "size": {
+      "w": 650,
+      "h": 650
+    },
+    "format": "RGBA4444",
+    "scale": "1",
+    "plistFormat": 3
+  }
+}

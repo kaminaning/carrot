@@ -1,0 +1,6 @@
+{
+"60101":{"type":1,"blood":0,"skill":[500601,500602],"skill_num":1,"skill_weight":[50],"skill_cd":40},
+"60201":{"type":1,"blood":12000,"skill":[500601,500602],"skill_num":1,"skill_weight":[50],"skill_cd":40},
+"60202":{"type":2,"blood":24000,"skill":[500601,500602],"skill_num":2,"skill_weight":[50,50],"skill_cd":40},
+"60203":{"type":3,"blood":72000,"skill":[500601,500602,500603],"skill_num":3,"skill_weight":[40,40,50],"skill_cd":40}
+}

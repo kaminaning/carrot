@@ -1,0 +1,10 @@
+{"1":{"challengeaward":[[31005,2],[2,1500]],"challengescore":10000},
+"2":{"challengeaward":[[1,20],[2,2500]],"challengescore":50000},
+"3":{"challengeaward":[[10006,2],[2,5000]],"challengescore":200000},
+"4":{"challengeaward":[[1,50],[2,6800]],"challengescore":500000},
+"5":{"challengeaward":[[31004,2],[2,8500]],"challengescore":1000000},
+"6":{"challengeaward":[[20002,10],[1,50]],"challengescore":2000000},
+"7":{"challengeaward":[[31008,2],[2,10000]],"challengescore":5000000},
+"8":{"challengeaward":[[1,100],[2,19800]],"challengescore":10000000},
+"9":{"challengeaward":[[10008,10],[2,25800]],"challengescore":15000000},
+"10":{"challengeaward":[[20005,10],[1,150]],"challengescore":20000000}}
